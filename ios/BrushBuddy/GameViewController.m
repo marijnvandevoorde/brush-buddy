@@ -1,6 +1,5 @@
 #import "GameViewController.h"
 #import "AppAssetSchemeHandler.h"
-#import <StoreKit/StoreKit.h>
 #import <WebKit/WebKit.h>
 
 /// WKUserContentController retains its message handlers, and the controller
@@ -123,19 +122,15 @@
 
 #pragma mark - Store review
 
-/// The system decides whether the review sheet actually appears (and caps it
-/// at three times a year); the page applies its own, stricter limits first.
+/// Opens the App Store's write-a-review page. SKStoreReviewController is not
+/// used: iOS decides on its own whether to show its sheet and often shows
+/// nothing (quota, or ratings switched off), so a grown-up who just solved the
+/// gate would see nothing happen.
 - (void)userContentController:(WKUserContentController *)controller
       didReceiveScriptMessage:(WKScriptMessage *)message {
     if (![message.name isEqualToString:@"review"]) return;
-    UIWindowScene *scene = self.view.window.windowScene;
-    if (scene == nil) return;
-    // AppStore.requestReview(in:) is Swift-only; this is its Objective-C
-    // counterpart, deprecated in the iOS 18 SDK but still working.
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-    [SKStoreReviewController requestReviewInScene:scene];
-#pragma clang diagnostic pop
+    NSURL *url = [NSURL URLWithString:@"https://apps.apple.com/app/id6807365051?action=write-review"];
+    [UIApplication.sharedApplication openURL:url options:@{} completionHandler:nil];
 }
 
 #pragma mark - Screenshot support

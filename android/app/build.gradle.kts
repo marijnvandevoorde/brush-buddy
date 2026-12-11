@@ -21,8 +21,8 @@ android {
         applicationId = "co.smallvictories.brushbuddy"
         minSdk = 24
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.1.1"
+        versionCode = 6
+        versionName = "1.1.2"
     }
 
     signingConfigs {
@@ -65,11 +65,6 @@ android {
     }
 }
 
-dependencies {
-    // Play In-App Review: the grown-up-gated review prompt (see ReviewBridge).
-    // Talks to the Play Store app over IPC, so it needs no INTERNET permission.
-    implementation("com.google.android.play:review:2.0.2")
-}
 
 // The web app at the repo root is the single source of truth. assets/www is
 // generated from it and git-ignored, so it can never drift from the root copy or
