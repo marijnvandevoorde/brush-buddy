@@ -88,7 +88,11 @@ BG = {
     "panda":        ((246, 250, 244), (200, 225, 205), (100, 140, 120)),
     "dinosaur":     ((255, 247, 235), (255, 200, 140), (215, 125, 60)),
     "dolphin":      ((236, 248, 255), (150, 205, 240), (50, 120, 190)),
+    "wizard":       ((240, 242, 255), (160, 170, 230), (60, 70, 150)),
+    "knight":       ((240, 246, 255), (175, 195, 225), (70, 95, 150)),
+    "dragon":       ((255, 248, 234), (250, 200, 130), (205, 110, 50)),
 }
+BG["puppy"] = ((255, 251, 236), (245, 215, 140), (190, 140, 60))  # gender-neutral puppy: honey, no pink
 
 def alpha_bbox(src, sw, sh, thr=16):
     minx, miny, maxx, maxy = sw, sh, -1, -1
@@ -102,17 +106,19 @@ def alpha_bbox(src, sw, sh, thr=16):
                 if y > maxy: maxy = y
     return minx, miny, maxx, maxy
 
-def render_master(hero, M):
-    sw, sh, src = decode_png(f"hero-{hero}.png")
+def render_master(hero, M, fill=0.66):
+    # the full-res crop from scripts/hero-thumb.sh when it is there, else the 100x150 thumbnail
+    big = f"art/frames/hero-{hero}.png"
+    sw, sh, src = decode_png(big if os.path.exists(big) else f"hero-{hero}.png")
     top, bot, deep = BG[hero]
     # auto-crop to the character so every hero centers & sizes consistently.
     minx, miny, maxx, maxy = alpha_bbox(src, sw, sh)
     bw = maxx - minx + 1; bh = maxy - miny + 1
     # size to the maskable safe zone: cap both height and width.
-    Hpx = 0.66 * M
+    Hpx = fill * M
     Wpx = Hpx * (bw / bh)
-    if Wpx > 0.70 * M:
-        Wpx = 0.70 * M; Hpx = Wpx * (bh / bw)
+    if Wpx > (fill + 0.04) * M:
+        Wpx = (fill + 0.04) * M; Hpx = Wpx * (bh / bw)
     cx = 0.5 * M
     top_y = 0.52 * M - Hpx / 2      # vertically centered (slightly low)
     left_x = cx - Wpx / 2
@@ -128,7 +134,7 @@ def render_master(hero, M):
             col = lerp3(col, (255, 255, 255), 0.35 * g)
             col = lerp3(col, deep, 0.18 * clamp((v - 0.55) / 0.6))
             # ground shadow ellipse under feet
-            sh_e = math.exp(-((((u - 0.5) / 0.26) ** 2) + (((v - 0.86) / 0.055) ** 2)))
+            sh_e = math.exp(-((((u - 0.5) / 0.26) ** 2) + (((v - (0.53 + fill / 2)) / 0.055) ** 2)))
             col = lerp3(col, deep, 0.35 * sh_e)
             # character (with a soft drop shadow behind); map into cropped bbox
             sx = minx + (x - left_x) / Wpx * (bw - 1)
@@ -182,6 +188,14 @@ heroes = sys.argv[1].split(",") if len(sys.argv) > 1 else list(BG)
 out_dir = sys.argv[2] if len(sys.argv) > 2 else "icons"
 M = int(sys.argv[3]) if len(sys.argv) > 3 else 1024
 os.makedirs(out_dir, exist_ok=True)
+if os.environ.get("IOS"):
+    # iOS app icons: one opaque 1024 square each (iOS rounds the corners), mascot bigger
+    # than the maskable safe zone. Strip the alpha channel afterwards: the App Store
+    # rejects icons that have one.
+    for hero in heroes:
+        write_png(f"{out_dir}/hero-{hero}-1024.png", to_rgba(render_master(hero, 1024, 0.76), 0.0))
+        print("wrote", hero)
+    sys.exit(0)
 for hero in heroes:
     master = render_master(hero, M)
     write_png(f"{out_dir}/hero-{hero}-512.png",         to_rgba(downsample(master, 512), 0.22))
