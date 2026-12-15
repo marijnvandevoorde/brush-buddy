@@ -11,3 +11,7 @@ allvideos.mp4
 # this and stay tracked.
 store/screenshots/ios/
 video_unicorn_raw.mp4
+
+# Raw art: Gemini stills and green-screen clips from Flow. The keyed
+# hero-*.webm/.mp4, hero-*.png and icons are what ships.
+art/

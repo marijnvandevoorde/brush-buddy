@@ -77,11 +77,11 @@
 
   async function pickBuddy(key) {
     await openSettings();
-    var grid = $("#heroGrid");
-    var idx = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn"].indexOf(key);
-    var btn = grid && grid.children[idx];
+    await tap("#buddyRow");
+    await wait(320);       // picker slide
+    var btn = $('.hero-pick[data-hero="' + key + '"]');
     if (!btn) throw new Error("scene: no buddy " + key);
-    await tap(btn);        // also closes settings and previews the buddy
+    await tap(btn);        // also closes picker + settings and previews the buddy
     await wait(400);
   }
 

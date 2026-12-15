@@ -93,8 +93,9 @@ const I18N = {
     brushUpDown: "brush up & down",
     colourOf: (n) => "Colour: " + n,
     buddyOf: (n) => "Buddy: " + n,
+    change: "Change", isNew: "NEW", pickBuddy: "Pick your buddy", back: "Back", buddyCount: (n) => `${n} buddies to pick from`, all: "All", groups: { people: "People", animals: "Animals", magic: "Magic" },
     themes: { candy: "Candy", rosewater: "Rosewater", "peach-blossom": "Peach", rocket: "Rocket", dino: "Dino", ocean: "Ocean", sunshine: "Sunshine", "mint-coral": "Mint", bright: "Bright" },
-    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn" },
+    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn", astronaut: "Astronaut", pirate: "Pirate", puppy: "Puppy", ninja: "Ninja", princess: "Princess", robot: "Robot", panda: "Panda", dinosaur: "Dinosaur", dolphin: "Dolphin" },
     // streak pill (used by streaks.js)
     oneDay: "1 day",
     nDays: (n) => `${n} days`,
@@ -141,8 +142,9 @@ const I18N = {
     brushUpDown: "poets op en neer",
     colourOf: (n) => "Kleur: " + n,
     buddyOf: (n) => "Maatje: " + n,
+    change: "Wijzig", isNew: "NIEUW", pickBuddy: "Kies je maatje", back: "Terug", buddyCount: (n) => `${n} maatjes om uit te kiezen`, all: "Alle", groups: { people: "Mensen", animals: "Dieren", magic: "Magie" },
     themes: { candy: "Snoep", rosewater: "Rozenwater", "peach-blossom": "Perzik", rocket: "Raket", dino: "Dino", ocean: "Oceaan", sunshine: "Zonneschijn", "mint-coral": "Munt", bright: "Helder" },
-    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn" },
+    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn", astronaut: "Astronaut", pirate: "Piraat", puppy: "Puppy", ninja: "Ninja", princess: "Prinses", robot: "Robot", panda: "Panda", dinosaur: "Dino", dolphin: "Dolfijn" },
     oneDay: "1 dag",
     nDays: (n) => `${n} dagen`,
     todayDone: "✓ vandaag",
@@ -188,8 +190,9 @@ const I18N = {
     brushUpDown: "brosse de haut en bas",
     colourOf: (n) => "Couleur : " + n,
     buddyOf: (n) => "Copain : " + n,
+    change: "Changer", isNew: "NOUVEAU", pickBuddy: "Choisis ton copain", back: "Retour", buddyCount: (n) => `${n} copains au choix`, all: "Tous", groups: { people: "Personnages", animals: "Animaux", magic: "Magie" },
     themes: { candy: "Bonbon", rosewater: "Eau de rose", "peach-blossom": "Pêche", rocket: "Fusée", dino: "Dino", ocean: "Océan", sunshine: "Soleil", "mint-coral": "Menthe", bright: "Éclatant" },
-    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne" },
+    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne", astronaut: "Astronaute", pirate: "Pirate", puppy: "Chiot", ninja: "Ninja", princess: "Princesse", robot: "Robot", panda: "Panda", dinosaur: "Dinosaure", dolphin: "Dauphin" },
     oneDay: "1 jour",
     nDays: (n) => `${n} jours`,
     todayDone: "✓ aujourd'hui",
@@ -234,8 +237,9 @@ const I18N = {
     brushUpDown: "cepilla arriba y abajo",
     colourOf: (n) => "Color: " + n,
     buddyOf: (n) => "Amigo: " + n,
+    change: "Cambiar", isNew: "NUEVO", pickBuddy: "Elige tu amigo", back: "Atrás", buddyCount: (n) => `${n} amigos para elegir`, all: "Todos", groups: { people: "Personas", animals: "Animales", magic: "Magia" },
     themes: { candy: "Caramelo", rosewater: "Agua de rosas", "peach-blossom": "Melocotón", rocket: "Cohete", dino: "Dino", ocean: "Océano", sunshine: "Sol", "mint-coral": "Menta", bright: "Brillante" },
-    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio" },
+    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio", astronaut: "Astronauta", pirate: "Pirata", puppy: "Perrito", ninja: "Ninja", princess: "Princesa", robot: "Robot", panda: "Panda", dinosaur: "Dinosaurio", dolphin: "Delfín" },
     oneDay: "1 día",
     nDays: (n) => `${n} días`,
     todayDone: "✓ hoy",
@@ -825,14 +829,30 @@ const THEMES = [
   { key: "mint-coral",   label: "Mint",     accent: "#FF7A6E", accent2: "#57D0C0", happy: "#52C58A", bg: "#EFFAF6", text: "#27514A" },
   { key: "bright",       label: "Bright",   accent: "#2D7DD2", accent2: "#F4C430", happy: "#3FB57E", bg: "#EAF4FF", text: "#1B3A57" },
 ];
+// Shown in the picker by group, in this order. Adding a buddy: an entry here,
+// its name in I18N, its assets, and the HEROES lists in sw.js and
+// scripts/sync-web-assets.sh (see scripts/video_prompt.md for the art).
+const HERO_GROUPS = ["people", "animals", "magic"];
 const HEROES = [
-  { key: "fairy",        label: "Fairy" },
-  { key: "girl-dentist", label: "Girl Dentist" },
-  { key: "boy-dentist",  label: "Boy Dentist" },
-  { key: "girl-super",   label: "Girl Hero" },
-  { key: "boy-super",    label: "Boy Hero" },
-  { key: "unicorn",      label: "Unicorn" },
+  { key: "girl-dentist", label: "Girl Dentist", group: "people" },
+  { key: "boy-dentist",  label: "Boy Dentist",  group: "people" },
+  { key: "girl-super",   label: "Girl Hero",    group: "people" },
+  { key: "boy-super",    label: "Boy Hero",     group: "people" },
+  { key: "astronaut",    label: "Astronaut",    group: "people" },
+  { key: "pirate",       label: "Pirate",       group: "people" },
+  { key: "ninja",        label: "Ninja",        group: "people" },
+  { key: "princess",     label: "Princess",     group: "people" },
+  { key: "puppy",        label: "Puppy",        group: "animals" },
+  { key: "panda",        label: "Panda",        group: "animals" },
+  { key: "dinosaur",     label: "Dinosaur",     group: "animals" },
+  { key: "dolphin",      label: "Dolphin",      group: "animals" },
+  { key: "fairy",        label: "Fairy",        group: "magic" },
+  { key: "unicorn",      label: "Unicorn",      group: "magic" },
+  { key: "robot",        label: "Robot",        group: "magic" },
 ];
+// Buddies added in this release get a NEW badge in the picker.
+const NEW_HEROES = ["astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot"];
+let heroFilter = "all";
 
 function currentTheme() { try { return localStorage.getItem("brushBuddy.theme") || "candy"; } catch (e) { return "candy"; } }
 function currentHero() { try { return localStorage.getItem("brushBuddy.hero") || "fairy"; } catch (e) { return "fairy"; } }
@@ -897,22 +917,64 @@ function buildSettings() {
     tg.appendChild(b);
   });
 
-  const hg = document.getElementById("heroGrid");
-  hg.innerHTML = "";
-  HEROES.forEach((h) => {
-    const name = t().heroes[h.key] || h.label;
+  buildBuddyRow();
+  buildPicker();
+}
+
+const heroName = (key) => t().heroes[key] || (HEROES.find((h) => h.key === key) || HEROES[0]).label;
+
+// Settings shows only the current buddy; "Change" opens the full picker.
+function buildBuddyRow() {
+  const key = currentHero(), d = t();
+  const row = document.getElementById("buddyRow");
+  row.setAttribute("aria-label", `${d.buddyOf(heroName(key))}. ${d.change}`);
+  row.innerHTML = `<img src="icons/hero-${key}-192.png" alt="" />` +
+    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.buddyCount(HEROES.length)}</small></span>` +
+    `<span class="buddy-row-go">${d.change}<svg width="9" height="14" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+}
+
+// Full-screen picker: filter chips, then one titled grid per group.
+function buildPicker() {
+  const d = t();
+  document.getElementById("pickerTitle").textContent = d.pickBuddy;
+  document.getElementById("pickerBack").setAttribute("aria-label", d.back);
+  const chips = document.getElementById("pickerChips");
+  chips.innerHTML = "";
+  ["all"].concat(HERO_GROUPS).forEach((g) => {
+    const n = g === "all" ? HEROES.length : HEROES.filter((h) => h.group === g).length;
     const b = document.createElement("button");
-    b.className = "hero-pick" + (h.key === currentHero() ? " sel" : "");
-    b.setAttribute("aria-label", t().buddyOf(name));
-    b.innerHTML = `<img src="icons/hero-${h.key}-192.png" alt="" /><span>${name}</span>`;
-    b.addEventListener("click", () => {
-      applyHero(h.key);
-      hg.querySelectorAll(".hero-pick").forEach((s) => s.classList.remove("sel"));
-      b.classList.add("sel");
-      closeSettings();
-      playHero(h.key, false); // preview the chosen hero, then auto fade-out
+    b.className = "chip" + (g === heroFilter ? " sel" : "");
+    b.setAttribute("aria-pressed", String(g === heroFilter));
+    b.innerHTML = `${g === "all" ? d.all : d.groups[g]}<small>${n}</small>`;
+    b.addEventListener("click", () => { heroFilter = g; buildPicker(); });
+    chips.appendChild(b);
+  });
+  const body = document.getElementById("pickerBody");
+  body.innerHTML = "";
+  HERO_GROUPS.filter((g) => heroFilter === "all" || heroFilter === g).forEach((g) => {
+    const h3 = document.createElement("h3");
+    h3.textContent = d.groups[g];
+    const grid = document.createElement("div");
+    grid.className = "hero-grid";
+    HEROES.filter((h) => h.group === g).forEach((h) => {
+      const name = heroName(h.key);
+      const b = document.createElement("button");
+      b.className = "hero-pick" + (h.key === currentHero() ? " sel" : "");
+      b.dataset.hero = h.key;
+      b.setAttribute("aria-label", d.buddyOf(name));
+      b.setAttribute("aria-pressed", String(h.key === currentHero()));
+      b.innerHTML = `<img src="icons/hero-${h.key}-192.png" alt="" /><span>${name}</span>` +
+        (NEW_HEROES.indexOf(h.key) >= 0 ? `<i class="badge-new">${d.isNew}</i>` : "");
+      b.addEventListener("click", () => {
+        applyHero(h.key);
+        buildBuddyRow();
+        closePicker();
+        closeSettings();
+        playHero(h.key, false); // preview the chosen hero, then auto fade-out
+      });
+      grid.appendChild(b);
     });
-    hg.appendChild(b);
+    body.append(h3, grid);
   });
 }
 
@@ -949,8 +1011,13 @@ function setLang(key) {
 }
 
 const settingsEl = document.getElementById("settings");
+const pickerEl = document.getElementById("picker");
 function openSettings() { settingsEl.hidden = false; }
 function closeSettings() { settingsEl.hidden = true; }
+function openPicker() { pickerEl.hidden = false; document.getElementById("pickerBody").scrollTop = 0; }
+function closePicker() { pickerEl.hidden = true; }
+document.getElementById("buddyRow").addEventListener("click", openPicker);
+document.getElementById("pickerBack").addEventListener("click", closePicker);
 els.settingsBtn = document.getElementById("settingsBtn");
 els.settingsBtn.addEventListener("click", openSettings);
 document.getElementById("settingsClose").addEventListener("click", closeSettings);

@@ -1,7 +1,8 @@
 #!/bin/sh
 # Regenerate the HEVC-with-alpha copies of the hero clips from the VP9 masters.
 #
-#   scripts/make-hero-clips.sh
+#   scripts/make-hero-clips.sh                       # every hero-*.webm
+#   scripts/make-hero-clips.sh hero-pirate.webm      # just these
 #
 # The masters are VP9-in-WebM with a separate alpha plane (alpha_mode=1), which
 # Chrome and Firefox composite and WebKit does not. WebKit instead wants HEVC
@@ -31,7 +32,8 @@ command -v avconvert >/dev/null || { echo "error: avconvert missing (macOS only)
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-for src in hero-*.webm; do
+[ $# -gt 0 ] || set -- hero-*.webm
+for src in "$@"; do
   base="${src%.webm}"
   ffmpeg -y -v error -c:v libvpx-vp9 -i "$src" \
     -c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le -an "$TMP/$base.mov"

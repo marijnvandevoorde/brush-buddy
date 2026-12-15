@@ -115,7 +115,19 @@
         <h3 id="colourHead">Colour</h3>
         <div id="themeGrid" class="theme-grid"></div>
         <h3 id="buddyHead">Buddy</h3>
-        <div id="heroGrid" class="hero-grid"></div>
+        <button id="buddyRow" class="buddy-row"></button>
+      </div>
+    </div>
+
+    <!-- buddy picker: opened from the Buddy row in settings (built by app.js) -->
+    <div id="picker" class="picker" hidden>
+      <div class="picker-card" role="dialog" aria-labelledby="pickerTitle">
+        <div class="picker-head">
+          <button id="pickerBack" class="settings-x" aria-label="Back"><svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <h2 id="pickerTitle">Pick your buddy</h2>
+        </div>
+        <div id="pickerChips" class="picker-chips"></div>
+        <div id="pickerBody" class="picker-body"></div>
       </div>
     </div>
 
