@@ -188,7 +188,7 @@
   ["ready", "brushing", "brushing_late", "finale", "streak",
    "settings", "buddies", "buddy_super", "theme_ocean", "picker", "app_icons",
    "finale_dragon", "finale_mermaid", "finale_planet", "finale_soccer", "finale_unicorn"].forEach(function (name) {
-    ["nl", "de"].forEach(function (code) {
+    ["nl", "de", "fr", "es"].forEach(function (code) {
       SCENES[name + "_" + code] = async function () {
         await setLanguage(code);
         await SCENES[name]();

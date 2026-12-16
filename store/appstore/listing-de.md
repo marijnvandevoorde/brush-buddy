@@ -40,7 +40,7 @@ Zahnärzte empfehlen zwei Minuten, aber auch, dass die Zeit gleichmäßig vertei
 • Oben rechts, oben links, unten links, unten rechts: je 25 Sekunden, denn hinten bei den Backenzähnen wird meistens zu schnell geputzt.
 • Oben vorne und unten vorne: je 10 Sekunden. Sie sind leicht zu erreichen und brauchen keine volle Runde.
 
-Das sind genau 120 Sekunden. Ein Ring aus Zähnen rund um den Freund leuchtet auf und zeigt, wo gerade geputzt wird, und ein Fortschrittsbogen füllt sich, während die Sekunden ablaufen.
+Das sind genau 120 Sekunden. Ein Bild des Mundes, obere und untere Zähne mit Gaumen und Zunge, zeigt leuchtend, wo gerade geputzt wird, eine Karte darunter zeigt, welche Seite, und ein Ring um den Freund füllt sich, während die Sekunden ablaufen.
 
 AUCH AN DIE ZAHNFLÄCHEN GEDACHT
 
@@ -52,7 +52,7 @@ Jeder Abschnitt beginnt mit Bazillen, die über den Zahn des Freundes verstreut 
 
 EINE BELOHNUNG, FÜR DIE SICH DAS DURCHHALTEN LOHNT
 
-Am Ende springt die ausgewählte Figur auf den Bildschirm und feiert mit. Es gibt 26 zur Auswahl: eine Zahnfee, eine Zahnärztin und einen Zahnarzt, Superhelden, einen Piraten, einen Ritter, einen Zauberer, eine Astronautin, einen Fußballer, eine Skaterin, einen Drachen, ein Einhorn, eine Meerjungfrau, einen Planeten, der mit seinem eigenen Ring Hula-Hoop macht, und einen ganzen Zoo voller Tiere. Ihr Kind sucht aus, und genau deshalb kommt es morgen wieder. Auf iPhone und iPad kann auch das App-Symbol jeder Freund sein.
+Am Ende springt die ausgewählte Figur auf den Bildschirm und feiert mit. Es gibt 27 zur Auswahl: eine Zahnfee, eine Zahnärztin und einen Zahnarzt, Superhelden, einen Piraten, einen Ritter, einen Zauberer, eine Astronautin, einen Fußballer, eine Skaterin, einen Drachen, ein Einhorn, eine Meerjungfrau, einen Planeten, der mit seinem eigenen Ring Hula-Hoop macht, und einen ganzen Zoo voller Tiere. Ihr Kind sucht aus, und genau deshalb kommt es morgen wieder. Auf iPhone und iPad kann auch das App-Symbol jeder Freund sein.
 
 EINE SERIE, DIE ZUR GEWOHNHEIT WIRD
 
@@ -61,7 +61,7 @@ Eine kleine Anzeige oben zählt die Tage in Folge, an denen geputzt wurde, und d
 PASSEND FÜR IHR KIND
 
 • Neun Farbthemen, von Bonbonrosa bis zu ruhigem Türkis.
-• 26 Freunde zur Auswahl.
+• 27 Freunde zur Auswahl.
 • Ein Ruhemodus, der das Vibrieren und die lebhafteren Animationen abschaltet, für Kinder, denen das zu viel ist.
 • Ton an oder aus, mit sanften Signalen statt Jingles.
 • Fünf Sprachen: Englisch, Niederländisch, Französisch, Spanisch und Deutsch.

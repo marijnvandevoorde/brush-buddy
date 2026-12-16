@@ -31,7 +31,7 @@ Los dentistas piden dos minutos, pero también que ese tiempo se reparta por igu
 • Arriba derecha, arriba izquierda, abajo izquierda, abajo derecha: 25 segundos cada uno, porque las muelas del fondo son donde el cepillado suele hacerse con prisas.
 • Arriba delante y abajo delante: 10 segundos cada uno. Son fáciles de alcanzar y no necesitan un turno completo.
 
-Son exactamente 120 segundos. Un anillo de dientes alrededor del amigo se ilumina para mostrar dónde cepillar ahora, y un arco de progreso se llena mientras pasan los segundos.
+Son exactamente 120 segundos. Un dibujo de la boca, con los dientes de arriba y de abajo, el paladar y la lengua, ilumina la parte que toca cepillar ahora, una tarjeta debajo muestra qué cara, y un anillo alrededor del amigo se llena mientras pasan los segundos.
 
 TAMBIÉN RECUERDA LAS CARAS DE LOS DIENTES
 
@@ -43,7 +43,7 @@ Cada zona empieza con gérmenes repartidos por el diente del amigo. Explotan y d
 
 UNA RECOMPENSA QUE MERECE LA PENA
 
-Al terminar, el personaje elegido aparece en la pantalla para celebrarlo. Hay 26 para elegir: un hada de los dientes, dentistas, superhéroes, un pirata, un caballero, un mago, una astronauta, un futbolista, una skater, un dragón, un unicornio, una sirena, un planeta que hace hula-hoop con su propio anillo y todo un zoo de animales. Tu hijo elige cuál, y es de verdad el motivo por el que querrá volver mañana.
+Al terminar, el personaje elegido aparece en la pantalla para celebrarlo. Hay 27 para elegir: un hada de los dientes, dentistas, superhéroes, un pirata, un caballero, un mago, una astronauta, un futbolista, una skater, un dragón, un unicornio, una sirena, un planeta que hace hula-hoop con su propio anillo y todo un zoo de animales. Tu hijo elige cuál, y es de verdad el motivo por el que querrá volver mañana.
 
 UNA RACHA QUE CREA EL HÁBITO
 
@@ -52,7 +52,7 @@ Una pequeña etiqueta arriba cuenta los días seguidos de cepillado y las estrel
 PENSADO PARA TU HIJO
 
 • Nueve combinaciones de colores, del rosa caramelo al turquesa tranquilo.
-• 26 amigos para elegir.
+• 27 amigos para elegir.
 • Un modo tranquilo que apaga la vibración y las animaciones más intensas, para los niños a los que les resulta demasiado.
 • Sonido activado o desactivado, con avisos suaves en lugar de melodías.
 • Cinco idiomas: inglés, neerlandés, francés, español y alemán.
