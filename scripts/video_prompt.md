@@ -5,10 +5,10 @@
 25 new buddies, all prompts below; animation moves are suggestions. Same steps as "Making a new buddy". Leave `all` off the key step for blue/mint characters if they turn grey.
 
 - [ ] Picker search: with this many buddies the picker needs one.
-- [ ] Firefighter (boy, people)
-- [ ] Police officer (girl, people)
-- [ ] Cowboy (boy, people)
-- [ ] Builder (girl, people)
+- [x] Firefighter (boy, people)
+- [x] Police officer (girl, people)
+- [x] Cowboy (boy, people)
+- [x] Builder (girl, people)
 - [ ] Explorer (girl, people)
 - [ ] Zookeeper (boy, people)
 - [ ] Ballet dancer (boy, people)

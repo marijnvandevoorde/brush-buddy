@@ -70,7 +70,7 @@ const I18N = {
     buddyOf: (n) => "Buddy: " + n,
     change: "Change", isNew: "NEW", pickBuddy: "Pick your buddy", iconHead: "App icon", pickIcon: "Pick the app icon", iconSub: "On your home screen", iconOf: (n) => "App icon: " + n, back: "Back", buddyCount: (n) => `${n} buddies to pick from`, all: "All", groups: { people: "People", animals: "Animals", magic: "Magic" },
     themes: { candy: "Candy", rosewater: "Rosewater", "peach-blossom": "Peach", rocket: "Rocket", dino: "Dino", ocean: "Ocean", sunshine: "Sunshine", "mint-coral": "Mint", bright: "Bright" },
-    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn", astronaut: "Astronaut", pirate: "Pirate", puppy: "Puppy", ninja: "Ninja", princess: "Princess", robot: "Robot", panda: "Panda", dinosaur: "Dinosaur", dolphin: "Dolphin", wizard: "Wizard", knight: "Knight", dragon: "Dragon", kitten: "Kitten", lion: "Lion Cub", mermaid: "Mermaid", soccer: "Soccer Player", skateboarder: "Skater", penguin: "Penguin", planet: "Planet", monkey: "Monkey", capybara: "Capybara" },
+    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn", astronaut: "Astronaut", pirate: "Pirate", puppy: "Puppy", ninja: "Ninja", princess: "Princess", robot: "Robot", panda: "Panda", dinosaur: "Dinosaur", dolphin: "Dolphin", wizard: "Wizard", knight: "Knight", dragon: "Dragon", kitten: "Kitten", lion: "Lion Cub", mermaid: "Mermaid", soccer: "Soccer Player", skateboarder: "Skater", penguin: "Penguin", planet: "Planet", monkey: "Monkey", capybara: "Capybara", firefighter: "Firefighter", police: "Police Officer", cowboy: "Cowboy", builder: "Builder" },
     // streak pill (used by streaks.js)
     oneDay: "1 day",
     nDays: (n) => `${n} days`,
@@ -121,7 +121,7 @@ const I18N = {
     buddyOf: (n) => "Maatje: " + n,
     change: "Wijzig", isNew: "NIEUW", pickBuddy: "Kies je maatje", iconHead: "App-icoon", pickIcon: "Kies het app-icoon", iconSub: "Op je beginscherm", iconOf: (n) => "App-icoon: " + n, back: "Terug", buddyCount: (n) => `${n} maatjes om uit te kiezen`, all: "Alle", groups: { people: "Mensen", animals: "Dieren", magic: "Magie" },
     themes: { candy: "Snoep", rosewater: "Rozenwater", "peach-blossom": "Perzik", rocket: "Raket", dino: "Dino", ocean: "Oceaan", sunshine: "Zonneschijn", "mint-coral": "Munt", bright: "Helder" },
-    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn", astronaut: "Astronaut", pirate: "Piraat", puppy: "Puppy", ninja: "Ninja", princess: "Prinses", robot: "Robot", panda: "Panda", dinosaur: "Dino", dolphin: "Dolfijn", wizard: "Tovenaar", knight: "Ridder", dragon: "Draak", kitten: "Kitten", lion: "Leeuwtje", mermaid: "Zeemeermin", soccer: "Voetballer", skateboarder: "Skater", penguin: "Pinguïn", planet: "Planeet", monkey: "Aapje", capybara: "Capibara" },
+    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn", astronaut: "Astronaut", pirate: "Piraat", puppy: "Puppy", ninja: "Ninja", princess: "Prinses", robot: "Robot", panda: "Panda", dinosaur: "Dino", dolphin: "Dolfijn", wizard: "Tovenaar", knight: "Ridder", dragon: "Draak", kitten: "Kitten", lion: "Leeuwtje", mermaid: "Zeemeermin", soccer: "Voetballer", skateboarder: "Skater", penguin: "Pinguïn", planet: "Planeet", monkey: "Aapje", capybara: "Capibara", firefighter: "Brandweerman", police: "Politieagente", cowboy: "Cowboy", builder: "Bouwvakster" },
     oneDay: "1 dag",
     nDays: (n) => `${n} dagen`,
     todayDone: "✓ vandaag",
@@ -171,7 +171,7 @@ const I18N = {
     buddyOf: (n) => "Copain : " + n,
     change: "Changer", isNew: "NOUVEAU", pickBuddy: "Choisis ton copain", iconHead: "Icône de l'app", pickIcon: "Choisis l'icône de l'app", iconSub: "Sur l'écran d'accueil", iconOf: (n) => "Icône de l'app : " + n, back: "Retour", buddyCount: (n) => `${n} copains au choix`, all: "Tous", groups: { people: "Personnages", animals: "Animaux", magic: "Magie" },
     themes: { candy: "Bonbon", rosewater: "Eau de rose", "peach-blossom": "Pêche", rocket: "Fusée", dino: "Dino", ocean: "Océan", sunshine: "Soleil", "mint-coral": "Menthe", bright: "Éclatant" },
-    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne", astronaut: "Astronaute", pirate: "Pirate", puppy: "Chiot", ninja: "Ninja", princess: "Princesse", robot: "Robot", panda: "Panda", dinosaur: "Dinosaure", dolphin: "Dauphin", wizard: "Magicien", knight: "Chevalier", dragon: "Dragon", kitten: "Chaton", lion: "Lionceau", mermaid: "Sirène", soccer: "Footballeur", skateboarder: "Skateuse", penguin: "Pingouin", planet: "Planète", monkey: "Singe", capybara: "Capybara" },
+    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne", astronaut: "Astronaute", pirate: "Pirate", puppy: "Chiot", ninja: "Ninja", princess: "Princesse", robot: "Robot", panda: "Panda", dinosaur: "Dinosaure", dolphin: "Dauphin", wizard: "Magicien", knight: "Chevalier", dragon: "Dragon", kitten: "Chaton", lion: "Lionceau", mermaid: "Sirène", soccer: "Footballeur", skateboarder: "Skateuse", penguin: "Pingouin", planet: "Planète", monkey: "Singe", capybara: "Capybara", firefighter: "Pompier", police: "Policière", cowboy: "Cow-boy", builder: "Constructrice" },
     oneDay: "1 jour",
     nDays: (n) => `${n} jours`,
     todayDone: "✓ aujourd'hui",
@@ -220,7 +220,7 @@ const I18N = {
     buddyOf: (n) => "Amigo: " + n,
     change: "Cambiar", isNew: "NUEVO", pickBuddy: "Elige tu amigo", iconHead: "Icono de la app", pickIcon: "Elige el icono de la app", iconSub: "En tu pantalla de inicio", iconOf: (n) => "Icono de la app: " + n, back: "Atrás", buddyCount: (n) => `${n} amigos para elegir`, all: "Todos", groups: { people: "Personas", animals: "Animales", magic: "Magia" },
     themes: { candy: "Caramelo", rosewater: "Agua de rosas", "peach-blossom": "Melocotón", rocket: "Cohete", dino: "Dino", ocean: "Océano", sunshine: "Sol", "mint-coral": "Menta", bright: "Brillante" },
-    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio", astronaut: "Astronauta", pirate: "Pirata", puppy: "Perrito", ninja: "Ninja", princess: "Princesa", robot: "Robot", panda: "Panda", dinosaur: "Dinosaurio", dolphin: "Delfín", wizard: "Mago", knight: "Caballero", dragon: "Dragón", kitten: "Gatito", lion: "Leoncito", mermaid: "Sirena", soccer: "Futbolista", skateboarder: "Skater", penguin: "Pingüino", planet: "Planeta", monkey: "Monito", capybara: "Capibara" },
+    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio", astronaut: "Astronauta", pirate: "Pirata", puppy: "Perrito", ninja: "Ninja", princess: "Princesa", robot: "Robot", panda: "Panda", dinosaur: "Dinosaurio", dolphin: "Delfín", wizard: "Mago", knight: "Caballero", dragon: "Dragón", kitten: "Gatito", lion: "Leoncito", mermaid: "Sirena", soccer: "Futbolista", skateboarder: "Skater", penguin: "Pingüino", planet: "Planeta", monkey: "Monito", capybara: "Capibara", firefighter: "Bombero", police: "Policía", cowboy: "Vaquero", builder: "Constructora" },
     oneDay: "1 día",
     nDays: (n) => `${n} días`,
     todayDone: "✓ hoy",
@@ -270,7 +270,7 @@ const I18N = {
     buddyOf: (n) => "Freund: " + n,
     change: "Ändern", isNew: "NEU", pickBuddy: "Wähl deinen Freund", iconHead: "App-Symbol", pickIcon: "Wähl das App-Symbol", iconSub: "Auf deinem Startbildschirm", iconOf: (n) => "App-Symbol: " + n, back: "Zurück", buddyCount: (n) => `${n} Freunde zur Auswahl`, all: "Alle", groups: { people: "Menschen", animals: "Tiere", magic: "Zauber" },
     themes: { candy: "Bonbon", rosewater: "Rosenwasser", "peach-blossom": "Pfirsich", rocket: "Rakete", dino: "Dino", ocean: "Ozean", sunshine: "Sonnenschein", "mint-coral": "Minze", bright: "Knallbunt" },
-    heroes: { fairy: "Fee", "girl-dentist": "Zahnärztin", "boy-dentist": "Zahnarzt", "girl-super": "Heldin", "boy-super": "Held", unicorn: "Einhorn", astronaut: "Astronautin", pirate: "Pirat", puppy: "Hündchen", ninja: "Ninja", princess: "Prinzessin", robot: "Roboter", panda: "Panda", dinosaur: "Dinosaurier", dolphin: "Delfin", wizard: "Zauberer", knight: "Ritter", dragon: "Drache", kitten: "Kätzchen", lion: "Löwenbaby", mermaid: "Meerjungfrau", soccer: "Fußballer", skateboarder: "Skaterin", penguin: "Pinguin", planet: "Planet", monkey: "Äffchen", capybara: "Wasserschwein" },
+    heroes: { fairy: "Fee", "girl-dentist": "Zahnärztin", "boy-dentist": "Zahnarzt", "girl-super": "Heldin", "boy-super": "Held", unicorn: "Einhorn", astronaut: "Astronautin", pirate: "Pirat", puppy: "Hündchen", ninja: "Ninja", princess: "Prinzessin", robot: "Roboter", panda: "Panda", dinosaur: "Dinosaurier", dolphin: "Delfin", wizard: "Zauberer", knight: "Ritter", dragon: "Drache", kitten: "Kätzchen", lion: "Löwenbaby", mermaid: "Meerjungfrau", soccer: "Fußballer", skateboarder: "Skaterin", penguin: "Pinguin", planet: "Planet", monkey: "Äffchen", capybara: "Wasserschwein", firefighter: "Feuerwehrmann", police: "Polizistin", cowboy: "Cowboy", builder: "Bauarbeiterin" },
     oneDay: "1 Tag",
     nDays: (n) => `${n} Tage`,
     todayDone: "✓ heute",
@@ -1003,6 +1003,10 @@ const HEROES = [
   { key: "knight",       label: "Knight",       group: "people" },
   { key: "soccer",       label: "Soccer Player", group: "people" },
   { key: "skateboarder", label: "Skater",       group: "people" },
+  { key: "firefighter",  label: "Firefighter",  group: "people" },
+  { key: "police",       label: "Police Officer", group: "people" },
+  { key: "cowboy",       label: "Cowboy",       group: "people" },
+  { key: "builder",      label: "Builder",      group: "people" },
   { key: "puppy",        label: "Puppy",        group: "animals" },
   { key: "panda",        label: "Panda",        group: "animals" },
   { key: "dinosaur",     label: "Dinosaur",     group: "animals" },
@@ -1021,7 +1025,7 @@ const HEROES = [
   { key: "planet",       label: "Planet",       group: "magic" },
 ];
 // Buddies added in this release get a NEW badge in the picker.
-const NEW_HEROES = ["astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara"];
+const NEW_HEROES = ["astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara", "firefighter", "police", "cowboy", "builder"];
 let heroFilter = "all";
 
 function currentTheme() { try { return localStorage.getItem("brushBuddy.theme") || "candy"; } catch (e) { return "candy"; } }
