@@ -1,0 +1,6 @@
+# The web app is retired: people get Brush Buddy from the stores. Every URL on
+# this domain goes to the project page; the privacy URL keeps its own target
+# because the App Store listing still links it. First match wins.
+/privacy.html https://www.small-victories.co/projects/brush-buddy/privacy 301
+/privacy https://www.small-victories.co/projects/brush-buddy/privacy 301
+/* https://www.small-victories.co/projects/brush-buddy 301
