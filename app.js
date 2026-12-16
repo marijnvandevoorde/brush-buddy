@@ -19,34 +19,7 @@ const SECTIONS = [
   { key: "LF", label: "Bottom Front", center: 180, teeth: 4, type: "front", secs: 10 },
 ];
 const N_SECTIONS = SECTIONS.length;
-const RING_R = 118;
-const TEETH_SPAN = 44;      // angular spread of a section's teeth (deg)
-const ARC_SPAN_DEG = 52;    // highlight arc a touch wider than the teeth
-// Tooth types by position in the arch (front = incisors, corners = canine fangs,
-// back = molars), so the ring reads like a real set of teeth from above — but
-// stylised, kid-friendly. Dimensions + organic border-radii per type.
-const TOOTH_DIMS = {
-  incisor: { w: 13, h: 22, radii: ["34% 34% 46% 46% / 22% 22% 56% 56%", "32% 36% 44% 48% / 20% 24% 54% 58%"] },
-  canine:  { w: 12, h: 27, radii: ["50% 50% 34% 34% / 64% 64% 28% 28%", "48% 52% 36% 32% / 62% 66% 30% 26%"] },
-  molar:   { w: 20, h: 20, radii: ["38% 38% 40% 40% / 42% 42% 44% 44%", "36% 40% 38% 42% / 40% 44% 42% 46%"] },
-};
-function toothType(ang, arch) {
-  const front = arch === "top" ? 0 : 180;
-  let d = Math.abs(ang - front);
-  d = Math.min(d, 360 - d);
-  if (d <= 25) return "incisor"; // front teeth
-  if (d <= 40) return "canine";  // the fang at the corner
-  return "molar";                // back teeth
-}
-
-// Germs vanish surface-by-surface to nudge focus (outside → top → inside) without
-// hard-splitting the timer. Each surface's germs sit at a different spot on the
-// tooth (outer tip / middle / inner root-side).
-const SURF = {
-  out: { icon: "🦷", label: "Outsides",     hint: "tiny gentle circles", top: -2 },
-  top: { icon: "⬇️", label: "Chewing tops", hint: "gentle back & forth",  top: 7 },
-  in:  { icon: "👅", label: "Insides",      hint: "tiny gentle circles", top: 15 },
-};
+// Back zones are brushed outside → top → inside, fronts outside → inside.
 function sectionSurfaces(sec) { return sec.type === "front" ? ["out", "in"] : ["out", "top", "in"]; }
 
 const MOUTHS = [
@@ -89,6 +62,8 @@ const I18N = {
     sections: { UR: "Top Right", UF: "Top Front", UL: "Top Left", LL: "Bottom Left", LR: "Bottom Right", LF: "Bottom Front" },
     surf: { out: { label: "Outsides", hint: "tiny gentle circles" }, top: { label: "Chewing tops", hint: "gentle back & forth" }, in: { label: "Insides", hint: "tiny gentle circles" } },
     frontTeeth: "Front teeth",
+    first: "First:",
+    sparkling: "Every tooth is sparkling",
     insideFront: "Inside front",
     brushUpDown: "brush up & down",
     colourOf: (n) => "Colour: " + n,
@@ -138,6 +113,8 @@ const I18N = {
     sections: { UR: "Rechtsboven", UF: "Vooraan boven", UL: "Linksboven", LL: "Linksonder", LR: "Rechtsonder", LF: "Vooraan onder" },
     surf: { out: { label: "Buitenkant", hint: "kleine zachte rondjes" }, top: { label: "Kauwvlakken", hint: "zachtjes heen en weer" }, in: { label: "Binnenkant", hint: "kleine zachte rondjes" } },
     frontTeeth: "Voortanden",
+    first: "Eerst:",
+    sparkling: "Elke tand glanst",
     insideFront: "Binnenkant voor",
     brushUpDown: "poets op en neer",
     colourOf: (n) => "Kleur: " + n,
@@ -186,6 +163,8 @@ const I18N = {
     sections: { UR: "Haut droite", UF: "Haut devant", UL: "Haut gauche", LL: "Bas gauche", LR: "Bas droite", LF: "Bas devant" },
     surf: { out: { label: "Extérieur", hint: "petits cercles doux" }, top: { label: "Dessus des dents", hint: "doux va-et-vient" }, in: { label: "Intérieur", hint: "petits cercles doux" } },
     frontTeeth: "Dents de devant",
+    first: "D’abord :",
+    sparkling: "Chaque dent brille",
     insideFront: "Intérieur devant",
     brushUpDown: "brosse de haut en bas",
     colourOf: (n) => "Couleur : " + n,
@@ -233,6 +212,8 @@ const I18N = {
     sections: { UR: "Arriba derecha", UF: "Arriba delante", UL: "Arriba izquierda", LL: "Abajo izquierda", LR: "Abajo derecha", LF: "Abajo delante" },
     surf: { out: { label: "Por fuera", hint: "círculos pequeños y suaves" }, top: { label: "Parte de masticar", hint: "suave adelante y atrás" }, in: { label: "Por dentro", hint: "círculos pequeños y suaves" } },
     frontTeeth: "Dientes de delante",
+    first: "Primero:",
+    sparkling: "Cada diente brilla",
     insideFront: "Por dentro delante",
     brushUpDown: "cepilla arriba y abajo",
     colourOf: (n) => "Color: " + n,
@@ -281,6 +262,8 @@ const I18N = {
     sections: { UR: "Oben rechts", UF: "Oben vorne", UL: "Oben links", LL: "Unten links", LR: "Unten rechts", LF: "Unten vorne" },
     surf: { out: { label: "Außenseiten", hint: "kleine sanfte Kreise" }, top: { label: "Kauflächen", hint: "sanft hin und her" }, in: { label: "Innenseiten", hint: "kleine sanfte Kreise" } },
     frontTeeth: "Vorderzähne",
+    first: "Zuerst:",
+    sparkling: "Jeder Zahn glänzt",
     insideFront: "Vorne innen",
     brushUpDown: "putz auf und ab",
     colourOf: (n) => "Farbe: " + n,
@@ -323,17 +306,15 @@ window.BrushI18n = { t: t, lang: function () { return lang; } };
 // ---- Elements --------------------------------------------------------------
 const els = {
   app: document.getElementById("app"),
-  status: document.getElementById("status"),
   dots: document.getElementById("dots"),
-  teeth: document.getElementById("teeth"),
-  labels: document.getElementById("labels"),
-  arc: document.getElementById("arc"),
-  cdRing: document.getElementById("cdRing"),
-  buddyBody: document.getElementById("buddyBody"),
-  face: document.querySelector(".face"),
-  mouth: document.getElementById("mouth"),
-  says: document.getElementById("says"),
-  surfaceCue: document.getElementById("surfaceCue"),
+  scene: document.getElementById("scene"),
+  card: document.getElementById("zoneCard"),
+  zcBadge: document.getElementById("zcBadge"),
+  zcBig: document.getElementById("zcBig"),
+  zcSmall: document.getElementById("zcSmall"),
+  zcZone: document.getElementById("zcZone"),
+  zcSurf: document.getElementById("zcSurf"),
+  zcHint: document.getElementById("zcHint"),
   primary: document.getElementById("primary"),
   reset: document.getElementById("reset"),
   soundBtn: document.getElementById("soundBtn"),
@@ -341,64 +322,189 @@ const els = {
   fairy: document.getElementById("fairyLayer"),
 };
 
-// ---- Build ring, dots, labels (data-driven from SECTIONS) ------------------
-const teethBySection = [];
-const dotEls = [];
-const labelEls = [];
-function buildScene() {
-  const teethFrag = document.createDocumentFragment();
-  SECTIONS.forEach((sec, si) => {
-    const arr = [];
-    const N = sec.teeth;
-    for (let k = 0; k < N; k++) {
-      const ang = sec.center - TEETH_SPAN / 2 + k * (TEETH_SPAN / (N - 1));
-      const anchor = document.createElement("div");
-      anchor.className = "tooth-anchor";
-      anchor.style.transform = `rotate(${ang.toFixed(2)}deg) translateY(-${RING_R}px)`;
-      const tooth = document.createElement("div");
-      const type = toothType(ang, sec.key[0] === "U" ? "top" : "bottom");
-      tooth.className = "tooth " + type;
-      const dim = TOOTH_DIMS[type];
-      const w = dim.w + rnd(-1, 1.5);
-      const h = dim.h + rnd(-1.5, 1.5);
-      tooth.style.width = w.toFixed(1) + "px";
-      tooth.style.height = h.toFixed(1) + "px";
-      tooth.style.margin = `${(-h / 2).toFixed(1)}px 0 0 ${(-w / 2).toFixed(1)}px`;
-      tooth.style.borderRadius = dim.radii[(k + si) % dim.radii.length];
-      anchor.appendChild(tooth);
-      teethFrag.appendChild(anchor);
-      arr.push(tooth);
-    }
-    teethBySection.push(arr);
+// ---- The mouth: two jaws seen from above, the ring and the buddy -----------
+// One SVG, viewBox units. The jaws are superellipses (straighter sides than a
+// circle, like a real U-shaped jaw); teeth are placed by arc length along them.
+// The gap between the jaws grows with the height the layout leaves, so tall
+// phones get a roomier mouth instead of empty bands (buildScene measures it).
+const CX = 150, CY = 158;
+const ARCH_E = 2 / 3.4;
+function archCurve(dir, A, B, cy) {
+  const PH = (86 * Math.PI) / 180, N = 600, pts = [];
+  for (let i = 0; i <= N; i++) {
+    const p = -PH + (2 * PH * i) / N, s = Math.sin(p), c = Math.cos(p);
+    pts.push([CX + A * Math.sign(s) * Math.abs(s) ** ARCH_E, cy + dir * B * Math.abs(c) ** ARCH_E]);
+  }
+  const len = [0];
+  for (let i = 1; i < pts.length; i++) len.push(len[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const mid = len[N / 2];
+  const at = (s) => { // s = arc length from the midline, negative = screen left
+    const target = mid + s;
+    let i = 1; while (i < len.length - 1 && len[i] < target) i++;
+    const f = (target - len[i - 1]) / (len[i] - len[i - 1]);
+    return {
+      x: pts[i - 1][0] + f * (pts[i][0] - pts[i - 1][0]),
+      y: pts[i - 1][1] + f * (pts[i][1] - pts[i - 1][1]),
+      ang: Math.atan2(pts[i][1] - pts[i - 1][1], pts[i][0] - pts[i - 1][0]) * 180 / Math.PI,
+    };
+  };
+  return { at, half: mid, dir };
+}
+// A 5-8 year old's mouth, per side from the midline: central + lateral incisor,
+// canine, two baby molars, the 6-year molar. [width along the arch, depth]
+const TOOTH_ORDER = ["inc1", "inc2", "canine", "m1", "m2", "m6"];
+const TOOTH_DIM = {
+  U: { inc1: [17, 10], inc2: [13, 9], canine: [14, 14], m1: [16, 19], m2: [19, 22], m6: [22, 23] },
+  L: { inc1: [11, 9], inc2: [12, 9], canine: [13, 13], m1: [17, 18], m2: [20, 20], m6: [22, 21] },
+};
+// Tooth shapes seen from above in a ±10 box; -y is the cheek side.
+const MOLAR = "M-9.2,-5 C-9.6,-9.4 -5.5,-10.2 -2.4,-9.2 C-0.9,-10.2 0.9,-10.2 2.4,-9.2 C5.5,-10.2 9.6,-9.4 9.2,-5 C10.3,-2 10.3,2 9.2,5 C9.6,9.4 5.5,10.2 2.4,9.2 C0.9,10.2 -0.9,10.2 -2.4,9.2 C-5.5,10.2 -9.6,9.4 -9.2,5 C-10.3,2 -10.3,-2 -9.2,-5Z";
+const cusp = (x, y, rx, ry) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" class="cusp"/>`;
+const SHAPES = {
+  // front tooth: a flat blade, broad on the lip side, with a white biting edge
+  inc1: { d: "M-10,-5.5 Q-10,-9.6 -5.5,-9.6 L5.5,-9.6 Q10,-9.6 10,-5.5 Q9,2.5 3.5,8 Q0,10.6 -3.5,8 Q-9,2.5 -10,-5.5Z",
+    x: `<path d="M-7.6,-4.6 Q0,-6.6 7.6,-4.6" class="edge"/><ellipse cx="0" cy="4.6" rx="3" ry="2.2" class="cusp"/>`, g: "" },
+  canine: { d: "M0,-10 Q7.5,-7.5 9.6,0 Q7.5,8 0,10 Q-7.5,8 -9.6,0 Q-7.5,-7.5 0,-10Z",
+    x: `<path d="M0,-1.5 L-8,0.2 M0,-1.5 L8,0.2 M0,-1.5 L0,-8.4 M0,-1.5 L0,8" class="groove"/><circle cx="0" cy="-1.5" r="2.4" class="cusp"/>`, g: "" },
+  molar: { d: MOLAR, x: cusp(-4.5, -4.5, 3.6, 3.4) + cusp(4.5, -4.5, 3.6, 3.4) + cusp(-4.5, 4.5, 3.6, 3.4) + cusp(4.5, 4.5, 3.6, 3.4),
+    g: "M-7.5,0.4 C-3,-0.8 3,0.9 7.5,-0.3 M0,0 L-0.4,-8 M0,0 L0.4,8", pit: true },
+  m6: { d: MOLAR, x: cusp(-5.6, -4.6, 2.9, 3.4) + cusp(0, -5, 2.7, 3.2) + cusp(5.6, -4.6, 2.9, 3.4) + cusp(-3.6, 4.6, 3.9, 3.4) + cusp(3.6, 4.6, 3.9, 3.4),
+    g: "M-8,0.2 C-3,-0.6 3,0.8 8,-0.2 M-2.8,0 L-2.8,-7.8 M2.8,0 L2.8,-7.8 M0,0 L0,8", pit: true },
+};
+SHAPES.inc2 = SHAPES.inc1; SHAPES.m1 = SHAPES.m2 = SHAPES.molar;
+const toothMarkup = (sh) => `<path d="${sh.d}" class="body"/>${sh.x}${sh.g ? `<path d="${sh.g}" class="groove"/>` : ""}${sh.pit ? '<circle r="1.1" class="pit"/>' : ""}`;
+// Which teeth make each zone: [jaw, side (-1 left, 0 both, 1 right), tooth indexes].
+// Front is canine to canine, back is the three molars.
+const ZONE_TEETH = { UL: ["U", -1, [3, 4, 5]], UF: ["U", 0, [0, 1, 2]], UR: ["U", 1, [3, 4, 5]], LL: ["L", -1, [3, 4, 5]], LF: ["L", 0, [0, 1, 2]], LR: ["L", 1, [3, 4, 5]] };
 
-    // progress dot
+function germMarkup(x, y, r) {
+  const spikes = [0, 60, 120, 180, 240, 300].map((a) => { const t = (a * Math.PI) / 180; return `<circle cx="${(Math.cos(t) * r * 1.08).toFixed(1)}" cy="${(Math.sin(t) * r * 1.08).toFixed(1)}" r="${(r * 0.26).toFixed(1)}"/>`; }).join("");
+  return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><g class="germ" style="animation-delay:${(Math.random() * 1.2).toFixed(2)}s"><g fill="#5FA84A">${spikes}</g><circle r="${r}" fill="#86CB6A" stroke="#5FA84A" stroke-width="1"/><circle cx="${-r * 0.36}" cy="${-r * 0.12}" r="${r * 0.2}" fill="#21303a"/><circle cx="${r * 0.36}" cy="${-r * 0.12}" r="${r * 0.2}" fill="#21303a"/><path d="M${-r * 0.3},${r * 0.32} Q0,${r * 0.56} ${r * 0.3},${r * 0.32}" stroke="#21303a" stroke-width="1" fill="none" stroke-linecap="round"/></g></g>`;
+}
+const starMarkup = (x, y, r) => `<path d="M${x} ${y - r} Q${x + r * 0.18} ${y - r * 0.18} ${x + r} ${y} Q${x + r * 0.18} ${y + r * 0.18} ${x} ${y + r} Q${x - r * 0.18} ${y + r * 0.18} ${x - r} ${y} Q${x - r * 0.18} ${y - r * 0.18} ${x} ${y - r}Z" fill="#FFC93C"/>`;
+
+// The buddy, 100 x 112. Plaque is a soft film hugging its edges plus two spots
+// where plaque really collects (the dip between the cusps, the gap between the
+// roots); never on the face. The film fades zone by zone, the spots go at zones
+// 2 and 4, the tint whitens, and the germs on it leave at zones 1 and 4.
+const BUDDY = "M50 15 C44 6 30 4 22 9 C10 16 7 32 9 46 C11 58 15 64 17 74 C20 92 22 108 31 107 C39 106 42 86 50 86 C58 86 61 106 69 107 C78 108 80 92 83 74 C85 64 89 58 91 46 C93 32 90 16 78 9 C70 4 56 6 50 15 Z";
+const TINT = ["#F3E6C6", "#F5EBD1", "#F7F0DD", "#FAF5E8", "#FCF9F1", "#FEFCF8", "#FFFFFF"];
+const BROWS = ["M30 35 Q37 34 43.5 29.5 M56.5 29.5 Q63 34 70 35", "M31 33 Q38 31 44 32 M56 32 Q62 31 69 33", "M31 32 Q38 28.5 44 30.5 M56 30.5 Q62 28.5 69 32"];
+const SCENE_DEFS = `<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".14"/></filter>
+  <filter id="film" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <radialGradient id="cuC" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#FFFDF6"/><stop offset="1" stop-color="#EBD9B0"/></radialGradient>
+  <radialGradient id="cuW" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE8EE"/></radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".6" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="enC" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#FFFBF0"/><stop offset="1" stop-color="#EEDDB8"/></radialGradient>
+  <radialGradient id="enW" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4EEF2"/></radialGradient>
+  <clipPath id="buddyClip"><path d="${BUDDY}"/></clipPath></defs>
+  <style>.tooth .body{fill:url(#enC)} .tooth .cusp{fill:url(#cuC)} .tooth.done .body{fill:url(#enW)} .tooth.done .cusp{fill:url(#cuW)}</style>`;
+
+// Zone parts and buddy parts that render() updates; rebuilt by buildScene().
+let zoneEls = [];   // per SECTIONS index: { hl, teeth: [g], spots: [{x,y,rot,d}], r }
+let sceneEls = {};
+let sceneGap = -1;
+const dotEls = [];
+function jawGap() {
+  // viewBox height is 262 + 2 * gap for a width of 316: match the box's shape.
+  const r = els.scene.getBoundingClientRect();
+  if (!r.width || !r.height) return 0;
+  return Math.max(0, Math.min(80, Math.round((316 * r.height / r.width - 262) / 2)));
+}
+function buildScene() {
+  const g = jawGap();
+  sceneGap = g;
+  const ARCH = { U: archCurve(-1, 124, 96, 146 - g), L: archCurve(1, 112, 90, 170 + g) };
+  const vbY = 24 - g, vbH = 262 + 2 * g;
+  const placed = {};
+  ["U", "L"].forEach((a) => {
+    const raw = []; let s = 0;
+    TOOTH_ORDER.forEach((t, i) => { const [w, d] = TOOTH_DIM[a][t]; s += (i ? 2 : 1) + w / 2; raw.push({ t, s, w, d }); s += w / 2; });
+    const k = (ARCH[a].half * 0.93) / s;
+    placed[a] = raw.map((r) => ({ t: r.t, s: r.s * k, w: r.w * k, d: r.d * k }));
+  });
+  const seg = (arch, s0, s1) => {
+    const pts = [];
+    for (let i = 0; i <= 28; i++) { const p = arch.at(s0 + ((s1 - s0) * i) / 28); pts.push(p.x.toFixed(1) + "," + p.y.toFixed(1)); }
+    return "M" + pts.join(" L");
+  };
+  const local = (p, rot, ox, oy) => { const r = (rot * Math.PI) / 180; return [p.x + Math.cos(r) * ox - Math.sin(r) * oy, p.y + Math.sin(r) * ox + Math.cos(r) * oy]; };
+
+  let gums = "", hls = "", teeth = "", tags = "", stars = "";
+  ["U", "L"].forEach((a) => { const end = ARCH[a].half * 0.93 - 6, d = seg(ARCH[a], -end, end); gums += `<path d="${d}" class="gum-rim"/><path d="${d}" class="gum"/>`; });
+  const zoneInfo = SECTIONS.map((sec, q) => {
+    const [a, side, idx] = ZONE_TEETH[sec.key], arch = ARCH[a];
+    const list = [];
+    (side === 0 ? [-1, 1] : [side]).forEach((sd) => idx.forEach((i) => list.push({ ...placed[a][i], s: placed[a][i].s * sd })));
+    list.sort((p, r) => p.s - r.s);
+    const lim = arch.half * 0.93 - 6, f = list[0], l = list[list.length - 1];
+    const s0 = Math.max(-lim, f.s - f.w / 2 + 1), s1 = Math.min(lim, l.s + l.w / 2 - 1);
+    hls += `<path d="${seg(arch, s0, s1)}" class="gum-hl" data-z="${q}"/>`;
+    const spots = list.map((t) => {
+      const p = arch.at(t.s), rot = arch.dir === -1 ? p.ang : p.ang + 180;
+      teeth += `<g transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)}) rotate(${rot.toFixed(1)}) scale(${(t.w / 20).toFixed(3)},${(t.d / 20).toFixed(3)})" class="tooth" data-z="${q}">${toothMarkup(SHAPES[t.t])}</g>`;
+      return { p, rot, d: t.d };
+    });
+    const mid = arch.at((s0 + s1) / 2), mrot = arch.dir === -1 ? mid.ang : mid.ang + 180;
+    if (q === 0) { const [bx, by] = local(mid, mrot, 0, -27); tags = `<g id="startTag" transform="translate(${bx.toFixed(1)},${by.toFixed(1)})"><circle r="10.5" class="tag"/><text y="4.6" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="14" fill="#fff">1</text></g>`; }
+    const [sx, sy] = local(mid, mrot, 9, -24); stars += starMarkup(sx, sy, 5);
+    return { spots, r: list.length > 3 ? 4.8 : 5.8, local };
+  });
+
+  const R = Math.min(84, 68 + g * 0.6), bs = (0.94 * R) / 70;
+  const buddySparkles = [[97, 8, 9], [1, 30, 6], [99, 76, 6], [4, 98, 7]].map(([x, y, r]) => starMarkup(x, y, r)).join("");
+  els.scene.setAttribute("viewBox", `-8 ${vbY} 316 ${vbH}`);
+  els.scene.innerHTML = `${SCENE_DEFS}
+    <ellipse cx="${CX}" cy="${CY}" rx="160" ry="${(vbH / 2).toFixed(0)}" fill="url(#glow)"/>${gums}${hls}
+    <g class="teeth">${teeth}</g><g id="germLayer"></g><g id="toothStars" class="stars">${stars}</g>${tags}
+    <circle cx="${CX}" cy="${CY}" r="${R}" class="ring-bg"/><circle cx="${CX}" cy="${CY}" r="${R - 4}" fill="#fff" opacity=".55"/>
+    <circle cx="${CX}" cy="${CY}" r="${R}" class="ring-track"/>
+    <circle id="ringFg" cx="${CX}" cy="${CY}" r="${R}" class="ring-fg" transform="rotate(-90 ${CX} ${CY})"/>
+    <circle id="ringKnob" r="6.5" class="ring-knob"/>
+    <g transform="translate(${(CX - 50 * bs).toFixed(1)},${(CY - 57 * bs).toFixed(1)}) scale(${bs.toFixed(3)})"><g class="buddy-float"><g id="buddyBody" class="buddy-body">
+      <path id="buddyFill" d="${BUDDY}" stroke="rgba(107,58,86,.2)" stroke-width="1.6" filter="url(#sh)"/>
+      <g id="buddyFilm" clip-path="url(#buddyClip)"><path d="${BUDDY}" fill="none" stroke="#D8B45A" stroke-width="16" opacity=".5" filter="url(#film)"/>
+        <g fill="#D3AC50" opacity=".55" filter="url(#film)"><ellipse id="spotTop" cx="50" cy="13" rx="12" ry="6"/><ellipse id="spotRoot" cx="50" cy="96" rx="7" ry="10"/></g></g>
+      <g clip-path="url(#buddyClip)"><path id="buddyShine" d="M24 16 C17 22 15 31 19 38 C26 32 30 25 30 20 C29 17 27 15 24 16Z" fill="#fff"/>
+        <path id="buddyShine2" d="M80 20 Q86 30 84 44" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/></g>
+      <path id="buddyBrows" stroke="#2A2A2A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <g class="eyes"><ellipse cx="38.5" cy="47" rx="6.3" ry="8.2" fill="#2A2A2A"/><ellipse cx="61.5" cy="47" rx="6.3" ry="8.2" fill="#2A2A2A"/>
+      <circle cx="36.6" cy="43.8" r="2.3" fill="#fff"/><circle cx="59.6" cy="43.8" r="2.3" fill="#fff"/></g>
+      <ellipse cx="27" cy="59" rx="6" ry="4" fill="#F6A6A6" opacity=".85"/><ellipse cx="73" cy="59" rx="6" ry="4" fill="#F6A6A6" opacity=".85"/>
+      <g transform="translate(35,54) scale(.3)"><path id="mouth" stroke="#2A2A2A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g id="buddyGerm1">${germMarkup(14, 30, 5.5)}</g><g id="buddyGerm2">${germMarkup(87, 70, 5.5)}</g>
+      <g id="buddySparkles" class="stars">${buddySparkles}</g>
+    </g></g></g>`;
+
+  const $ = (id) => els.scene.querySelector("#" + id);
+  zoneEls = zoneInfo.map((z, q) => ({
+    ...z,
+    hl: els.scene.querySelector(`.gum-hl[data-z="${q}"]`),
+    teeth: Array.from(els.scene.querySelectorAll(`.tooth[data-z="${q}"]`)),
+  }));
+  sceneEls = {
+    germs: $("germLayer"), toothStars: $("toothStars"), startTag: $("startTag"),
+    ringFg: $("ringFg"), knob: $("ringKnob"), R, circ: 2 * Math.PI * R,
+    body: $("buddyBody"), fill: $("buddyFill"), film: $("buddyFilm"), spotTop: $("spotTop"), spotRoot: $("spotRoot"),
+    shine: $("buddyShine"), shine2: $("buddyShine2"), brows: $("buddyBrows"), mouth: $("mouth"),
+    germ1: $("buddyGerm1"), germ2: $("buddyGerm2"), sparkles: $("buddySparkles"),
+  };
+  els.buddyBody = sceneEls.body;
+  // the germ layer is new and empty: let updateBrushing() put this surface's germs back
+  activeGerms = []; germWindowTotal = 0; currentWindow = -1;
+}
+function buildDots() {
+  SECTIONS.forEach(() => {
     const dot = document.createElement("span");
     dot.className = "dot";
     els.dots.appendChild(dot);
     dotEls.push(dot);
-
-    // label positioned around the ring at the section's center angle
-    const rad = (sec.center * Math.PI) / 180;
-    const x = 160 + 150 * Math.sin(rad);
-    const y = 160 - 150 * Math.cos(rad);
-    const lab = document.createElement("div");
-    // Side labels sit beside the ring and would run under the mascot in
-    // languages with longer words, so they get a width cap and wrap instead.
-    lab.className = "qlabel" + (sec.type === "back" ? " side" : "");
-    lab.textContent = t().sections[sec.key];
-    lab.style.left = x.toFixed(1) + "px";
-    lab.style.top = y.toFixed(1) + "px";
-    els.labels.appendChild(lab);
-    labelEls.push(lab);
   });
-  els.teeth.appendChild(teethFrag);
 }
-
-// ---- Ring geometry ---------------------------------------------------------
-const CD_CIRC = 2 * Math.PI * 46;
-const ARC_CIRC = 2 * Math.PI * RING_R;
-els.cdRing.style.strokeDasharray = CD_CIRC.toFixed(2);
-els.arc.style.strokeDasharray = `${(ARC_CIRC * ARC_SPAN_DEG / 360).toFixed(2)} ${ARC_CIRC.toFixed(2)}`;
+// Re-fit the mouth when the space for it changes (rotation, split screen).
+if (window.ResizeObserver) {
+  new ResizeObserver(() => { if (Math.abs(jawGap() - sceneGap) > 2) { buildScene(); render(); } }).observe(els.scene);
+}
 
 // ---- Settings: sound + calm mode ------------------------------------------
 let soundOn = true;
@@ -456,106 +562,41 @@ function releaseWake() { try { wakeLock && wakeLock.release(); } catch (e) {} wa
 // ---- Buddy reaction --------------------------------------------------------
 let cheerTimer = null;
 function cheerBuddy() {
-  els.buddyBody.classList.remove("cheer");
-  void els.buddyBody.offsetWidth;
-  els.buddyBody.classList.add("cheer");
+  const b = els.buddyBody;
+  b.classList.remove("cheer");
+  b.getBoundingClientRect(); // restart the animation
+  b.classList.add("cheer");
   clearTimeout(cheerTimer);
   cheerTimer = setTimeout(() => els.buddyBody.classList.remove("cheer"), 600);
 }
 
 // ---- Germs (scrub-away, sequenced by surface) ------------------------------
+// One germ per tooth of the zone, on the side to brush: the cheek edge, the
+// middle (chewing top) or the tongue edge, in the tooth's own coordinates.
 let activeGerms = [];
 let germWindowTotal = 0;
 let currentWindow = -1;
-const GERM_SIZE = 12;
 function spawnGermsForSurface(sectionIdx, surfKey) {
   clearGerms();
-  teethBySection[sectionIdx].forEach((tooth) => {
-    // Each ring tooth points radially outward: its top edge is the OUTER (cheek)
-    // tip and its bottom edge is the INNER (tongue) end. Position germs relative
-    // to the tooth's own size so "outside/top/inside" land correctly on every
-    // tooth shape (incisor / canine / molar).
-    const w = parseFloat(tooth.style.width) || 16;
-    const h = parseFloat(tooth.style.height) || 24;
-    let top;
-    if (surfKey === "out") top = -1;                 // outer tip (cheek side)
-    else if (surfKey === "in") top = h - GERM_SIZE + 1; // inner end (tongue side)
-    else top = (h - GERM_SIZE) / 2;                  // chewing surface (middle)
-    const left = (w - GERM_SIZE) / 2;
-    const germ = document.createElement("span");
-    germ.className = "germ";
-    germ.style.left = (left + (Math.random() * 1.2 - 0.6)).toFixed(1) + "px";
-    germ.style.top = (top + (Math.random() * 1.2 - 0.6)).toFixed(1) + "px";
-    germ.style.animationDelay = (Math.random() * 1.2).toFixed(2) + "s";
-    tooth.appendChild(germ);
-    activeGerms.push(germ);
+  const z = zoneEls[sectionIdx];
+  const off = { out: -0.34, top: 0, in: 0.34 }[surfKey];
+  z.spots.forEach((t) => {
+    const [x, y] = z.local(t.p, t.rot, 0, off * t.d);
+    sceneEls.germs.insertAdjacentHTML("beforeend", germMarkup(x, y, z.r));
+    activeGerms.push(sceneEls.germs.lastElementChild);
   });
   germWindowTotal = activeGerms.length;
 }
 function popGerm() {
   const germ = activeGerms.pop();
   if (!germ) return;
-  germ.classList.add("pop");
+  germ.firstElementChild.classList.add("pop");
   setTimeout(() => germ.remove(), 320);
 }
 function clearGerms() {
-  activeGerms.forEach((g) => g.remove());
   activeGerms = [];
   germWindowTotal = 0;
-  els.teeth.querySelectorAll(".germ").forEach((g) => g.remove());
-}
-
-// ---- Dirt on the tooth mascot (fades as it gets clean & happy) -------------
-// One smudge per section, scattered over the crown, so a smudge fades each time
-// a section is completed. Every smudge is generated with a random blobby shape,
-// size, tint, rotation and a few scattered sand grains, so no two are alike.
-const DIRT = [
-  { l: 26, t: 24, s: 16 }, { l: 56, t: 22, s: 13 }, { l: 22, t: 46, s: 15 },
-  { l: 60, t: 44, s: 14 }, { l: 34, t: 60, s: 14 }, { l: 50, t: 58, s: 12 },
-];
-const EARTH = ["#BE9A5E", "#C9A874", "#B0894C", "#B6884A", "#C4A06A", "#A87C42"];
-const rnd = (a, b) => a + Math.random() * (b - a);
-function blobRadius() {
-  const v = () => Math.round(rnd(34, 66));
-  return `${v()}% ${v()}% ${v()}% ${v()}% / ${v()}% ${v()}% ${v()}% ${v()}%`;
-}
-const dirtEls = [];
-function buildDirt() {
-  const dirt = document.getElementById("dirt");
-  DIRT.forEach((d, i) => {
-    const w = d.s + rnd(-3, 4);
-    const h = d.s * rnd(0.7, 0.95) + rnd(-2, 3);
-    const sp = document.createElement("span");
-    sp.className = "dirt-spot";
-    sp.style.left = (d.l + rnd(-3, 3)).toFixed(1) + "px";
-    sp.style.top = (d.t + rnd(-3, 3)).toFixed(1) + "px";
-    sp.style.width = w.toFixed(1) + "px";
-    sp.style.height = h.toFixed(1) + "px";
-    sp.style.background = EARTH[(Math.random() * EARTH.length) | 0];
-    sp.style.borderRadius = blobRadius();
-    sp.style.boxShadow = "inset -1px -2px 1px rgba(0,0,0,0.16)";
-    sp.style.setProperty("--rot", Math.round(rnd(-35, 35)) + "deg");
-    sp.style.transitionDelay = (i * 0.05).toFixed(2) + "s";
-    // a few random sand grains around the smudge
-    const grains = 2 + ((Math.random() * 2) | 0);
-    for (let g = 0; g < grains; g++) {
-      const gs = rnd(2, 5);
-      const gr = document.createElement("span");
-      gr.className = "dirt-grain";
-      gr.style.width = gs.toFixed(1) + "px";
-      gr.style.height = gs.toFixed(1) + "px";
-      gr.style.left = (rnd(-4, w - gs + 4)).toFixed(1) + "px";
-      gr.style.top = (rnd(-4, h - gs + 4)).toFixed(1) + "px";
-      gr.style.borderRadius = blobRadius();
-      sp.appendChild(gr);
-    }
-    dirt.appendChild(sp);
-    dirtEls.push(sp);
-  });
-}
-function updateDirt() {
-  const cleaned = done ? dirtEls.length : (started ? si : 0);
-  dirtEls.forEach((d, i) => d.classList.toggle("clean", i < cleaned));
+  if (sceneEls.germs) sceneEls.germs.innerHTML = "";
 }
 
 // ---- State machine ---------------------------------------------------------
@@ -579,19 +620,11 @@ function enterSection(i, announce) {
   if (announce) { cheerBuddy(); sectionBeep(); buzz([110, 50, 110]); }
 }
 
-// Drives the surface cue + the surface-sequenced germs. Within a section the
-// single countdown ring keeps running (no hard 18-way split); germs simply move
-// outside → top → inside and vanish as the child scrubs.
-function surfaceLabel(sec, surfKey) {
-  const d = t();
-  const s = SURF[surfKey];
-  if (sec.type === "front") {
-    return `${surfKey === "in" ? "↕️" : "🦷"} ${surfKey === "in" ? d.insideFront : d.frontTeeth} · ${d.brushUpDown}`;
-  }
-  return `${s.icon} ${d.surf[surfKey].label} · ${d.surf[surfKey].hint}`;
-}
+// Drives the zone card's surface row + the surface-sequenced germs. Within a
+// section the single countdown ring keeps running (no hard 18-way split); germs
+// simply move outside → top → inside and vanish as the child scrubs.
 function updateBrushing() {
-  if (!started || done || timeLeft == null) { els.surfaceCue.textContent = ""; currentWindow = -1; return; }
+  if (!started || done || timeLeft == null) { currentWindow = -1; return -1; }
   const sec = SECTIONS[si];
   const surfaces = sectionSurfaces(sec);
   const winLen = sec.secs / surfaces.length;
@@ -602,45 +635,93 @@ function updateBrushing() {
     spawnGermsForSurface(si, surfaces[win]);
     if (into > 0.5) surfaceTick(); // soft "move to the next surface" cue
   }
-  els.surfaceCue.textContent = surfaceLabel(sec, surfaces[win]);
   // scrub this surface's germs away across its sub-window
   const inWinRemain = winLen - (into - win * winLen);
   const target = Math.ceil(germWindowTotal * (inWinRemain / winLen));
   while (activeGerms.length > target) popGerm();
+  return win;
+}
+
+// A tooth seen from the side, with the part to brush drawn in colour.
+const SURF_TOOTH = `<path d="M5 6 Q5 2 9 2 Q12 3.5 15 2 Q19 2 19 6 Q19 11 17 13 L16 21 Q15 23 14 21 L12 15 L10 21 Q9 23 8 21 L7 13 Q5 11 5 6Z" fill="#fff" stroke="rgba(107,58,86,.35)" stroke-width="1.3"/>`;
+const SURF_EDGE = { out: "M2.5 4 Q1.5 9 4.5 13.5", top: "M6 0.4 Q12 -0.8 18 0.4", in: "M21.5 4 Q22.5 9 19.5 13.5" };
+function surfChip(s, state) {
+  return `<span class="zc-chip ${state}"><svg viewBox="0 -2 24 26" aria-hidden="true">${SURF_TOOTH}<path d="${SURF_EDGE[s]}" class="zc-edge" fill="none" stroke-width="3" stroke-linecap="round"/></svg></span>`;
+}
+function renderCard(win) {
+  const d = t();
+  const phase = !started ? "ready" : done ? "done" : "brushing";
+  els.card.className = "zcard " + phase;
+  els.zcBadge.className = "zc-badge " + phase;
+  els.zcSurf.innerHTML = "";
+  if (phase === "ready") {
+    els.zcBadge.style.setProperty("--p", "0%");
+    els.zcBig.textContent = "2"; els.zcSmall.textContent = "min";
+    els.zcZone.textContent = d.says[0];
+    els.zcHint.textContent = d.first + " " + d.sections[SECTIONS[0].key];
+    return;
+  }
+  if (phase === "done") {
+    els.zcBadge.style.setProperty("--p", "100%");
+    els.zcBig.textContent = "✓"; els.zcSmall.textContent = "";
+    els.zcZone.textContent = d.says[4];
+    els.zcHint.textContent = d.sparkling;
+    return;
+  }
+  const sec = SECTIONS[si], surfaces = sectionSurfaces(sec), k = surfaces[Math.max(0, win)];
+  els.zcBadge.style.setProperty("--p", (si / N_SECTIONS * 100).toFixed(1) + "%");
+  els.zcBig.textContent = String(si + 1); els.zcSmall.textContent = "/" + N_SECTIONS;
+  els.zcZone.textContent = d.sections[sec.key];
+  els.zcSurf.innerHTML = surfaces.map((s, i) => surfChip(s, i < win ? "past" : i === win ? "on" : "")).join("") + "<strong></strong>";
+  els.zcSurf.lastChild.textContent = d.surf[k].label;
+  els.zcHint.textContent = sec.type === "front" ? d.brushUpDown : d.surf[k].hint;
 }
 
 function render() {
   const mood = moodIndex();
-  els.status.textContent = !started ? t().ready : done ? t().done : t().sectionOf(si + 1, N_SECTIONS);
+  els.app.dataset.phase = !started ? "ready" : done ? "done" : "brushing";
 
   for (let q = 0; q < N_SECTIONS; q++) {
     const active = started && !done && q === si;
     const completed = done || (started && q < si);
     dotEls[q].classList.toggle("active", active);
     dotEls[q].classList.toggle("done", completed);
-    labelEls[q].classList.toggle("active", active);
-    labelEls[q].classList.toggle("done", completed);
-    teethBySection[q].forEach((t) => {
-      t.classList.toggle("active", active);
-      t.classList.toggle("done", completed);
+    zoneEls[q].hl.classList.toggle("on", active);
+    zoneEls[q].hl.classList.toggle("next", !started && q === 0);
+    zoneEls[q].teeth.forEach((tooth) => {
+      tooth.classList.toggle("active", active);
+      tooth.classList.toggle("done", completed);
     });
   }
+  sceneEls.startTag.style.display = started ? "none" : "";
+  sceneEls.toothStars.style.display = done ? "" : "none";
 
-  const arcVisible = started && !done;
-  els.arc.classList.toggle("show", arcVisible);
-  if (arcVisible) els.arc.style.transform = `rotate(${SECTIONS[si].center - 116}deg)`;
+  // countdown ring around the buddy, with a knob at its end while brushing
+  const frac = (started && !done && timeLeft != null) ? (timeLeft / curSecs()) : 1;
+  sceneEls.ringFg.style.strokeDasharray = `${(sceneEls.circ * frac).toFixed(1)} ${sceneEls.circ.toFixed(1)}`;
+  sceneEls.ringFg.classList.toggle("happy", done);
+  const brushing = started && !done, th = 2 * Math.PI * frac;
+  sceneEls.knob.style.display = brushing ? "" : "none";
+  sceneEls.knob.setAttribute("cx", (CX + sceneEls.R * Math.sin(th)).toFixed(1));
+  sceneEls.knob.setAttribute("cy", (CY - sceneEls.R * Math.cos(th)).toFixed(1));
 
-  const frac = (started && !done && timeLeft != null) ? (timeLeft / curSecs()) : (done ? 0 : 1);
-  els.cdRing.style.strokeDashoffset = (CD_CIRC * (1 - frac)).toFixed(2);
-
-  els.face.classList.toggle("sad", mood === 0);
+  // buddy: whitens and loses its film, spots and germs zone by zone
+  const cleaned = done ? N_SECTIONS : started ? si : 0;
+  sceneEls.fill.setAttribute("fill", TINT[cleaned]);
+  sceneEls.film.setAttribute("opacity", ((N_SECTIONS - cleaned) / N_SECTIONS).toFixed(2));
+  sceneEls.spotTop.style.opacity = cleaned < 2 ? 1 : 0;
+  sceneEls.spotRoot.style.opacity = cleaned < 4 ? 1 : 0;
+  sceneEls.shine.setAttribute("opacity", done ? 1 : 0.75);
+  sceneEls.shine2.style.display = done ? "" : "none";
+  sceneEls.germ1.style.display = cleaned === 0 ? "" : "none";
+  sceneEls.germ2.style.display = cleaned < 4 ? "" : "none";
+  sceneEls.sparkles.style.display = done ? "" : "none";
+  sceneEls.brows.setAttribute("d", BROWS[Math.min(2, mood)]);
+  sceneEls.mouth.setAttribute("d", MOUTHS[mood]);
+  sceneEls.mouth.classList.toggle("open", mood >= 4);
   els.buddyBody.classList.toggle("excited", done);
-  els.mouth.setAttribute("d", MOUTHS[mood]);
-  els.mouth.setAttribute("fill", mood >= 4 ? "var(--mouth-excited)" : "transparent");
-  els.says.textContent = t().says[mood];
 
-  updateDirt();
-  updateBrushing();
+  renderCard(updateBrushing());
 
   els.primary.textContent = !started ? t().start : done ? t().again : running ? t().pause : t().resume;
 }
@@ -1082,11 +1163,10 @@ function applyI18n() {
   if (xClose) xClose.setAttribute("aria-label", d.close);
   const card = document.getElementById("settingsCard");
   if (card) card.setAttribute("aria-label", d.settings);
-  els.buddyBody.setAttribute("aria-label", d.buddyImg);
-  els.reset.textContent = d.startOver;
-  labelEls.forEach((lab, i) => { lab.textContent = d.sections[SECTIONS[i].key]; });
+  els.scene.setAttribute("aria-label", d.buddyImg);
+  els.reset.setAttribute("aria-label", d.startOver); els.reset.title = d.startOver;
   applyCalm();  // refresh the calm-button title in the new language
-  render();     // status, says, primary button, surface cue
+  render();     // zone card, primary button
 }
 
 function setLang(key) {
@@ -1239,8 +1319,8 @@ els.reset.addEventListener("click", dropReview);
 reviewEl.addEventListener("click", (e) => { if (e.target === reviewEl) closeReview(); });
 
 // ---- Init ------------------------------------------------------------------
+buildDots();
 buildScene();
-buildDirt();
 applyTheme(currentTheme());
 setAppIcons(currentHero());
 buildSettings();
