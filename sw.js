@@ -1,6 +1,6 @@
 /* Brush Buddy service worker — offline-first caching. */
-const CACHE = "brush-buddy-v23";
-const HEROES = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn", "astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin"];
+const CACHE = "brush-buddy-v25";
+const HEROES = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn", "astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey"];
 const ASSETS = [
   ".",
   "index.html",
@@ -17,14 +17,14 @@ const ASSETS = [
   "fonts/baloo2-latin-ext.woff2",
   "fonts/nunito-latin.woff2",
   "fonts/nunito-latin-ext.woff2",
-  ...HEROES.map((h) => `manifest-${h}.webmanifest`),
+  ...HEROES.map((h) => `manifests/${h}.webmanifest`),
 ];
 // Optional hero art, clips + per-buddy icons — cached if present; missing must NOT fail install.
 const OPTIONAL = [
-  ...HEROES.map((h) => `hero-${h}.webm`),
+  ...HEROES.map((h) => `heroes/${h}.webm`),
   // WebKit cannot decode the WebM's alpha plane and takes these instead.
-  ...HEROES.map((h) => `hero-${h}.mp4`),
-  ...HEROES.map((h) => `hero-${h}.png`),
+  ...HEROES.map((h) => `heroes/${h}.mp4`),
+  ...HEROES.map((h) => `heroes/${h}.png`),
   ...HEROES.flatMap((h) => [
     `icons/hero-${h}-64.png`, `icons/hero-${h}-192.png`, `icons/hero-${h}-512.png`,
     `icons/hero-${h}-maskable-512.png`, `icons/hero-${h}-apple-180.png`,

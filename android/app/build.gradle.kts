@@ -76,9 +76,8 @@ val syncWebAssets by tasks.registering(Exec::class) {
     workingDir = repoRoot
     commandLine("./scripts/sync-web-assets.sh", File(projectDir, "src/main/assets/www").absolutePath)
     inputs.files(fileTree(repoRoot) {
-        include("index.html", "styles.css", "fonts.css", "*.js", "*.webmanifest",
-                "hero-*.png", "hero-*.webm")
-        include("fonts/**", "icons/**")
+        include("index.html", "styles.css", "fonts.css", "*.js", "*.webmanifest")
+        include("fonts/**", "icons/**", "heroes/**", "manifests/**")
         exclude("sw.js")
     })
     outputs.dir(File(projectDir, "src/main/assets/www"))

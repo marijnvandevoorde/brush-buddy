@@ -18,7 +18,7 @@ SRC=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 # privacy.html is web-only — the stores link to the policy on small-victories.co.
 FILES="index.html styles.css fonts.css app.js streak-logic.js streaks.js manifest.webmanifest"
 DIRS="fonts icons"
-HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin"
+HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin planet monkey"
 
 [ -f "$SRC/index.html" ] || { echo "error: no index.html at $SRC" >&2; exit 1; }
 
@@ -27,12 +27,13 @@ mkdir -p "$DEST"
 
 for f in $FILES; do cp "$SRC/$f" "$DEST/$f"; done
 for d in $DIRS;  do cp -R "$SRC/$d" "$DEST/$d"; done
+mkdir -p "$DEST/heroes" "$DEST/manifests"
 for h in $HEROES; do
-  cp "$SRC/manifest-$h.webmanifest" "$DEST/"
-  cp "$SRC/hero-$h.png"  "$DEST/"
-  cp "$SRC/hero-$h.webm" "$DEST/"
+  cp "$SRC/manifests/$h.webmanifest" "$DEST/manifests/"
+  cp "$SRC/heroes/$h.png"  "$DEST/heroes/"
+  cp "$SRC/heroes/$h.webm" "$DEST/heroes/"
   # HEVC-with-alpha twin for WebKit; see scripts/make-hero-clips.sh.
-  cp "$SRC/hero-$h.mp4"  "$DEST/"
+  cp "$SRC/heroes/$h.mp4"  "$DEST/heroes/"
 done
 
 # A stray absolute URL in anything the browser parses would mean the app tries to

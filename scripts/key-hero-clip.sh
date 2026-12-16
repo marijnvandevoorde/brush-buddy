@@ -2,7 +2,7 @@
 # Turn a raw green-screen Veo clip into a transparent hero master (VP9 WebM with alpha).
 #
 #   scripts/key-hero-clip.sh <raw.mp4> <name> <start-seconds> <end-seconds> [speed] [all]
-#   scripts/key-hero-clip.sh video_unicorn_raw.mp4 unicorn 1.0 4.5 2   -> hero-unicorn.webm
+#   scripts/key-hero-clip.sh art/videos/unicorn.mp4 unicorn 1.0 4.5 2   -> heroes/unicorn.webm
 #
 # speed (default 1) speeds the cut up; the other heroes are 1.2-1.9 s long.
 # all: cap green at max(red, blue) everywhere inside the mascot too. Use it for a
@@ -10,7 +10,7 @@
 # reflections (a glossy visor) or a see-through motion swoosh.
 #
 # Then run scripts/make-hero-clips.sh for the HEVC copy WebKit needs, and pick a
-# thumbnail frame for hero-<name>.png.
+# thumbnail with scripts/hero-thumb.sh.
 #
 # Raw clips come from veo3ai.io (Veo 3.1 Lite, 9:16, 720p) on a #00FF00 background;
 # the prompt is in scripts/video_prompt.md.
@@ -42,6 +42,6 @@ chromakey=0x00FF00:0.18:0.06,format=gbrap,geq=r='r(X,Y)':b='b(X,Y)':a='alpha(X,Y
 [m]alphaextract,erosion,erosion,erosion,erosion,gblur=sigma=2,format=gbrap[mask];\
 [ds][k][mask]maskedmerge,format=yuva420p" \
   -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 0 -crf 32 -row-mt 1 -auto-alt-ref 0 \
-  "hero-$name.webm"
+  "heroes/$name.webm"
 
-echo "hero-$name.webm: $(( $(stat -f%z "hero-$name.webm") / 1024 )) KB"
+echo "heroes/$name.webm: $(( $(stat -f%z "heroes/$name.webm") / 1024 )) KB"

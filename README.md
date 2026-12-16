@@ -66,22 +66,40 @@ anywhere static (Netlify reads `_headers` too; GitHub Pages ignores it).
 ```
 index.html                 # markup + SVG scene (teeth, ring, smiley)
 styles.css                 # styling & animations
-app.js                     # timer, quadrant logic, face states, sound, confetti
+app.js                     # timer, quadrant logic, face states, sound, confetti, buddy picker
+streak-logic.js, streaks.js # brushing streaks (tested by streak-logic.test.js)
 manifest.webmanifest       # PWA metadata (defaults to the fairy buddy)
-manifest-<buddy>.webmanifest # one per buddy, referencing that buddy's icons
 sw.js                      # offline caching service worker
-icons/hero-<buddy>-*.png   # app icons, one set per buddy mascot
+heroes/<buddy>.webm|.mp4|.png # buddy clips (VP9 with alpha, HEVC with alpha for WebKit) + thumbnail
+manifests/<buddy>.webmanifest # one per buddy, referencing that buddy's icons
+icons/hero-<buddy>-*.png   # web app icons, one set per buddy
+icons/app-<buddy>-180.png  # previews of the iOS app icons, for the app-icon picker
+fonts/                     # self-hosted fonts
+scripts/                   # buddy art pipeline, web-asset sync for the native apps
+ios/, android/             # native wrappers around the same web app
+store/                     # store listings, screenshots and their capture scripts
+art/                       # (git-ignored) raw Gemini stills, Flow clips, full-res frames
 ```
 
-### Per-buddy home-screen icon
+### Adding a buddy
 
-The installed app icon follows the buddy chosen in **Settings**. When a buddy
-is picked, `app.js` swaps `<link rel="manifest">` (Android reads this at install)
-and `<link rel="apple-touch-icon">` (iOS reads this at "Add to Home Screen"), so
-the mascot you pick becomes the home-screen icon. Pick your buddy *before*
-adding to the home screen — an already-installed icon can't be changed (an OS
-limitation, not app behaviour). Icons are generated from the `hero-<buddy>.png`
-art by `genheroes.py`.
+`scripts/video_prompt.md` has the prompts and the steps: key the green-screen
+clip (`scripts/key-hero-clip.sh`), make the HEVC copy
+(`scripts/make-hero-clips.sh`), the thumbnail (`scripts/hero-thumb.sh`) and the
+icons (`scripts/genheroes.py`, and `IOS=1` for the iOS app-icon sets), then add
+the buddy to the HEROES lists in `app.js`, `sw.js` and
+`scripts/sync-web-assets.sh`.
+
+### Home-screen icon
+
+On the web, the installed icon follows the buddy chosen in **Settings**: `app.js`
+swaps `<link rel="manifest">` (Android reads this at install) and
+`<link rel="apple-touch-icon">` (iOS reads this at "Add to Home Screen"). Pick
+your buddy *before* adding to the home screen; an installed icon can't change.
+
+The iOS app has its own **App icon** picker in Settings: every buddy has an
+`AppIcon-<buddy>` set in `ios/BrushBuddy/Assets.xcassets`, switched with
+`setAlternateIconName` (iOS then shows its own "icon changed" alert).
 
 ## License
 

@@ -1,8 +1,8 @@
 #!/bin/sh
 # Regenerate the HEVC-with-alpha copies of the hero clips from the VP9 masters.
 #
-#   scripts/make-hero-clips.sh                       # every hero-*.webm
-#   scripts/make-hero-clips.sh hero-pirate.webm      # just these
+#   scripts/make-hero-clips.sh                       # every heroes/*.webm
+#   scripts/make-hero-clips.sh heroes/pirate.webm    # just these
 #
 # The masters are VP9-in-WebM with a separate alpha plane (alpha_mode=1), which
 # Chrome and Firefox composite and WebKit does not. WebKit instead wants HEVC
@@ -32,14 +32,15 @@ command -v avconvert >/dev/null || { echo "error: avconvert missing (macOS only)
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
-[ $# -gt 0 ] || set -- hero-*.webm
+[ $# -gt 0 ] || set -- heroes/*.webm
 for src in "$@"; do
   base="${src%.webm}"
+  tmp="$TMP/$(basename "$base")"
   ffmpeg -y -v error -c:v libvpx-vp9 -i "$src" \
-    -c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le -an "$TMP/$base.mov"
-  avconvert -s "$TMP/$base.mov" -o "$TMP/$base-hevc.mov" \
+    -c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le -an "$tmp.mov"
+  avconvert -s "$tmp.mov" -o "$tmp-hevc.mov" \
     -p PresetHEVCHighestQualityWithAlpha --replace >/dev/null 2>&1
-  mv "$TMP/$base-hevc.mov" "$base.mp4"
+  mv "$tmp-hevc.mov" "$base.mp4"
   printf "%-26s %6s KB -> %-24s %6s KB\n" \
     "$src" "$(( $(stat -f%z "$src") / 1024 ))" "$base.mp4" "$(( $(stat -f%z "$base.mp4") / 1024 ))"
 done
