@@ -23,11 +23,28 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Tablets in portrait: scale the whole phone-sized layout up instead of leaving a
+   440px column in the middle of a big screen. zoom scales viewport units too,
+   hence the division in .app's min-height. */
+:root { --zoom: 1; }
+/* Not on iOS (-webkit-touch-callout is iOS-only): WebKit zooms boxes but not
+   text, so the iOS app zooms natively instead (WKWebView pageZoom, see
+   GameViewController). --zoom only feeds the min-height division below. */
+@supports not (-webkit-touch-callout: none) {
+@media (min-width: 560px) and (min-height: 900px) { :root { --zoom: 1.3; } body { zoom: 1.3; } }
+@media (min-width: 700px) and (min-height: 1100px) { :root { --zoom: 1.6; } body { zoom: 1.6; } }
+@media (min-width: 900px) and (min-height: 1300px) { :root { --zoom: 1.9; } body { zoom: 1.9; } }
+/* Landscape tablets: height is the limit, so a smaller step (the layout needs
+   about 640 CSS px of height). Still one centred column, never stretched. */
+@media (orientation: landscape) and (min-width: 1000px) and (min-height: 760px) { :root { --zoom: 1.15; } body { zoom: 1.15; } }
+@media (orientation: landscape) and (min-width: 1200px) and (min-height: 960px) { :root { --zoom: 1.4; } body { zoom: 1.4; } }
+}
+
 .app {
   position: relative;
   width: 100%;
   max-width: 440px;
-  min-height: 100dvh;
+  min-height: calc(100dvh / var(--zoom));
   margin: 0 auto;
   background: var(--bg);
   display: flex;

@@ -8,4 +8,4 @@
 set -eu
 
 "${SRCROOT}/../scripts/sync-web-assets.sh" \
-  "${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/www"
+  "${BUILT_PRODUCTS_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/www" mp4

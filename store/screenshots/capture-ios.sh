@@ -10,9 +10,8 @@
 # The two-minute brushing timer is fast-forwarded through the app's own tick(),
 # so a full run costs milliseconds rather than two minutes per shot.
 #
-# The device list covers the sizes App Store Connect asks for. A 6.9" iPhone
-# set plus a 13" iPad set is all that is required; the 6.3" iPhone is extra
-# material to choose from.
+# The device list covers the sizes App Store Connect asks for: a 6.9" iPhone
+# set plus a 13" iPad set is all that is required.
 #   6.9" iPhone  1320x2868 portrait / 2868x1320 landscape
 #   6.3" iPhone  1206x2622 portrait / 2622x1206 landscape
 #   13"  iPad    2064x2752 portrait / 2752x2064 landscape
@@ -34,15 +33,15 @@ SCENE_TIMEOUT=45
 # shop window. Add landscape rows here if that ever changes.
 DEVICES=(
   "iphone-6.9-portrait|iPhone 17 Pro Max|portrait"
-  "iphone-6.3-portrait|iPhone 17|portrait"
   "ipad-13-portrait|iPad Pro 13-inch (M4)|portrait"
 )
 
+# In listing order: App Store Connect shows them as uploaded, up to 10.
 SCENES=(
-  ready brushing brushing_late finale streak
-  settings buddies buddy_super theme_ocean
-  ready_nl brushing_nl brushing_late_nl finale_nl streak_nl
-  settings_nl buddies_nl buddy_super_nl theme_ocean_nl
+  ready brushing finale_dragon picker app_icons
+  finale_mermaid streak finale_planet theme_ocean finale_soccer
+  ready_nl brushing_nl finale_dragon_nl picker_nl app_icons_nl
+  finale_mermaid_nl streak_nl finale_planet_nl theme_ocean_nl finale_soccer_nl
 )
 [[ $# -gt 0 ]] && SCENES=("$@")
 

@@ -210,10 +210,10 @@ M = int(sys.argv[3]) if len(sys.argv) > 3 else 1024
 os.makedirs(out_dir, exist_ok=True)
 if os.environ.get("IOS"):
     # iOS app icons: one opaque 1024 square each (iOS rounds the corners), mascot bigger
-    # than the maskable safe zone. Strip the alpha channel afterwards: the App Store
+    # than the maskable safe zone (FILL=0.52 for Android's adaptive-icon circle). Strip the alpha channel afterwards: the App Store
     # rejects icons that have one.
     for hero in heroes:
-        write_png(f"{out_dir}/hero-{hero}-1024.png", to_rgba(render_master(hero, 1024, 0.76), 0.0))
+        write_png(f"{out_dir}/hero-{hero}-1024.png", to_rgba(render_master(hero, 1024, float(os.environ.get("FILL", 0.76))), 0.0))
         print("wrote", hero)
     sys.exit(0)
 for hero in heroes:

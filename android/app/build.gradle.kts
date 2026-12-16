@@ -74,7 +74,7 @@ android {
 val syncWebAssets by tasks.registering(Exec::class) {
     val repoRoot = rootProject.file("..")
     workingDir = repoRoot
-    commandLine("./scripts/sync-web-assets.sh", File(projectDir, "src/main/assets/www").absolutePath)
+    commandLine("./scripts/sync-web-assets.sh", File(projectDir, "src/main/assets/www").absolutePath, "webm")
     inputs.files(fileTree(repoRoot) {
         include("index.html", "styles.css", "fonts.css", "*.js", "*.webmanifest")
         include("fonts/**", "icons/**", "heroes/**", "manifests/**")

@@ -3,6 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <script>
+    // iPad: the layout is a phone-sized column (about 460 x 700 CSS px). WebKit
+    // zooms boxes but not text with CSS zoom (styles.css uses that elsewhere), so
+    // here a narrower layout viewport makes WebKit scale the whole page to fit.
+    (function () {
+      if (!CSS.supports("-webkit-touch-callout", "none")) return;
+      var meta = document.querySelector('meta[name="viewport"]');
+      function fit() {
+        var land = matchMedia("(orientation: landscape)").matches;
+        var w = land ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+        var h = land ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+        var z = Math.max(1, Math.min(h / 700, w / 460));
+        meta.setAttribute("content", z > 1.05
+          ? "width=" + Math.round(w / z) + ", viewport-fit=cover, user-scalable=no"
+          : "width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no");
+      }
+      fit();
+      addEventListener("orientationchange", function () { setTimeout(fit, 50); });
+    })();
+  </script>
   <meta name="theme-color" content="#FF6FAE" />
   <title>Brush Buddy</title>
   <!-- The web version is unlisted: people should get the app from the stores. -->

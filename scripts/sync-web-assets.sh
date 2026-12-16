@@ -2,7 +2,12 @@
 # Mirror the canonical web app at the repo root into a native wrapper's asset
 # directory.
 #
-#   scripts/sync-web-assets.sh <destination-dir>
+#   scripts/sync-web-assets.sh <destination-dir> [webm|mp4]
+#
+# The optional second argument names the one clip format a wrapper ships. Each
+# engine only ever plays one of them (see heroSources() in app.js): Android's
+# WebView is Chrome and plays the VP9 .webm, iOS is WebKit and plays the HEVC
+# .mp4, so shipping both doubles the download for nothing.
 #
 # The repo root is the single source of truth. Both wrappers call this, so a
 # change to the web app reaches Android and iOS the same way and neither can
@@ -10,7 +15,8 @@
 # is fetched at runtime, so the wrappers work with the device offline.
 set -eu
 
-DEST=${1:?usage: sync-web-assets.sh <destination-dir>}
+DEST=${1:?usage: sync-web-assets.sh <destination-dir> [webm|mp4]}
+ONLY=${2:-}
 SRC=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 
 # sw.js is deliberately excluded: the wrappers serve every file from inside the
@@ -31,9 +37,9 @@ mkdir -p "$DEST/heroes" "$DEST/manifests"
 for h in $HEROES; do
   cp "$SRC/manifests/$h.webmanifest" "$DEST/manifests/"
   cp "$SRC/heroes/$h.png"  "$DEST/heroes/"
-  cp "$SRC/heroes/$h.webm" "$DEST/heroes/"
+  [ "$ONLY" = mp4 ] || cp "$SRC/heroes/$h.webm" "$DEST/heroes/"
   # HEVC-with-alpha twin for WebKit; see scripts/make-hero-clips.sh.
-  cp "$SRC/heroes/$h.mp4"  "$DEST/heroes/"
+  [ "$ONLY" = webm ] || cp "$SRC/heroes/$h.mp4"  "$DEST/heroes/"
 done
 
 # A stray absolute URL in anything the browser parses would mean the app tries to
