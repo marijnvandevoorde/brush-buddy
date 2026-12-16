@@ -16,8 +16,8 @@ from importlib import import_module
 pu = import_module("play-upload")  # token() and call() from scripts/play-upload.py
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SHOTS = ["ready", "brushing", "finale_dragon", "picker", "brushing_late",
-         "finale_mermaid", "streak", "finale_planet", "theme_ocean", "finale_soccer"]
+SHOTS = ["ready", "brushing", "finale_dragon", "picker",   # Play takes at most 8 per device type
+         "finale_mermaid", "streak", "finale_planet", "theme_ocean"]
 TYPES = {"phoneScreenshots": "phone-portrait", "sevenInchScreenshots": "tablet-7-portrait",
          "tenInchScreenshots": "tablet-10-portrait"}
 
