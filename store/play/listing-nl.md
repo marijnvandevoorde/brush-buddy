@@ -79,7 +79,7 @@ AANPASBAAR AAN JOUW KIND
 • Een rustmodus die het trillen en de drukkere animaties uitzet, voor kinderen
   die dat te veel vinden.
 • Geluid aan of uit, met zachte tikjes in plaats van deuntjes.
-• Vier talen: Nederlands, Engels, Frans en Spaans.
+• Vijf talen: Nederlands, Engels, Frans, Spaans en Duits.
 
 VOOR OUDERS
 

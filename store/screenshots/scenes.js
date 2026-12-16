@@ -182,16 +182,18 @@
     };
   });
 
-  // Dutch twin of every scene. The App Store shows screenshots per locale, so a
+  // Dutch and German twins of every scene. The App Store shows screenshots per locale, so a
   // Dutch listing carrying English UI shots looks unfinished — every scene needs
   // both, not just the text-heavy ones.
   ["ready", "brushing", "brushing_late", "finale", "streak",
    "settings", "buddies", "buddy_super", "theme_ocean", "picker", "app_icons",
    "finale_dragon", "finale_mermaid", "finale_planet", "finale_soccer", "finale_unicorn"].forEach(function (name) {
-    SCENES[name + "_nl"] = async function () {
-      await setLanguage("nl");
-      await SCENES[name]();
-    };
+    ["nl", "de"].forEach(function (code) {
+      SCENES[name + "_" + code] = async function () {
+        await setLanguage(code);
+        await SCENES[name]();
+      };
+    });
   });
 
   // Every finale counts as a completed brush, so a few shots in, the grown-ups'

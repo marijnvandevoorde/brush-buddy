@@ -75,7 +75,7 @@ MADE TO SUIT YOUR CHILD
 • A calm mode that turns off the buzzing and the livelier animation, for
   children who find that too much.
 • Sound on or off, with soft cues rather than jingles.
-• Four languages: English, Dutch, French and Spanish.
+• Five languages: English, Dutch, French, Spanish and German.
 
 FOR PARENTS
 
