@@ -6,8 +6,9 @@
                                          and the full description from store/play/listing-<lang>.md
 
 Each listing language gets the shots in its own language where they exist
-(<scene>_<lang>.png), else the English ones. Changes go live on the store
-listing once Google has reviewed them, independent of any app release.
+(<scene>_<lang>.png), else the English ones. --upload sends the change for
+review straight away: without managed publishing on, Play refuses to hold it
+(changesNotSentForReview). Run it when the release that shows this design goes out.
 """
 import json, os, re, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -63,7 +64,7 @@ def main():
                         open(f, "rb").read(), "image/png")
     if upload:
         pu.call(tok, "POST", f"{pu.API}/edits/{edit}:commit")
-        print("committed: Play reviews the listing change before it shows")
+        print("committed: sent for review")
     else:
         pu.call(tok, "DELETE", f"{pu.API}/edits/{edit}")
         print("dry run: nothing changed")
