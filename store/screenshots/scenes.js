@@ -77,11 +77,11 @@
 
   async function pickBuddy(key) {
     await openSettings();
-    var grid = $("#heroGrid");
-    var idx = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn"].indexOf(key);
-    var btn = grid && grid.children[idx];
+    await tap("#buddyRow");
+    await wait(320);       // picker slide
+    var btn = $('.hero-pick[data-hero="' + key + '"]');
     if (!btn) throw new Error("scene: no buddy " + key);
-    await tap(btn);        // also closes settings and previews the buddy
+    await tap(btn);        // also closes picker + settings and previews the buddy
     await wait(400);
   }
 
@@ -151,6 +151,21 @@
       await wait(500);
     },
 
+    /** The buddy picker: every buddy, grouped, the NEW ones badged. */
+    async picker() {
+      await openSettings();
+      await tap("#buddyRow");
+      await wait(500);
+    },
+
+    /** iOS app only: the app-icon picker (the row is hidden without the native bridge). */
+    async app_icons() {
+      await openSettings();
+      if ($("#iconRow").hidden) throw new Error("no app-icon picker outside the iOS app");
+      await tap("#iconRow");
+      await wait(500);
+    },
+
     /** A different buddy chosen, previewing over the home screen. */
     async buddy_super() {
       await pickBuddy("boy-super");
@@ -158,15 +173,27 @@
     },
   };
 
-  // Dutch twin of every scene. The App Store shows screenshots per locale, so a
+  // The finish with other buddies, to show the range.
+  ["dragon", "mermaid", "planet", "soccer", "unicorn"].forEach(function (key) {
+    SCENES["finale_" + key] = async function () {
+      await pickBuddy(key);
+      await wait(2500);   // let the preview clip play out and fade
+      await SCENES.finale();
+    };
+  });
+
+  // Dutch and German twins of every scene. The App Store shows screenshots per locale, so a
   // Dutch listing carrying English UI shots looks unfinished — every scene needs
   // both, not just the text-heavy ones.
   ["ready", "brushing", "brushing_late", "finale", "streak",
-   "settings", "buddies", "buddy_super", "theme_ocean"].forEach(function (name) {
-    SCENES[name + "_nl"] = async function () {
-      await setLanguage("nl");
-      await SCENES[name]();
-    };
+   "settings", "buddies", "buddy_super", "theme_ocean", "picker", "app_icons",
+   "finale_dragon", "finale_mermaid", "finale_planet", "finale_soccer", "finale_unicorn"].forEach(function (name) {
+    ["nl", "de"].forEach(function (code) {
+      SCENES[name + "_" + code] = async function () {
+        await setLanguage(code);
+        await SCENES[name]();
+      };
+    });
   });
 
   // Every finale counts as a completed brush, so a few shots in, the grown-ups'

@@ -3,16 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <script>
+    // iPad: the layout is a phone-sized column (about 460 x 700 CSS px). WebKit
+    // zooms boxes but not text with CSS zoom (styles.css uses that elsewhere), so
+    // here a narrower layout viewport makes WebKit scale the whole page to fit.
+    (function () {
+      if (!CSS.supports("-webkit-touch-callout", "none")) return;
+      var meta = document.querySelector('meta[name="viewport"]');
+      function fit() {
+        var land = matchMedia("(orientation: landscape)").matches;
+        var w = land ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+        var h = land ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+        var z = Math.max(1, Math.min(h / 700, w / 460));
+        meta.setAttribute("content", z > 1.05
+          ? "width=" + Math.round(w / z) + ", viewport-fit=cover, user-scalable=no"
+          : "width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no");
+      }
+      fit();
+      addEventListener("orientationchange", function () { setTimeout(fit, 50); });
+    })();
+  </script>
   <meta name="theme-color" content="#FF6FAE" />
   <title>Brush Buddy</title>
   <!-- The web version is unlisted: people should get the app from the stores. -->
   <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content="A friendly mascot that guides kids through brushing each quadrant of their teeth for two minutes." />
 
-  <!-- PWA — defaults to the fairy buddy; app.js swaps these to the chosen buddy -->
+  <!-- PWA — defaults to the girl dentist; app.js swaps these to the chosen buddy -->
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" href="icons/hero-fairy-64.png" />
-  <link rel="apple-touch-icon" href="icons/hero-fairy-apple-180.png" />
+  <link rel="icon" href="icons/hero-girl-dentist-64.png" />
+  <link rel="apple-touch-icon" href="icons/hero-girl-dentist-apple-180.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Brush Buddy" />
@@ -115,7 +135,22 @@
         <h3 id="colourHead">Colour</h3>
         <div id="themeGrid" class="theme-grid"></div>
         <h3 id="buddyHead">Buddy</h3>
-        <div id="heroGrid" class="hero-grid"></div>
+        <button id="buddyRow" class="buddy-row"></button>
+        <!-- iOS app only: shown by app.js when the native icon bridge is there -->
+        <h3 id="iconHead" hidden>App icon</h3>
+        <button id="iconRow" class="buddy-row" hidden></button>
+      </div>
+    </div>
+
+    <!-- buddy picker: opened from the Buddy row in settings (built by app.js) -->
+    <div id="picker" class="picker" hidden>
+      <div class="picker-card" role="dialog" aria-labelledby="pickerTitle">
+        <div class="picker-head">
+          <button id="pickerBack" class="settings-x" aria-label="Back"><svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <h2 id="pickerTitle">Pick your buddy</h2>
+        </div>
+        <div id="pickerChips" class="picker-chips"></div>
+        <div id="pickerBody" class="picker-body"></div>
       </div>
     </div>
 

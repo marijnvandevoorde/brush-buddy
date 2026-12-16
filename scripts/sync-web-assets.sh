@@ -2,7 +2,12 @@
 # Mirror the canonical web app at the repo root into a native wrapper's asset
 # directory.
 #
-#   scripts/sync-web-assets.sh <destination-dir>
+#   scripts/sync-web-assets.sh <destination-dir> [webm|mp4]
+#
+# The optional second argument names the one clip format a wrapper ships. Each
+# engine only ever plays one of them (see heroSources() in app.js): Android's
+# WebView is Chrome and plays the VP9 .webm, iOS is WebKit and plays the HEVC
+# .mp4, so shipping both doubles the download for nothing.
 #
 # The repo root is the single source of truth. Both wrappers call this, so a
 # change to the web app reaches Android and iOS the same way and neither can
@@ -10,7 +15,8 @@
 # is fetched at runtime, so the wrappers work with the device offline.
 set -eu
 
-DEST=${1:?usage: sync-web-assets.sh <destination-dir>}
+DEST=${1:?usage: sync-web-assets.sh <destination-dir> [webm|mp4]}
+ONLY=${2:-}
 SRC=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 
 # sw.js is deliberately excluded: the wrappers serve every file from inside the
@@ -18,7 +24,7 @@ SRC=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 # privacy.html is web-only — the stores link to the policy on small-victories.co.
 FILES="index.html styles.css fonts.css app.js streak-logic.js streaks.js manifest.webmanifest"
 DIRS="fonts icons"
-HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn"
+HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin planet monkey"
 
 [ -f "$SRC/index.html" ] || { echo "error: no index.html at $SRC" >&2; exit 1; }
 
@@ -27,12 +33,13 @@ mkdir -p "$DEST"
 
 for f in $FILES; do cp "$SRC/$f" "$DEST/$f"; done
 for d in $DIRS;  do cp -R "$SRC/$d" "$DEST/$d"; done
+mkdir -p "$DEST/heroes" "$DEST/manifests"
 for h in $HEROES; do
-  cp "$SRC/manifest-$h.webmanifest" "$DEST/"
-  cp "$SRC/hero-$h.png"  "$DEST/"
-  cp "$SRC/hero-$h.webm" "$DEST/"
+  cp "$SRC/manifests/$h.webmanifest" "$DEST/manifests/"
+  cp "$SRC/heroes/$h.png"  "$DEST/heroes/"
+  [ "$ONLY" = mp4 ] || cp "$SRC/heroes/$h.webm" "$DEST/heroes/"
   # HEVC-with-alpha twin for WebKit; see scripts/make-hero-clips.sh.
-  cp "$SRC/hero-$h.mp4"  "$DEST/"
+  [ "$ONLY" = webm ] || cp "$SRC/heroes/$h.mp4"  "$DEST/heroes/"
 done
 
 # A stray absolute URL in anything the browser parses would mean the app tries to

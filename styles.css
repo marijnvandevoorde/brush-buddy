@@ -23,11 +23,28 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Tablets in portrait: scale the whole phone-sized layout up instead of leaving a
+   440px column in the middle of a big screen. zoom scales viewport units too,
+   hence the division in .app's min-height. */
+:root { --zoom: 1; }
+/* Not on iOS (-webkit-touch-callout is iOS-only): WebKit zooms boxes but not
+   text, so the iOS app zooms natively instead (WKWebView pageZoom, see
+   GameViewController). --zoom only feeds the min-height division below. */
+@supports not (-webkit-touch-callout: none) {
+@media (min-width: 560px) and (min-height: 900px) { :root { --zoom: 1.3; } body { zoom: 1.3; } }
+@media (min-width: 700px) and (min-height: 1100px) { :root { --zoom: 1.6; } body { zoom: 1.6; } }
+@media (min-width: 900px) and (min-height: 1300px) { :root { --zoom: 1.9; } body { zoom: 1.9; } }
+/* Landscape tablets: height is the limit, so a smaller step (the layout needs
+   about 640 CSS px of height). Still one centred column, never stretched. */
+@media (orientation: landscape) and (min-width: 1000px) and (min-height: 760px) { :root { --zoom: 1.15; } body { zoom: 1.15; } }
+@media (orientation: landscape) and (min-width: 1200px) and (min-height: 960px) { :root { --zoom: 1.4; } body { zoom: 1.4; } }
+}
+
 .app {
   position: relative;
   width: 100%;
   max-width: 440px;
-  min-height: 100dvh;
+  min-height: calc(100dvh / var(--zoom));
   margin: 0 auto;
   background: var(--bg);
   display: flex;
@@ -342,6 +359,7 @@ body {
   font-size: 12px; font-weight: 900; color: rgba(0,0,0,0.5);
 }
 .lang-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.lang-pick:last-child:nth-child(odd) { grid-column: 1 / -1; } /* odd count: last one spans the row */
 .lang-pick {
   cursor: pointer; border: none; background: rgba(0,0,0,0.04);
   border-radius: 14px; padding: 11px 8px;
@@ -349,15 +367,60 @@ body {
 }
 .lang-pick.sel { background: color-mix(in srgb, var(--accent) 22%, #fff); box-shadow: 0 0 0 2px var(--accent); }
 
-.hero-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.hero-pick {
-  cursor: pointer; border: none; background: rgba(0,0,0,0.04);
-  border-radius: 14px; padding: 6px 4px 4px;
-  display: flex; flex-direction: column; align-items: center; gap: 2px;
+/* Buddy row in settings: the current buddy + "Change", opens the picker. */
+.buddy-row {
+  width: 100%; cursor: pointer; border: none; text-align: left; color: var(--text);
+  display: flex; align-items: center; gap: 14px; padding: 10px 14px 10px 10px;
+  border-radius: 18px; background: color-mix(in srgb, var(--accent) 18%, #fff);
+  box-shadow: 0 0 0 2px var(--accent);
 }
-.hero-pick img { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 10px; display: block; }
-.hero-pick span { font: 700 9.5px/1.1 'Nunito', sans-serif; color: var(--text); text-align: center; }
-.hero-pick.sel { background: color-mix(in srgb, var(--accent) 22%, #fff); box-shadow: 0 0 0 2px var(--accent); }
+.buddy-row[hidden], #iconHead[hidden] { display: none; }
+.buddy-row img { width: 64px; height: 64px; border-radius: 14px; display: block; flex: none; }
+.buddy-row-text { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.buddy-row-text b { font: 800 19px/1.1 'Baloo 2', cursive; }
+.buddy-row-text small { font: 700 12.5px/1.2 'Nunito', sans-serif; opacity: .75; }
+.buddy-row-go { display: flex; align-items: center; gap: 5px; font: 700 15px/1 'Baloo 2', cursive; }
+
+/* Full-screen buddy picker, above settings. */
+.picker { position: fixed; inset: 0; z-index: 31; display: flex; justify-content: center; background: rgba(20,10,20,0.34); }
+.picker[hidden] { display: none; }
+.picker-card {
+  width: 100%; max-width: 440px; height: 100%; background: #fff;
+  display: flex; flex-direction: column;
+  padding-top: env(safe-area-inset-top);
+  animation: sheet-up .25s ease;
+}
+.picker-head { display: flex; align-items: center; gap: 10px; padding: 14px 16px 10px; }
+.picker-head .settings-x { width: 44px; height: 44px; flex: none; display: flex; align-items: center; justify-content: center; }
+.picker-head h2 { margin: 0; font: 800 24px/1.1 'Baloo 2', cursive; color: var(--text); }
+.picker-chips { display: flex; gap: 8px; padding: 0 16px 12px; overflow-x: auto; flex: none; scrollbar-width: none; }
+.picker-chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none; cursor: pointer; border: none; height: 44px; padding: 0 15px; border-radius: 22px;
+  background: rgba(0,0,0,0.05); color: var(--text);
+  display: flex; align-items: center; gap: 6px; font: 700 16px/1 'Baloo 2', cursive;
+}
+.chip small { font: 800 12px/1 'Nunito', sans-serif; opacity: .7; }
+.chip.sel { background: var(--text); color: #fff; }
+.picker-body { flex: 1; overflow-y: auto; padding: 0 16px calc(24px + env(safe-area-inset-bottom)); }
+.picker-body h3 {
+  margin: 8px 2px 8px; font-family: 'Baloo 2', cursive; font-size: 13px;
+  text-transform: uppercase; letter-spacing: .5px; opacity: .65; color: var(--text);
+}
+.hero-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+.hero-pick {
+  position: relative; cursor: pointer; border: none; background: rgba(0,0,0,0.04);
+  border-radius: 18px; padding: 6px 6px 8px;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+}
+.hero-pick img { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 13px; display: block; }
+.hero-pick img.app-icon { border-radius: 22.5%; }  /* the iOS home-screen squircle, near enough */
+.hero-pick span { font: 700 14px/1.1 'Baloo 2', cursive; color: var(--text); text-align: center; }
+.hero-pick.sel { background: color-mix(in srgb, var(--accent) 22%, #fff); box-shadow: 0 0 0 3px var(--accent); }
+.badge-new {
+  position: absolute; top: 2px; right: 2px; padding: 3px 7px; border-radius: 9px;
+  background: var(--text); color: #fff; font: 800 10px/1 'Nunito', sans-serif; font-style: normal; letter-spacing: .4px;
+}
 
 /* ---- Landscape / short viewport ------------------------------------------
    From Android 16 the platform ignores an app's orientation lock on large

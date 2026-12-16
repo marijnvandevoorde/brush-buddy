@@ -1,13 +1,16 @@
 #!/bin/sh
 # Turn a raw green-screen Veo clip into a transparent hero master (VP9 WebM with alpha).
 #
-#   scripts/key-hero-clip.sh <raw.mp4> <name> <start-seconds> <end-seconds> [speed]
-#   scripts/key-hero-clip.sh video_unicorn_raw.mp4 unicorn 1.0 4.5 2   -> hero-unicorn.webm
+#   scripts/key-hero-clip.sh <raw.mp4> <name> <start-seconds> <end-seconds> [speed] [all]
+#   scripts/key-hero-clip.sh art/videos/unicorn.mp4 unicorn 1.0 4.5 2   -> heroes/unicorn.webm
 #
 # speed (default 1) speeds the cut up; the other heroes are 1.2-1.9 s long.
+# all: cap green at max(red, blue) everywhere inside the mascot too. Use it for a
+# mascot with no mint/teal (it turns those grey-teal) that picks up green
+# reflections (a glossy visor) or a see-through motion swoosh.
 #
 # Then run scripts/make-hero-clips.sh for the HEVC copy WebKit needs, and pick a
-# thumbnail frame for hero-<name>.png.
+# thumbnail with scripts/hero-thumb.sh.
 #
 # Raw clips come from veo3ai.io (Veo 3.1 Lite, 9:16, 720p) on a #00FF00 background;
 # the prompt is in scripts/video_prompt.md.
@@ -23,7 +26,10 @@
 set -eu
 
 [ $# -ge 4 ] || { sed -n '2,7p' "$0" >&2; exit 2; }
-src=$(cd "$(dirname "$1")" && pwd)/$(basename "$1") name=$2 start=$3 end=$4 speed=${5:-1}
+src=$(cd "$(dirname "$1")" && pwd)/$(basename "$1") name=$2 start=$3 end=$4 speed=${5:-1} spill=${6:-}
+
+inner="if(lt(b(X,Y),r(X,Y)),min(g(X,Y),r(X,Y)),g(X,Y))"
+[ "$spill" = all ] && inner="min(g(X,Y),max(r(X,Y),b(X,Y)))"
 
 cd "$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
 command -v ffmpeg >/dev/null || { echo "error: ffmpeg not installed" >&2; exit 1; }
@@ -31,11 +37,11 @@ command -v ffmpeg >/dev/null || { echo "error: ffmpeg not installed" >&2; exit 1
 ffmpeg -y -v error -ss "$start" -to "$end" -i "$src" -an \
   -filter_complex "[0:v]setpts=PTS/$speed,\
 drawbox=x=iw-230:y=ih-80:w=230:h=80:color=0x00FF00:t=fill,\
-chromakey=0x00FF00:0.18:0.06,format=gbrap,geq=r='r(X,Y)':b='b(X,Y)':a='alpha(X,Y)':g='if(lt(b(X,Y),r(X,Y)),min(g(X,Y),r(X,Y)),g(X,Y))',split=3[k][d][m];\
+chromakey=0x00FF00:0.18:0.06,format=gbrap,geq=r='r(X,Y)':b='b(X,Y)':a='alpha(X,Y)':g='$inner',split=3[k][d][m];\
 [d]despill=type=green:mix=0.6:expand=0.1[ds];\
 [m]alphaextract,erosion,erosion,erosion,erosion,gblur=sigma=2,format=gbrap[mask];\
 [ds][k][mask]maskedmerge,format=yuva420p" \
   -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 0 -crf 32 -row-mt 1 -auto-alt-ref 0 \
-  "hero-$name.webm"
+  "heroes/$name.webm"
 
-echo "hero-$name.webm: $(( $(stat -f%z "hero-$name.webm") / 1024 )) KB"
+echo "heroes/$name.webm: $(( $(stat -f%z "heroes/$name.webm") / 1024 )) KB"

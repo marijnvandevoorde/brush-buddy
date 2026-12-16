@@ -93,8 +93,9 @@ const I18N = {
     brushUpDown: "brush up & down",
     colourOf: (n) => "Colour: " + n,
     buddyOf: (n) => "Buddy: " + n,
+    change: "Change", isNew: "NEW", pickBuddy: "Pick your buddy", iconHead: "App icon", pickIcon: "Pick the app icon", iconSub: "On your home screen", iconOf: (n) => "App icon: " + n, back: "Back", buddyCount: (n) => `${n} buddies to pick from`, all: "All", groups: { people: "People", animals: "Animals", magic: "Magic" },
     themes: { candy: "Candy", rosewater: "Rosewater", "peach-blossom": "Peach", rocket: "Rocket", dino: "Dino", ocean: "Ocean", sunshine: "Sunshine", "mint-coral": "Mint", bright: "Bright" },
-    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn" },
+    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn", astronaut: "Astronaut", pirate: "Pirate", puppy: "Puppy", ninja: "Ninja", princess: "Princess", robot: "Robot", panda: "Panda", dinosaur: "Dinosaur", dolphin: "Dolphin", wizard: "Wizard", knight: "Knight", dragon: "Dragon", kitten: "Kitten", lion: "Lion Cub", mermaid: "Mermaid", soccer: "Soccer Player", skateboarder: "Skater", penguin: "Penguin", planet: "Planet", monkey: "Monkey" },
     // streak pill (used by streaks.js)
     oneDay: "1 day",
     nDays: (n) => `${n} days`,
@@ -141,8 +142,9 @@ const I18N = {
     brushUpDown: "poets op en neer",
     colourOf: (n) => "Kleur: " + n,
     buddyOf: (n) => "Maatje: " + n,
+    change: "Wijzig", isNew: "NIEUW", pickBuddy: "Kies je maatje", iconHead: "App-icoon", pickIcon: "Kies het app-icoon", iconSub: "Op je beginscherm", iconOf: (n) => "App-icoon: " + n, back: "Terug", buddyCount: (n) => `${n} maatjes om uit te kiezen`, all: "Alle", groups: { people: "Mensen", animals: "Dieren", magic: "Magie" },
     themes: { candy: "Snoep", rosewater: "Rozenwater", "peach-blossom": "Perzik", rocket: "Raket", dino: "Dino", ocean: "Oceaan", sunshine: "Zonneschijn", "mint-coral": "Munt", bright: "Helder" },
-    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn" },
+    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn", astronaut: "Astronaut", pirate: "Piraat", puppy: "Puppy", ninja: "Ninja", princess: "Prinses", robot: "Robot", panda: "Panda", dinosaur: "Dino", dolphin: "Dolfijn", wizard: "Tovenaar", knight: "Ridder", dragon: "Draak", kitten: "Kitten", lion: "Leeuwtje", mermaid: "Zeemeermin", soccer: "Voetballer", skateboarder: "Skater", penguin: "Pinguïn", planet: "Planeet", monkey: "Aapje" },
     oneDay: "1 dag",
     nDays: (n) => `${n} dagen`,
     todayDone: "✓ vandaag",
@@ -188,8 +190,9 @@ const I18N = {
     brushUpDown: "brosse de haut en bas",
     colourOf: (n) => "Couleur : " + n,
     buddyOf: (n) => "Copain : " + n,
+    change: "Changer", isNew: "NOUVEAU", pickBuddy: "Choisis ton copain", iconHead: "Icône de l'app", pickIcon: "Choisis l'icône de l'app", iconSub: "Sur l'écran d'accueil", iconOf: (n) => "Icône de l'app : " + n, back: "Retour", buddyCount: (n) => `${n} copains au choix`, all: "Tous", groups: { people: "Personnages", animals: "Animaux", magic: "Magie" },
     themes: { candy: "Bonbon", rosewater: "Eau de rose", "peach-blossom": "Pêche", rocket: "Fusée", dino: "Dino", ocean: "Océan", sunshine: "Soleil", "mint-coral": "Menthe", bright: "Éclatant" },
-    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne" },
+    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne", astronaut: "Astronaute", pirate: "Pirate", puppy: "Chiot", ninja: "Ninja", princess: "Princesse", robot: "Robot", panda: "Panda", dinosaur: "Dinosaure", dolphin: "Dauphin", wizard: "Magicien", knight: "Chevalier", dragon: "Dragon", kitten: "Chaton", lion: "Lionceau", mermaid: "Sirène", soccer: "Footballeur", skateboarder: "Skateuse", penguin: "Pingouin", planet: "Planète", monkey: "Singe" },
     oneDay: "1 jour",
     nDays: (n) => `${n} jours`,
     todayDone: "✓ aujourd'hui",
@@ -234,8 +237,9 @@ const I18N = {
     brushUpDown: "cepilla arriba y abajo",
     colourOf: (n) => "Color: " + n,
     buddyOf: (n) => "Amigo: " + n,
+    change: "Cambiar", isNew: "NUEVO", pickBuddy: "Elige tu amigo", iconHead: "Icono de la app", pickIcon: "Elige el icono de la app", iconSub: "En tu pantalla de inicio", iconOf: (n) => "Icono de la app: " + n, back: "Atrás", buddyCount: (n) => `${n} amigos para elegir`, all: "Todos", groups: { people: "Personas", animals: "Animales", magic: "Magia" },
     themes: { candy: "Caramelo", rosewater: "Agua de rosas", "peach-blossom": "Melocotón", rocket: "Cohete", dino: "Dino", ocean: "Océano", sunshine: "Sol", "mint-coral": "Menta", bright: "Brillante" },
-    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio" },
+    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio", astronaut: "Astronauta", pirate: "Pirata", puppy: "Perrito", ninja: "Ninja", princess: "Princesa", robot: "Robot", panda: "Panda", dinosaur: "Dinosaurio", dolphin: "Delfín", wizard: "Mago", knight: "Caballero", dragon: "Dragón", kitten: "Gatito", lion: "Leoncito", mermaid: "Sirena", soccer: "Futbolista", skateboarder: "Skater", penguin: "Pingüino", planet: "Planeta", monkey: "Monito" },
     oneDay: "1 día",
     nDays: (n) => `${n} días`,
     todayDone: "✓ hoy",
@@ -252,8 +256,56 @@ const I18N = {
     gateOk: "OK",
     gateWrong: "No exactamente. Prueba con esta:",
   },
+  de: {
+    langName: "Deutsch",
+    settings: "Einstellungen",
+    close: "Schließen",
+    language: "Sprache",
+    colour: "Farbe",
+    buddy: "Freund",
+    sound: "Ton an/aus",
+    calmToggle: "Ruhemodus an/aus",
+    calmOn: "Ruhemodus an",
+    calmOff: "Ruhemodus aus",
+    buddyImg: "Putzfreund",
+    ready: "Bereit",
+    done: "Fertig!",
+    sectionOf: (a, b) => `${a} von ${b}`,
+    start: "Jetzt putzen",
+    again: "Nochmal putzen",
+    pause: "Pause",
+    resume: "Weiter",
+    startOver: "Neu anfangen",
+    says: ["Bereit? Los geht's!", "Super! Weiter so →", "Toll geputzt!", "Fast blitzblank!", "Alles sauber! 🎉"],
+    // Kept short: these sit around the tooth ring and wrap if they get long.
+    sections: { UR: "Oben rechts", UF: "Oben vorne", UL: "Oben links", LL: "Unten links", LR: "Unten rechts", LF: "Unten vorne" },
+    surf: { out: { label: "Außenseiten", hint: "kleine sanfte Kreise" }, top: { label: "Kauflächen", hint: "sanft hin und her" }, in: { label: "Innenseiten", hint: "kleine sanfte Kreise" } },
+    frontTeeth: "Vorderzähne",
+    insideFront: "Vorne innen",
+    brushUpDown: "putz auf und ab",
+    colourOf: (n) => "Farbe: " + n,
+    buddyOf: (n) => "Freund: " + n,
+    change: "Ändern", isNew: "NEU", pickBuddy: "Wähl deinen Freund", iconHead: "App-Symbol", pickIcon: "Wähl das App-Symbol", iconSub: "Auf deinem Startbildschirm", iconOf: (n) => "App-Symbol: " + n, back: "Zurück", buddyCount: (n) => `${n} Freunde zur Auswahl`, all: "Alle", groups: { people: "Menschen", animals: "Tiere", magic: "Zauber" },
+    themes: { candy: "Bonbon", rosewater: "Rosenwasser", "peach-blossom": "Pfirsich", rocket: "Rakete", dino: "Dino", ocean: "Ozean", sunshine: "Sonnenschein", "mint-coral": "Minze", bright: "Knallbunt" },
+    heroes: { fairy: "Fee", "girl-dentist": "Zahnärztin", "boy-dentist": "Zahnarzt", "girl-super": "Heldin", "boy-super": "Held", unicorn: "Einhorn", astronaut: "Astronautin", pirate: "Pirat", puppy: "Hündchen", ninja: "Ninja", princess: "Prinzessin", robot: "Roboter", panda: "Panda", dinosaur: "Dinosaurier", dolphin: "Delfin", wizard: "Zauberer", knight: "Ritter", dragon: "Drache", kitten: "Kätzchen", lion: "Löwenbaby", mermaid: "Meerjungfrau", soccer: "Fußballer", skateboarder: "Skaterin", penguin: "Pinguin", planet: "Planet", monkey: "Äffchen" },
+    oneDay: "1 Tag",
+    nDays: (n) => `${n} Tage`,
+    todayDone: "✓ heute",
+    brushToday: "heute putzen!",
+    startAgain: "Wir fangen neu an",
+    best: (n) => `Rekord: ${n}`,
+    newStreak: "Neu!",
+    firstBrush: "heute zum ersten Mal",
+    reviewAsk: "Für die Großen: Gefällt Ihnen Brush Buddy? Eine Bewertung hilft uns sehr",
+    reviewYes: "Bewertung schreiben",
+    reviewNo: "Jetzt nicht",
+    gateTitle: "Für Erwachsene",
+    gateQ: (a, b) => `Wie viel ist ${a} + ${b}?`,
+    gateOk: "OK",
+    gateWrong: "Nicht ganz. Versuchen Sie diese:",
+  },
 };
-const LANGS = ["en", "nl", "fr", "es"];
+const LANGS = ["en", "nl", "fr", "es", "de"];
 function defaultLang() {
   // Match the browser's primary language against what we ship (nl-BE → nl).
   try {
@@ -640,8 +692,8 @@ function clearFairy() { els.fairy.innerHTML = ""; }
 // a black box — so prefer per-engine rather than letting <source> negotiate.
 const WEBKIT = navigator.vendor === "Apple Computer, Inc.";
 function heroSources(hero) {
-  const mp4 = `<source src="hero-${hero}.mp4" type='video/mp4; codecs="hvc1"'>`;
-  const webm = `<source src="hero-${hero}.webm" type="video/webm">`;
+  const mp4 = `<source src="heroes/${hero}.mp4" type='video/mp4; codecs="hvc1"'>`;
+  const webm = `<source src="heroes/${hero}.webm" type="video/webm">`;
   return WEBKIT ? mp4 + webm : webm + mp4;
 }
 
@@ -652,7 +704,7 @@ function showHeroStill(hero) {
   const img = document.createElement("img");
   img.className = "hero-video";
   img.alt = "";
-  img.src = `hero-${hero}.png`;
+  img.src = `heroes/${hero}.png`;
   els.fairy.appendChild(img);
   requestAnimationFrame(() => img.classList.add("show"));
   return img;
@@ -825,14 +877,41 @@ const THEMES = [
   { key: "mint-coral",   label: "Mint",     accent: "#FF7A6E", accent2: "#57D0C0", happy: "#52C58A", bg: "#EFFAF6", text: "#27514A" },
   { key: "bright",       label: "Bright",   accent: "#2D7DD2", accent2: "#F4C430", happy: "#3FB57E", bg: "#EAF4FF", text: "#1B3A57" },
 ];
+// Shown in the picker by group, in this order. Adding a buddy: an entry here,
+// its name in I18N, its assets, and the HEROES lists in sw.js and
+// scripts/sync-web-assets.sh (see scripts/video_prompt.md for the art).
+const HERO_GROUPS = ["people", "animals", "magic"];
 const HEROES = [
-  { key: "fairy",        label: "Fairy" },
-  { key: "girl-dentist", label: "Girl Dentist" },
-  { key: "boy-dentist",  label: "Boy Dentist" },
-  { key: "girl-super",   label: "Girl Hero" },
-  { key: "boy-super",    label: "Boy Hero" },
-  { key: "unicorn",      label: "Unicorn" },
+  { key: "girl-dentist", label: "Girl Dentist", group: "people" },
+  { key: "boy-dentist",  label: "Boy Dentist",  group: "people" },
+  { key: "girl-super",   label: "Girl Hero",    group: "people" },
+  { key: "boy-super",    label: "Boy Hero",     group: "people" },
+  { key: "astronaut",    label: "Astronaut",    group: "people" },
+  { key: "pirate",       label: "Pirate",       group: "people" },
+  { key: "ninja",        label: "Ninja",        group: "people" },
+  { key: "princess",     label: "Princess",     group: "people" },
+  { key: "knight",       label: "Knight",       group: "people" },
+  { key: "soccer",       label: "Soccer Player", group: "people" },
+  { key: "skateboarder", label: "Skater",       group: "people" },
+  { key: "puppy",        label: "Puppy",        group: "animals" },
+  { key: "panda",        label: "Panda",        group: "animals" },
+  { key: "dinosaur",     label: "Dinosaur",     group: "animals" },
+  { key: "dolphin",      label: "Dolphin",      group: "animals" },
+  { key: "kitten",       label: "Kitten",       group: "animals" },
+  { key: "lion",         label: "Lion Cub",     group: "animals" },
+  { key: "penguin",      label: "Penguin",      group: "animals" },
+  { key: "monkey",       label: "Monkey",       group: "animals" },
+  { key: "fairy",        label: "Fairy",        group: "magic" },
+  { key: "unicorn",      label: "Unicorn",      group: "magic" },
+  { key: "robot",        label: "Robot",        group: "magic" },
+  { key: "wizard",       label: "Wizard",       group: "magic" },
+  { key: "dragon",       label: "Dragon",       group: "magic" },
+  { key: "mermaid",      label: "Mermaid",      group: "magic" },
+  { key: "planet",       label: "Planet",       group: "magic" },
 ];
+// Buddies added in this release get a NEW badge in the picker.
+const NEW_HEROES = ["astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey"];
+let heroFilter = "all";
 
 function currentTheme() { try { return localStorage.getItem("brushBuddy.theme") || "candy"; } catch (e) { return "candy"; } }
 function currentHero() { try { return localStorage.getItem("brushBuddy.hero") || "fairy"; } catch (e) { return "fairy"; } }
@@ -856,7 +935,7 @@ function applyTheme(key) {
 // (An already-installed icon can't be changed — an OS limitation.)
 function setAppIcons(key) {
   const set = (sel, href) => { const el = document.querySelector(sel); if (el) el.setAttribute("href", href); };
-  set('link[rel="manifest"]', `manifest-${key}.webmanifest`);
+  set('link[rel="manifest"]', `manifests/${key}.webmanifest`);
   set('link[rel="apple-touch-icon"]', `icons/hero-${key}-apple-180.png`);
   set('link[rel="icon"]', `icons/hero-${key}-64.png`);
 }
@@ -897,22 +976,90 @@ function buildSettings() {
     tg.appendChild(b);
   });
 
-  const hg = document.getElementById("heroGrid");
-  hg.innerHTML = "";
-  HEROES.forEach((h) => {
-    const name = t().heroes[h.key] || h.label;
+  buildBuddyRow();
+  buildIconRow();
+  buildPicker();
+}
+
+const heroName = (key) => t().heroes[key] || (HEROES.find((h) => h.key === key) || HEROES[0]).label;
+
+// Settings shows only the current buddy; "Change" opens the full picker.
+function buildBuddyRow() {
+  const key = currentHero(), d = t();
+  const row = document.getElementById("buddyRow");
+  row.setAttribute("aria-label", `${d.buddyOf(heroName(key))}. ${d.change}`);
+  row.innerHTML = `<img src="icons/hero-${key}-192.png" alt="" />` +
+    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.buddyCount(HEROES.length)}</small></span>` +
+    `<span class="buddy-row-go">${d.change}<svg width="9" height="14" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+}
+
+// The iOS app can change its home-screen icon (a separate choice from the buddy;
+// iOS shows its own "icon changed" alert, so it is only ever done on a tap).
+const nativeIcon = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.icon;
+function currentIcon() { try { return localStorage.getItem("brushBuddy.icon") || "girl-dentist"; } catch (e) { return "girl-dentist"; } }
+function buildIconRow() {
+  if (!nativeIcon) return;
+  const key = currentIcon(), d = t();
+  const row = document.getElementById("iconRow");
+  row.hidden = document.getElementById("iconHead").hidden = false;
+  row.setAttribute("aria-label", `${d.iconOf(heroName(key))}. ${d.change}`);
+  row.innerHTML = `<img src="icons/app-${key}-180.png" alt="" />` +
+    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.iconSub}</small></span>` +
+    `<span class="buddy-row-go">${d.change}<svg width="9" height="14" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+}
+
+// Full-screen picker: filter chips, then one titled grid per group. The same
+// picker chooses the buddy (pickerMode "hero") or the iOS app icon ("icon").
+let pickerMode = "hero";
+function buildPicker() {
+  const d = t(), icon = pickerMode === "icon", current = icon ? currentIcon() : currentHero();
+  document.getElementById("pickerTitle").textContent = icon ? d.pickIcon : d.pickBuddy;
+  document.getElementById("pickerBack").setAttribute("aria-label", d.back);
+  const chips = document.getElementById("pickerChips");
+  chips.innerHTML = "";
+  ["all"].concat(HERO_GROUPS).forEach((g) => {
+    const n = g === "all" ? HEROES.length : HEROES.filter((h) => h.group === g).length;
     const b = document.createElement("button");
-    b.className = "hero-pick" + (h.key === currentHero() ? " sel" : "");
-    b.setAttribute("aria-label", t().buddyOf(name));
-    b.innerHTML = `<img src="icons/hero-${h.key}-192.png" alt="" /><span>${name}</span>`;
-    b.addEventListener("click", () => {
-      applyHero(h.key);
-      hg.querySelectorAll(".hero-pick").forEach((s) => s.classList.remove("sel"));
-      b.classList.add("sel");
-      closeSettings();
-      playHero(h.key, false); // preview the chosen hero, then auto fade-out
+    b.className = "chip" + (g === heroFilter ? " sel" : "");
+    b.setAttribute("aria-pressed", String(g === heroFilter));
+    b.innerHTML = `${g === "all" ? d.all : d.groups[g]}<small>${n}</small>`;
+    b.addEventListener("click", () => { heroFilter = g; buildPicker(); });
+    chips.appendChild(b);
+  });
+  const body = document.getElementById("pickerBody");
+  body.innerHTML = "";
+  HERO_GROUPS.filter((g) => heroFilter === "all" || heroFilter === g).forEach((g) => {
+    const h3 = document.createElement("h3");
+    h3.textContent = d.groups[g];
+    const grid = document.createElement("div");
+    grid.className = "hero-grid";
+    HEROES.filter((h) => h.group === g).forEach((h) => {
+      const name = heroName(h.key);
+      const b = document.createElement("button");
+      b.className = "hero-pick" + (h.key === current ? " sel" : "");
+      b.dataset.hero = h.key;
+      b.setAttribute("aria-label", icon ? d.iconOf(name) : d.buddyOf(name));
+      b.setAttribute("aria-pressed", String(h.key === current));
+      b.innerHTML = icon ? `<img class="app-icon" src="icons/app-${h.key}-180.png" alt="" /><span>${name}</span>`
+        : `<img src="icons/hero-${h.key}-192.png" alt="" /><span>${name}</span>` +
+        (NEW_HEROES.indexOf(h.key) >= 0 ? `<i class="badge-new">${d.isNew}</i>` : "");
+      b.addEventListener("click", () => {
+        if (icon) {
+          try { localStorage.setItem("brushBuddy.icon", h.key); } catch (e) {}
+          nativeIcon.postMessage(h.key);
+          buildIconRow();
+          closePicker();
+          return;
+        }
+        applyHero(h.key);
+        buildBuddyRow();
+        closePicker();
+        closeSettings();
+        playHero(h.key, false); // preview the chosen hero, then auto fade-out
+      });
+      grid.appendChild(b);
     });
-    hg.appendChild(b);
+    body.append(h3, grid);
   });
 }
 
@@ -929,6 +1076,7 @@ function applyI18n() {
   setText("langHead", d.language);
   setText("colourHead", d.colour);
   setText("buddyHead", d.buddy);
+  setText("iconHead", d.iconHead);
   const xClose = document.getElementById("settingsClose");
   if (xClose) xClose.setAttribute("aria-label", d.close);
   const card = document.getElementById("settingsCard");
@@ -949,8 +1097,14 @@ function setLang(key) {
 }
 
 const settingsEl = document.getElementById("settings");
+const pickerEl = document.getElementById("picker");
 function openSettings() { settingsEl.hidden = false; }
 function closeSettings() { settingsEl.hidden = true; }
+function openPicker(mode) { pickerMode = mode; buildPicker(); pickerEl.hidden = false; document.getElementById("pickerBody").scrollTop = 0; }
+function closePicker() { pickerEl.hidden = true; }
+document.getElementById("buddyRow").addEventListener("click", () => openPicker("hero"));
+document.getElementById("iconRow").addEventListener("click", () => openPicker("icon"));
+document.getElementById("pickerBack").addEventListener("click", closePicker);
 els.settingsBtn = document.getElementById("settingsBtn");
 els.settingsBtn.addEventListener("click", openSettings);
 document.getElementById("settingsClose").addEventListener("click", closeSettings);

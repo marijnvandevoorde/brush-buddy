@@ -21,8 +21,8 @@ android {
         applicationId = "co.smallvictories.brushbuddy"
         minSdk = 24
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.1.2"
+        versionCode = 9
+        versionName = "1.2.0"
     }
 
     signingConfigs {
@@ -74,11 +74,10 @@ android {
 val syncWebAssets by tasks.registering(Exec::class) {
     val repoRoot = rootProject.file("..")
     workingDir = repoRoot
-    commandLine("./scripts/sync-web-assets.sh", File(projectDir, "src/main/assets/www").absolutePath)
+    commandLine("./scripts/sync-web-assets.sh", File(projectDir, "src/main/assets/www").absolutePath, "webm")
     inputs.files(fileTree(repoRoot) {
-        include("index.html", "styles.css", "fonts.css", "*.js", "*.webmanifest",
-                "hero-*.png", "hero-*.webm")
-        include("fonts/**", "icons/**")
+        include("index.html", "styles.css", "fonts.css", "*.js", "*.webmanifest")
+        include("fonts/**", "icons/**", "heroes/**", "manifests/**")
         exclude("sw.js")
     })
     outputs.dir(File(projectDir, "src/main/assets/www"))

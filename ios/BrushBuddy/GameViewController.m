@@ -52,6 +52,9 @@
     WeakScriptMessageHandler *reviewHandler = [[WeakScriptMessageHandler alloc] init];
     reviewHandler.target = self;
     [config.userContentController addScriptMessageHandler:reviewHandler name:@"review"];
+    // app.js posts the buddy's key whenever one is picked (and once at start):
+    // the home-screen icon follows the buddy.
+    [config.userContentController addScriptMessageHandler:reviewHandler name:@"icon"];
 
     self.webView = [[WKWebView alloc] initWithFrame:CGRectZero configuration:config];
     self.webView.opaque = NO;
@@ -128,9 +131,25 @@
 /// gate would see nothing happen.
 - (void)userContentController:(WKUserContentController *)controller
       didReceiveScriptMessage:(WKScriptMessage *)message {
+    if ([message.name isEqualToString:@"icon"]) { [self showIconForBuddy:message.body]; return; }
     if (![message.name isEqualToString:@"review"]) return;
     NSURL *url = [NSURL URLWithString:@"https://apps.apple.com/app/id6807365051?action=write-review"];
     [UIApplication.sharedApplication openURL:url options:@{} completionHandler:nil];
+}
+
+#pragma mark - App icon
+
+/// The girl dentist is the primary AppIcon; every other buddy has
+/// an AppIcon-<key> set in Assets.xcassets. iOS shows its own "icon changed"
+/// alert each time; that is why an unchanged icon is never set again.
+- (void)showIconForBuddy:(id)body {
+    UIApplication *app = UIApplication.sharedApplication;
+    if (![body isKindOfClass:NSString.class] || !app.supportsAlternateIcons) return;
+    NSString *name = [body isEqualToString:@"girl-dentist"] ? nil : [@"AppIcon-" stringByAppendingString:body];
+    if (name == app.alternateIconName || [name isEqualToString:app.alternateIconName]) return;
+    [app setAlternateIconName:name completionHandler:^(NSError *error) {
+        if (error) NSLog(@"App icon %@: %@", name, error);
+    }];
 }
 
 #pragma mark - Screenshot support
