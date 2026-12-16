@@ -61,7 +61,7 @@ de mond schoner wordt.
 EEN BELONING OM VOOR DOOR TE ZETTEN
 
 Haal het einde en het gekozen personage springt het scherm op om te vieren.
-Er zijn er 27 om uit te kiezen: een tandenfee, tandartsen, superhelden, een
+Er zijn er meer dan 20 om uit te kiezen: een tandenfee, tandartsen, superhelden, een
 piraat, een ridder, een tovenaar, een astronaut, een voetballer, een skater, een
 draak, een eenhoorn, een zeemeermin, een planeet die met haar eigen ring hoelahoept
 en een hele dierentuin. Je kind kiest zelf welk, en dat is eerlijk gezegd de reden
@@ -76,7 +76,7 @@ gaat nooit iets verloren.
 AANPASBAAR AAN JOUW KIND
 
 • Negen kleurenschema's, van snoeproze tot rustig mintgroen.
-• 27 maatjes om uit te kiezen.
+• Meer dan 20 maatjes om uit te kiezen.
 • Een rustmodus die het trillen en de drukkere animaties uitzet, voor kinderen
   die dat te veel vinden.
 • Geluid aan of uit, met zachte tikjes in plaats van deuntjes.

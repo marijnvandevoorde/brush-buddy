@@ -43,7 +43,7 @@ Chaque zone commence avec des microbes éparpillés sur la dent du copain. Ils �
 
 UNE RÉCOMPENSE QUI DONNE ENVIE D'ALLER AU BOUT
 
-À la fin, le personnage choisi surgit à l'écran pour fêter ça. Il y en a 27 au choix : une fée des dents, des dentistes, des super-héros, un pirate, un chevalier, un magicien, une astronaute, un footballeur, une skateuse, un dragon, une licorne, une sirène, une planète qui fait du hula-hoop avec son propre anneau, et tout un zoo d'animaux. C'est votre enfant qui choisit, et c'est vraiment pour ça qu'il reviendra demain.
+À la fin, le personnage choisi surgit à l'écran pour fêter ça. Il y en a plus de 20 au choix : une fée des dents, des dentistes, des super-héros, un pirate, un chevalier, un magicien, une astronaute, un footballeur, une skateuse, un dragon, une licorne, une sirène, une planète qui fait du hula-hoop avec son propre anneau, et tout un zoo d'animaux. C'est votre enfant qui choisit, et c'est vraiment pour ça qu'il reviendra demain.
 
 UNE SÉRIE QUI CRÉE L'HABITUDE
 
@@ -52,7 +52,7 @@ Une petite pastille en haut compte les jours de brossage consécutifs et les ét
 ADAPTÉ À VOTRE ENFANT
 
 • Neuf palettes de couleurs, du rose bonbon au turquoise apaisant.
-• 27 copains au choix.
+• Plus de 20 copains au choix.
 • Un mode calme qui coupe les vibrations et les animations les plus vives, pour les enfants qui trouvent ça trop.
 • Son activé ou coupé, avec des signaux doux plutôt que des jingles.
 • Cinq langues : anglais, néerlandais, français, espagnol et allemand.

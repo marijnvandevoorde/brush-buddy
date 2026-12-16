@@ -68,7 +68,7 @@ gets cleaner.
 A REWARD WORTH FINISHING FOR
 
 Reach the end and the buddy's chosen character bursts onto the screen to
-celebrate. There are 27 to pick from: a tooth fairy, dentists, superheroes, a
+celebrate. There are more than 20 to pick from: a tooth fairy, dentists, superheroes, a
 pirate, a knight, a wizard, an astronaut, a soccer player, a skater, a dragon, a
 unicorn, a mermaid, a planet that hula-hoops with its own ring, and a whole zoo
 of animals. Your child picks which one, and it is genuinely the reason they will
@@ -83,7 +83,7 @@ taken away.
 MADE TO SUIT YOUR CHILD
 
 • Nine colour schemes, from candy pink to calm teal.
-• 27 buddies to choose between.
+• More than 20 buddies to choose between.
 • A calm mode that turns off the buzzing and the livelier animation, for
   children who find that too much.
 • Sound on or off, with soft cues rather than jingles.
