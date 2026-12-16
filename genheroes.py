@@ -106,6 +106,12 @@ def alpha_bbox(src, sw, sh, thr=16):
                 if y > maxy: maxy = y
     return minx, miny, maxx, maxy
 
+# Clips framed so tightly that the mascot is cut off at the frame's sides and bottom:
+# their iOS icon is a bust: head to waist, bottom cut on the icon's bottom edge and
+# the cut sides faded out (FEATHER source px) so no hard edge shows.
+BUST = {"girl-dentist", "boy-dentist"}
+FEATHER = 70
+
 def render_master(hero, M, fill=0.66):
     # the full-res crop from scripts/hero-thumb.sh when it is there, else the 100x150 thumbnail
     big = f"art/frames/hero-{hero}.png"
@@ -122,6 +128,10 @@ def render_master(hero, M, fill=0.66):
     cx = 0.5 * M
     top_y = 0.52 * M - Hpx / 2      # vertically centered (slightly low)
     left_x = cx - Wpx / 2
+    if hero in BUST and fill > 0.7:  # iOS only: the web icons keep the maskable safe zone
+        minx, miny, bw, bh = 0, 0, sw, sh
+        top_y = 0.06 * M; k = (M - top_y) / (0.80 * sh)   # top 80% of the frame shows
+        Hpx = sh * k; Wpx = sw * k; left_x = cx - Wpx / 2
     rows = []
     for y in range(M):
         v = y / (M - 1)
@@ -143,10 +153,12 @@ def render_master(hero, M, fill=0.66):
             osx = minx + (x - 0.012 * M - left_x) / Wpx * (bw - 1)
             osy = miny + (y - 0.014 * M - top_y) / Hpx * (bh - 1)
             sh_px = sample(src, sw, sh, osx, osy)
-            if sh_px[3] > 0:
+            if sh_px[3] > 0 and not (hero in BUST and fill > 0.7):
                 col = lerp3(col, deep, 0.28 * (sh_px[3] / 255.0))
             px = sample(src, sw, sh, sx, sy)
             a = px[3] / 255.0
+            if hero in BUST and fill > 0.7:
+                a *= clamp(min(sx, sw - 1 - sx) / FEATHER)
             if a > 0:
                 col = lerp3(col, (px[0], px[1], px[2]), a)
             row.append(col)
