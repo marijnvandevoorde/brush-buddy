@@ -101,15 +101,11 @@ body {
 .tag { fill: var(--accent); stroke: #fff; stroke-width: 2.5; }
 
 .teeth { filter: drop-shadow(0 1.5px 1.2px rgba(107,58,86,.18)); }
-.tooth .body   { stroke: #D3BE93; stroke-width: 1.3; vector-effect: non-scaling-stroke; transition: stroke .3s ease; }
-.tooth .groove { fill: none; stroke: #B89A62; stroke-width: 1.2; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.tooth .body   { stroke: #DCCBB0; stroke-width: 1; vector-effect: non-scaling-stroke; transition: stroke .3s ease; }
 .tooth .edge   { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.tooth .cusp   { stroke: rgba(184,154,98,.35); stroke-width: .6; vector-effect: non-scaling-stroke; }
-.tooth .pit    { fill: #A8884E; }
-.tooth.done .body   { stroke: var(--happy); stroke-width: 2; }
-.tooth.done .cusp   { stroke: rgba(150,180,190,.4); }
-.tooth.done .groove { stroke: #B5C7CF; }
-.tooth.done .pit    { fill: #AFC3CB; }
+.tooth .tip    { fill: #fff; }
+.tooth .cusp   { stroke: none; }
+.tooth.done .body   { stroke: var(--happy); stroke-width: 1.6; }
 .tooth.active .body { stroke: var(--accent); stroke-width: 2.2; }
 
 .germ { transform-box: fill-box; transform-origin: center; animation: germ-wobble 1.2s ease-in-out infinite; }

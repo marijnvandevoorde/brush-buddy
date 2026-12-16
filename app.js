@@ -328,7 +328,7 @@ const els = {
 // The gap between the jaws grows with the height the layout leaves, so tall
 // phones get a roomier mouth instead of empty bands (buildScene measures it).
 const CX = 150, CY = 158;
-const ARCH_E = 2 / 3.4;
+const ARCH_E = 2 / 2.3;
 function archCurve(dir, A, B, cy) {
   const PH = (86 * Math.PI) / 180, N = 600, pts = [];
   for (let i = 0; i <= N; i++) {
@@ -357,22 +357,33 @@ const TOOTH_DIM = {
   U: { inc1: [17, 10], inc2: [13, 9], canine: [14, 14], m1: [16, 19], m2: [19, 22], m6: [22, 23] },
   L: { inc1: [11, 9], inc2: [12, 9], canine: [13, 13], m1: [17, 18], m2: [20, 20], m6: [22, 21] },
 };
-// Tooth shapes seen from above in a ±10 box; -y is the cheek side.
-const MOLAR = "M-9.2,-5 C-9.6,-9.4 -5.5,-10.2 -2.4,-9.2 C-0.9,-10.2 0.9,-10.2 2.4,-9.2 C5.5,-10.2 9.6,-9.4 9.2,-5 C10.3,-2 10.3,2 9.2,5 C9.6,9.4 5.5,10.2 2.4,9.2 C0.9,10.2 -0.9,10.2 -2.4,9.2 C-5.5,10.2 -9.6,9.4 -9.2,5 C-10.3,2 -10.3,-2 -9.2,-5Z";
-const cusp = (x, y, rx, ry) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" class="cusp"/>`;
+// Tooth shapes seen from above in a ±10 box; -y is the cheek side. Rounded
+// outlines; molars are bumpy crowns with soft white cusp domes and no groove lines.
+function crown(cusps) {
+  // a squircle that bulges over each cusp and dips a little between them
+  const angs = cusps.map(([x, y]) => Math.atan2(y, x)).sort((a, b) => a - b), pts = [];
+  for (let i = 0; i < 72; i++) {
+    const q = (2 * Math.PI * i) / 72;
+    const dmin = Math.min(...angs.map((a) => Math.abs(((q - a + 3 * Math.PI) % (2 * Math.PI)) - Math.PI)));
+    const bump = 1 - (0.08 * (1 - Math.cos(Math.min(dmin, Math.PI / angs.length) * angs.length))) / 2;
+    const c = Math.cos(q), sn = Math.sin(q), sq = (Math.abs(c) ** 3 + Math.abs(sn) ** 3) ** (-1 / 3);
+    pts.push((10 * c * sq * bump).toFixed(2) + "," + (10 * sn * sq * bump).toFixed(2));
+  }
+  const domes = cusps.map(([x, y]) => `<ellipse cx="${(x * 9.2).toFixed(1)}" cy="${(y * 9.2).toFixed(1)}" rx="${cusps.length > 4 ? 2.8 : 3.4}" ry="3.2" class="cusp"/>`).join("");
+  return { d: "M" + pts.join(" L") + "Z", x: domes };
+}
 const SHAPES = {
-  // front tooth: a flat blade, broad on the lip side, with a white biting edge
-  inc1: { d: "M-10,-5.5 Q-10,-9.6 -5.5,-9.6 L5.5,-9.6 Q10,-9.6 10,-5.5 Q9,2.5 3.5,8 Q0,10.6 -3.5,8 Q-9,2.5 -10,-5.5Z",
-    x: `<path d="M-7.6,-4.6 Q0,-6.6 7.6,-4.6" class="edge"/><ellipse cx="0" cy="4.6" rx="3" ry="2.2" class="cusp"/>`, g: "" },
-  canine: { d: "M0,-10 Q7.5,-7.5 9.6,0 Q7.5,8 0,10 Q-7.5,8 -9.6,0 Q-7.5,-7.5 0,-10Z",
-    x: `<path d="M0,-1.5 L-8,0.2 M0,-1.5 L8,0.2 M0,-1.5 L0,-8.4 M0,-1.5 L0,8" class="groove"/><circle cx="0" cy="-1.5" r="2.4" class="cusp"/>`, g: "" },
-  molar: { d: MOLAR, x: cusp(-4.5, -4.5, 3.6, 3.4) + cusp(4.5, -4.5, 3.6, 3.4) + cusp(-4.5, 4.5, 3.6, 3.4) + cusp(4.5, 4.5, 3.6, 3.4),
-    g: "M-7.5,0.4 C-3,-0.8 3,0.9 7.5,-0.3 M0,0 L-0.4,-8 M0,0 L0.4,8", pit: true },
-  m6: { d: MOLAR, x: cusp(-5.6, -4.6, 2.9, 3.4) + cusp(0, -5, 2.7, 3.2) + cusp(5.6, -4.6, 2.9, 3.4) + cusp(-3.6, 4.6, 3.9, 3.4) + cusp(3.6, 4.6, 3.9, 3.4),
-    g: "M-8,0.2 C-3,-0.6 3,0.8 8,-0.2 M-2.8,0 L-2.8,-7.8 M2.8,0 L2.8,-7.8 M0,0 L0,8", pit: true },
+  // front tooth: broad on the lip side, narrowing to the tongue side, with a white biting edge
+  inc1: { d: "M-10,-3 C-10,-9.5 -5,-10 0,-10 C5,-10 10,-9.5 10,-3 C9,3.5 3.8,10 0,10 C-3.8,10 -9,3.5 -10,-3Z",
+    x: '<path d="M-7.8,-4.2 Q0,-6.2 7.8,-4.2" class="edge"/>' },
+  // canine: a rounded diamond with one white point
+  canine: { d: "M-10,-0.5 C-9,-7 -4,-10 0,-10 C4,-10 9,-7 10,-0.5 C8.5,6 4,10 0,10 C-4,10 -8.5,6 -10,-0.5Z",
+    x: '<circle cx="0" cy="-2.2" r="2.2" class="tip"/>' },
+  molar: crown([[-0.48, -0.46], [0.48, -0.46], [-0.48, 0.46], [0.48, 0.46]]),
+  m6: crown([[-0.56, -0.48], [0, -0.56], [0.56, -0.46], [-0.46, 0.48], [0.48, 0.48]]),
 };
 SHAPES.inc2 = SHAPES.inc1; SHAPES.m1 = SHAPES.m2 = SHAPES.molar;
-const toothMarkup = (sh) => `<path d="${sh.d}" class="body"/>${sh.x}${sh.g ? `<path d="${sh.g}" class="groove"/>` : ""}${sh.pit ? '<circle r="1.1" class="pit"/>' : ""}`;
+const toothMarkup = (sh) => `<path d="${sh.d}" class="body"/>${sh.x}`;
 // Which teeth make each zone: [jaw, side (-1 left, 0 both, 1 right), tooth indexes].
 // Front is canine to canine, back is the three molars.
 const ZONE_TEETH = { UL: ["U", -1, [3, 4, 5]], UF: ["U", 0, [0, 1, 2]], UR: ["U", 1, [3, 4, 5]], LL: ["L", -1, [3, 4, 5]], LF: ["L", 0, [0, 1, 2]], LR: ["L", 1, [3, 4, 5]] };
@@ -392,13 +403,14 @@ const TINT = ["#F3E6C6", "#F5EBD1", "#F7F0DD", "#FAF5E8", "#FCF9F1", "#FEFCF8", 
 const BROWS = ["M30 35 Q37 34 43.5 29.5 M56.5 29.5 Q63 34 70 35", "M31 33 Q38 31 44 32 M56 32 Q62 31 69 33", "M31 32 Q38 28.5 44 30.5 M56 30.5 Q62 28.5 69 32"];
 const SCENE_DEFS = `<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".14"/></filter>
   <filter id="film" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
-  <radialGradient id="cuC" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#FFFDF6"/><stop offset="1" stop-color="#EBD9B0"/></radialGradient>
-  <radialGradient id="cuW" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE8EE"/></radialGradient>
+  <radialGradient id="cusp" cx="40%" cy="35%" r="65%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="palate" cx="50%" cy="20%" r="80%"><stop offset="0" stop-color="#F8C2D1"/><stop offset="1" stop-color="#FCDDE6"/></radialGradient>
+  <radialGradient id="tongue" cx="50%" cy="70%" r="70%"><stop offset="0" stop-color="#FBB3C7"/><stop offset=".8" stop-color="#F59BB6"/><stop offset="1" stop-color="#EF8DAB"/></radialGradient>
   <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".6" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-  <radialGradient id="enC" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#FFFBF0"/><stop offset="1" stop-color="#EEDDB8"/></radialGradient>
+  <radialGradient id="enC" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#FFFDF7"/><stop offset=".6" stop-color="#F7EEDC"/><stop offset="1" stop-color="#E8D8B8"/></radialGradient>
   <radialGradient id="enW" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4EEF2"/></radialGradient>
   <clipPath id="buddyClip"><path d="${BUDDY}"/></clipPath></defs>
-  <style>.tooth .body{fill:url(#enC)} .tooth .cusp{fill:url(#cuC)} .tooth.done .body{fill:url(#enW)} .tooth.done .cusp{fill:url(#cuW)}</style>`;
+  <style>.tooth .body{fill:url(#enC)} .tooth .cusp{fill:url(#cusp)} .tooth.done .body{fill:url(#enW)}</style>`;
 
 // Zone parts and buddy parts that render() updates; rebuilt by buildScene().
 let zoneEls = [];   // per SECTIONS index: { hl, teeth: [g], spots: [{x,y,rot,d}], r }
@@ -430,7 +442,24 @@ function buildScene() {
   };
   const local = (p, rot, ox, oy) => { const r = (rot * Math.PI) / 180; return [p.x + Math.cos(r) * ox - Math.sin(r) * oy, p.y + Math.sin(r) * ox + Math.cos(r) * oy]; };
 
-  let gums = "", hls = "", teeth = "", tags = "", stars = "";
+  // roof of the mouth inside the top jaw, tongue inside the bottom one, so top,
+  // bottom and "the tongue side" read at a glance
+  const inner = (dir, A, B, cy, close) => {
+    const PH = (80 * Math.PI) / 180, pts = [];
+    for (let i = 0; i <= 36; i++) {
+      const p = -PH + (2 * PH * i) / 36, sn = Math.sin(p), c = Math.cos(p);
+      pts.push([CX + A * Math.sign(sn) * Math.abs(sn) ** ARCH_E, cy + dir * B * Math.abs(c) ** ARCH_E]);
+    }
+    const [x1] = pts[36], [x0, y0] = pts[0];
+    return "M" + pts.map((q) => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(" L") +
+      ` Q${x1.toFixed(1)},${(cy + close).toFixed(1)} ${CX},${(cy + close * 1.15).toFixed(1)} Q${x0.toFixed(1)},${(cy + close).toFixed(1)} ${x0.toFixed(1)},${y0.toFixed(1)}Z`;
+  };
+  const uTop = 146 - g - 96 + 26, lBot = 170 + g + 90 - 29;
+  let gums = `<path d="${inner(-1, 98, 70, 146 - g, 12)}" fill="url(#palate)"/>
+    <g fill="none" stroke="#F2AFC2" stroke-width="2" stroke-linecap="round">${[0, 1, 2].map((i) => `<path d="M${CX - 6},${uTop + 8 + i * 9} q-8,-4 -${16 - i * 2},2 M${CX + 6},${uTop + 8 + i * 9} q8,-4 ${16 - i * 2},2"/>`).join("")}<path d="M${CX},${uTop + 4} V${uTop + 30}" stroke-width="1.4"/></g>
+    <path d="${inner(1, 83, 61, 170 + g, -16)}" fill="url(#tongue)"/>
+    <path d="M${CX},${lBot - 34} Q${CX - 1.5},${lBot - 18} ${CX},${lBot - 8}" fill="none" stroke="#E7809F" stroke-width="2" stroke-linecap="round"/>`;
+  let hls = "", teeth = "", tags = "", stars = "";
   ["U", "L"].forEach((a) => { const end = ARCH[a].half * 0.93 - 6, d = seg(ARCH[a], -end, end); gums += `<path d="${d}" class="gum-rim"/><path d="${d}" class="gum"/>`; });
   const zoneInfo = SECTIONS.map((sec, q) => {
     const [a, side, idx] = ZONE_TEETH[sec.key], arch = ARCH[a];
