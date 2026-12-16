@@ -8,43 +8,11 @@ Balance, 8 girls / 8 boys / 10 neither over all 26 buddies (girls and boys never
 
 Then key it: `scripts/key-hero-clip.sh <raw.mp4> <name> 0.5 3.5 1.8 all` (leave `all` off for a mascot with mint), `scripts/make-hero-clips.sh hero-<name>.webm`, `scripts/hero-thumb.sh <name> [seconds]`, icons with `genheroes.py` (web) and `IOS=1 genheroes.py` (app icon set), and add the buddy to the HEROES lists (app.js, sw.js, scripts/sync-web-assets.sh). Raw clips go in `art/videos/<name>.mp4`.
 
-Done and in the app (21): fairy (old, redo below), unicorn, girl and boy dentist (old, redo below), girl and boy superhero, astronaut, pirate, ninja, princess, robot, wizard, knight, dragon, puppy, panda, dinosaur, dolphin, kitten, lion cub, mermaid. Checked and fine as they are: the unicorn, and both superheroes (their fly-in entrance is on purpose).
+Done and in the app (24): fairy (old, redo below), unicorn, girl and boy dentist (old, redo below), girl and boy superhero, astronaut, pirate, ninja, princess, robot, wizard, knight, dragon, soccer player, skateboarder, puppy, panda, dinosaur, dolphin, kitten, lion cub, penguin swimmer, mermaid. Checked and fine as they are: the unicorn, and both superheroes (their fly-in entrance is on purpose).
 
-### Only the video left (still made: put it in `art/stills/<name>`)
-
-#### Soccer player (boy, people)
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little soccer player boy; keep his design, colors and style identical, and do not add any pink. He stays unmistakably a boy the whole time. Fixed camera, no camera movement, no zoom. He bounces the ball on his foot twice (keepy-uppies), flicks it up, catches it in both hands, then cheers with a little jump and a big toothy smile, ball held high. The ball never leaves the frame. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the ball stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-#### Skateboarder (girl, people)
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little skateboarder girl; keep her design, colors and style identical. She stays unmistakably a girl the whole time. Fixed camera, no camera movement, no zoom. She bends her knees and does a small ollie straight up with the board stuck to her feet, spins one full turn in the air on the spot, lands back on the board, then pumps her fist with a big toothy grin, braid swinging. The board stays in place: it does not roll away or across the frame. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the skateboard, helmet and braid stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-#### Penguin swimmer (neither, animals)
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style baby penguin swimmer; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It pulls the goggles down over its eyes, does three big front-crawl arm strokes in the air on the spot with its flippers, a little hop and a happy wiggle, then pushes the goggles back up and gives a big toothy grin. No water, no splashes, no bubbles. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the flippers stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### Still and video both to make
+### Only the video left (still in `art/stills/<name>`)
 
 #### Gymnast monkey (neither, animals)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby monkey gymnast mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly brown eyes, a cream face, round ears, a big happy smile with shiny white teeth. Soft warm-brown fur with clean, not-too-fluffy edges, a long curly tail, a red sports tank top with a gold star, white wristbands. Pose: standing, arms up in a gymnast's 'ta-da', body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY warm brown, cream, red, gold and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -54,17 +22,13 @@ Animate this exact cute 3D Pixar-style baby monkey gymnast; keep its design, col
 
 #### Planet (neither, magic)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little planet mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. A round planet with a face: big sparkly eyes, natural cheeks, a big happy smile with shiny white teeth. Deep-blue oceans with soft orange and golden-yellow swirly land patches (NO green land, NO trees), a big shiny golden ring around it like Saturn's (clearly visible, tilted, wrapping all the way round the planet), tiny stubby arms and legs, and a small white moon with a tiny smiling face floating next to it. Pose: standing on its tiny legs, arms open, ring tilted, looking at the camera. Colour palette for the character: ONLY deep blue, orange, golden yellow, gold and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
 Animate this exact cute 3D Pixar-style little planet; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It hula-hoops with its own golden Saturn ring: the ring drops down to its middle and it swings its hips round and round, the ring circling it like a hula hoop three times without falling, the little moon bobbing along to the beat. Then the ring floats back up into its tilted Saturn position and the planet gives a big toothy grin with a sparkle on one tooth. The ring stays one single ring the whole time and never leaves the planet. No stars, no space background. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the ring and the moon stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
+
+### Still and video both to make (redos of old buddies)
 
 #### Girl dentist (girl, people, redo: cut off at the legs)
 
