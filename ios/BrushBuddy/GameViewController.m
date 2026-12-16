@@ -139,13 +139,13 @@
 
 #pragma mark - App icon
 
-/// The fairy (the default buddy) is the primary AppIcon; every other buddy has
+/// The girl dentist is the primary AppIcon; every other buddy has
 /// an AppIcon-<key> set in Assets.xcassets. iOS shows its own "icon changed"
 /// alert each time; that is why an unchanged icon is never set again.
 - (void)showIconForBuddy:(id)body {
     UIApplication *app = UIApplication.sharedApplication;
     if (![body isKindOfClass:NSString.class] || !app.supportsAlternateIcons) return;
-    NSString *name = [body isEqualToString:@"fairy"] ? nil : [@"AppIcon-" stringByAppendingString:body];
+    NSString *name = [body isEqualToString:@"girl-dentist"] ? nil : [@"AppIcon-" stringByAppendingString:body];
     if (name == app.alternateIconName || [name isEqualToString:app.alternateIconName]) return;
     [app setAlternateIconName:name completionHandler:^(NSError *error) {
         if (error) NSLog(@"App icon %@: %@", name, error);

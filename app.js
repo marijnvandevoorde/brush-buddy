@@ -996,7 +996,7 @@ function buildBuddyRow() {
 // The iOS app can change its home-screen icon (a separate choice from the buddy;
 // iOS shows its own "icon changed" alert, so it is only ever done on a tap).
 const nativeIcon = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.icon;
-function currentIcon() { try { return localStorage.getItem("brushBuddy.icon") || "fairy"; } catch (e) { return "fairy"; } }
+function currentIcon() { try { return localStorage.getItem("brushBuddy.icon") || "girl-dentist"; } catch (e) { return "girl-dentist"; } }
 function buildIconRow() {
   if (!nativeIcon) return;
   const key = currentIcon(), d = t();
