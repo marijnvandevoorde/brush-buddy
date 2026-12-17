@@ -1050,8 +1050,17 @@ const HEROES = [
   { key: "yeti",          label: "Yeti",         group: "magic" },
   { key: "phoenix",       label: "Phoenix",      group: "magic" },
 ];
-// Buddies added in this release get a NEW badge in the picker.
-const NEW_HEROES = ["astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara", "firefighter", "police", "cowboy", "builder", "chef", "explorer", "axolotl", "ghost", "ballerina", "racer", "nurse", "doctor", "zookeeper", "bunny", "fox", "koala", "sloth", "owl", "bear", "elephant", "giraffe", "yeti", "phoenix"];
+// Buddies added in this release get a NEW badge in the picker, for 14 days from
+// the first launch that ships them (a new list restarts the clock).
+const NEW_HEROES = ["builder", "ballerina", "racer", "nurse", "doctor", "zookeeper", "bunny", "fox", "koala", "sloth", "owl", "bear", "elephant", "giraffe", "yeti", "phoenix"];
+const NEW_DAYS = 14;
+const newHeroesShown = (() => {
+  try {
+    const id = NEW_HEROES.join(","), saved = JSON.parse(localStorage.getItem("brushBuddy.newHeroes") || "null");
+    if (!saved || saved.id !== id) { localStorage.setItem("brushBuddy.newHeroes", JSON.stringify({ id, since: Date.now() })); return true; }
+    return Date.now() - saved.since < NEW_DAYS * 864e5;
+  } catch (e) { return true; }
+})();
 let heroFilter = "all";
 
 function currentTheme() { try { return localStorage.getItem("brushBuddy.theme") || "candy"; } catch (e) { return "candy"; } }
@@ -1183,7 +1192,7 @@ function buildPicker() {
       b.setAttribute("aria-pressed", String(h.key === current));
       b.innerHTML = icon ? `<img class="app-icon" src="icons/app-${h.key}-180.png" alt="" /><span>${name}</span>`
         : `<img src="icons/hero-${h.key}-192.png" alt="" /><span>${name}</span>` +
-        (NEW_HEROES.indexOf(h.key) >= 0 ? `<i class="badge-new">${d.isNew}</i>` : "");
+        (newHeroesShown && NEW_HEROES.indexOf(h.key) >= 0 ? `<i class="badge-new">${d.isNew}</i>` : "");
       b.addEventListener("click", () => {
         if (icon) {
           try { localStorage.setItem("brushBuddy.icon", h.key); } catch (e) {}
