@@ -1,6 +1,6 @@
 /* Brush Buddy service worker — offline-first caching. */
-const CACHE = "brush-buddy-v40";
-const HEROES = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn", "astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara", "firefighter", "police", "cowboy", "builder", "chef", "explorer", "axolotl", "ghost", "ballerina", "racer", "nurse", "doctor", "zookeeper", "bunny", "fox", "koala", "sloth", "owl", "bear", "elephant", "giraffe", "yeti", "phoenix", "rainbow", "star"];
+const CACHE = "brush-buddy-v41";
+const HEROES = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn", "astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara", "firefighter", "police", "cowboy", "builder", "chef", "explorer", "axolotl", "ghost", "ballerina", "racer", "nurse", "doctor", "zookeeper", "bunny", "fox", "koala", "sloth", "owl", "bear", "elephant", "giraffe", "yeti", "phoenix", "rainbow", "star", "genie"];
 const ASSETS = [
   ".",
   "index.html",

@@ -2,30 +2,19 @@
 
 ## Todo
 
-1 buddy still to make: the genie. Same steps as "Making a new buddy".
+All buddies from the list are in. New ones: write a prompt here and follow "Making a new buddy".
 
 - [ ] Picker search: with this many buddies the picker needs one.
-- [ ] Genie (neither, magic)
-
-#### Genie (neither, magic)
-
-Flow refuses `genie.png` (the lamp genie) whatever the prompt; Kling would do it but costs credits (and its free tier is non-commercial). So: animate the wish-maker `genie-wish-maker.jpg` in Flow, with it as first AND last frame.
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little character with the big teal turban and orange vest, floating on a soft puff of golden sparkle-cloud and holding a tiny glowing star; keep its design, colors and style identical, and do not add any pink. Fixed camera, no camera movement, no zoom. It bobs gently on its cloud, tosses the little star up into the air, does one happy loop-the-loop, catches the star, which bursts into a puff of golden sparkles, then waves hello with a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole character, the star at the top of its toss and the loop-the-loop stay fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
 
 ## Status
 
-52 buddies are in the app. The last one, the genie, is under Todo.
+53 buddies are in the app.
 
-Balance: 13 girls / 14 boys / 25 neither. With the genie: 13 / 14 / 26.
+Balance: 13 girls / 14 boys / 26 neither.
 
 - Girls: fairy, unicorn, girl dentist, girl superhero, astronaut, princess, mermaid, skateboarder, police officer, explorer, chef, ballerina, doctor.
 - Boys: boy dentist, boy superhero, pirate, ninja, wizard, knight, dragon, soccer player, firefighter, cowboy, builder (redone as a boy, same key), race car driver (`racer`), nurse, zookeeper.
-- Neither: puppy, dolphin, panda, dinosaur, robot, kitten, lion cub, penguin, gymnast monkey, planet, capybara, axolotl, ghost, bunny, fox, koala, sloth, owl, bear cub (`bear`), elephant, giraffe, yeti, phoenix, rainbow cloud (`rainbow`), star.
+- Neither: puppy, dolphin, panda, dinosaur, robot, kitten, lion cub, penguin, gymnast monkey, planet, capybara, axolotl, ghost, bunny, fox, koala, sloth, owl, bear cub (`bear`), elephant, giraffe, yeti, phoenix, rainbow cloud (`rainbow`), star, genie (the turban wish-maker on a cloud; Flow refuses a genie with a lamp, the lamp still is `art/stills/genie-lamp.png`).
 
 ## Making a new buddy
 
