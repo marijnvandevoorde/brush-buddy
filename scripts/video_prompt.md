@@ -2,12 +2,13 @@
 
 ## Todo
 
-18 buddies still to make; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; ballerina, race car driver and genie still need a still first. Leave `all` off the key step for blue/mint characters if they turn grey.
+18 buddies still to make, plus the builder redone as a boy; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; ballerina, race car driver, genie, builder, nurse and doctor still need a (new) still first. Leave `all` off the key step for blue/mint characters if they turn grey.
 
 - [ ] Picker search: with this many buddies the picker needs one.
 - [ ] Zookeeper (boy, people)
 - [ ] Ballerina (girl, people)
 - [ ] Race car driver (boy, people)
+- [ ] Builder (boy, people): replaces the builder girl
 - [ ] Nurse (boy, people)
 - [ ] Doctor (girl, people)
 - [ ] Bunny (neither, animals)
@@ -24,7 +25,7 @@
 - [ ] Star (neither, magic)
 - [ ] Genie (neither, magic)
 
-Balance once all are in: 14 girls / 13 boys / 26 neither.
+Balance once all are in: 13 girls / 14 boys / 26 neither.
 
 #### Zookeeper (boy, people)
 
@@ -62,20 +63,52 @@ Video:
 Animate this exact cute 3D Pixar-style little race car driver boy holding his helmet; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. He pulls the helmet on, grips an invisible steering wheel and "drives" on the spot with his feet pattering and little puffs of white dust behind him, then pulls the helmet off, tucks it under his arm and gives a thumbs-up with a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the helmet and the dust puffs stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-#### Nurse (boy, people)
+#### Builder (boy, people)
+
+Replaces the builder girl that is in the app now: same outfit and move, as a boy. Ship it under the same key (`builder`) so whoever picked her keeps the builder.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little builder boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short messy brown hair under the hard hat, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A yellow hard hat, an orange high-visibility vest with silver stripes, blue denim overalls, brown work boots, a small wooden toy hammer. Pose: standing, the hammer resting on his shoulder, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY yellow, orange, blue denim, silver, brown and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
 
 Video:
 
 ```
-Animate this exact cute 3D Pixar-style little nurse boy; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. He listens to his own heart with his stethoscope, his eyes go wide at the boom-boom, then he holds the gold star sticker out toward the camera and gives a thumbs-up and a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the sticker held out stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+Animate this exact cute 3D Pixar-style little builder boy; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. He taps the hammer three times on his other palm like a drumbeat, flips the hammer up in one spin and catches it, rests it on his shoulder and wipes his brow with a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the hammer at the top of its flip stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+```
+
+#### Nurse (boy, people)
+
+Redo: in the first still he read as a doctor (stethoscope) and the gold star sticker looked like a coin. Doctor and nurse may look related, that's fine, but each needs its own props kids know: the nurse has the scrub cap, the plasters and the bandage; the stethoscope goes to the doctor.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little nurse boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short brown hair peeking out under the cap, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Teal nurse scrubs (short-sleeved top and trousers) with a matching teal scrub cap, a small white tooth badge on the chest, white shoes. He holds a big white roll of bandage in one hand and a large beige sticking plaster in the other. NO stethoscope, NO white doctor's coat, NO stickers, coins or medals. Pose: standing, holding the plaster up toward the viewer like he is about to stick it on, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY teal, white, beige, sky blue and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+Video:
+
+```
+Animate this exact cute 3D Pixar-style little nurse boy in teal scrubs and a scrub cap; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. He wraps the bandage round his own forearm in two quick turns, sticks the plaster on top with a pat, holds the arm up to show it off and gives a thumbs-up and a big toothy grin. Then the bandage and plaster are back in his hands. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including his raised arm stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
 #### Doctor (girl, people)
 
+Redo, so she is clearly the doctor next to the nurse: the white coat and the stethoscope are hers.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little doctor girl mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl (a short curly brown bob, a girlish face); friendly and confident, not frilly. No makeup, no lipstick, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A long white doctor's coat with a small tooth badge on the pocket over a sky-blue top, navy trousers, white shoes, a silver stethoscope round her neck, a small brown doctor's bag in one hand. No red cross symbol anywhere. Pose: standing, holding the stethoscope's round end up toward the viewer as if to listen, the bag in the other hand, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY white, sky blue, navy, silver and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
 Video:
 
 ```
-Animate this exact cute 3D Pixar-style little doctor girl; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She taps her own knee with the little reflex hammer and her leg kicks up by itself; she giggles, taps again, the leg kicks again, and she gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including her kicking leg stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+Animate this exact cute 3D Pixar-style little doctor girl in a white coat; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She puts the stethoscope in her ears, listens to her own heart, her eyes go wide at the boom-boom and two little hearts pop above her head, then she gives a thumbs-up and a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the little hearts above her head stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
 #### Bunny (neither, animals)
@@ -192,7 +225,7 @@ Animate this exact cute 3D Pixar-style little genie; keep its design, colors and
 
 35 buddies are in the app. The next 18 are under Todo.
 
-Balance: 12 girls / 10 boys / 13 neither. Once Todo is done: 14 / 13 / 26.
+Balance: 12 girls / 10 boys / 13 neither. Once Todo is done (builder as a boy): 13 / 14 / 26.
 
 - Girls: fairy, unicorn, girl dentist, girl superhero, astronaut, princess, mermaid, skateboarder, police officer, builder, explorer, chef.
 - Boys: boy dentist, boy superhero, pirate, ninja, wizard, knight, dragon, soccer player, firefighter, cowboy.
