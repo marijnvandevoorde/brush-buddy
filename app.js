@@ -64,6 +64,7 @@ const I18N = {
     frontTeeth: "Front teeth",
     first: "First:",
     sparkling: "Every tooth is sparkling",
+    cheers: { early: ["Great start!", "Nice and gentle", "Brush brush brush!", "Let's go!"], mid: ["Looking shiny!", "Bye-bye germs!", "Keep going!", "So sparkly!", "You've got this!"], late: ["Almost there!", "Last bit!", "Wow, sparkling!"] },
     insideFront: "Inside front",
     brushUpDown: "brush up & down",
     colourOf: (n) => "Colour: " + n,
@@ -115,6 +116,7 @@ const I18N = {
     frontTeeth: "Voortanden",
     first: "Eerst:",
     sparkling: "Elke tand glanst",
+    cheers: { early: ["Goed begin!", "Zacht en rustig", "Poets poets poets!", "Daar gaan we!"], mid: ["Dat glimt al!", "Dag bacteriën!", "Ga zo door!", "Zo blinkend!", "Jij kan dit!"], late: ["Bijna klaar!", "Laatste stukje!", "Wauw, stralend!"] },
     insideFront: "Binnenkant voor",
     brushUpDown: "poets op en neer",
     colourOf: (n) => "Kleur: " + n,
@@ -165,6 +167,7 @@ const I18N = {
     frontTeeth: "Dents de devant",
     first: "D’abord :",
     sparkling: "Chaque dent brille",
+    cheers: { early: ["Super début !", "Tout doux", "Brosse, brosse !", "C'est parti !"], mid: ["Ça brille !", "Bye bye microbes !", "Continue !", "Tout brillant !", "Tu gères !"], late: ["Presque fini !", "Dernier bout !", "Waouh, ça brille !"] },
     insideFront: "Intérieur devant",
     brushUpDown: "brosse de haut en bas",
     colourOf: (n) => "Couleur : " + n,
@@ -214,6 +217,7 @@ const I18N = {
     frontTeeth: "Dientes de delante",
     first: "Primero:",
     sparkling: "Cada diente brilla",
+    cheers: { early: ["¡Buen comienzo!", "Suave, suave", "¡Cepilla, cepilla!", "¡Vamos!"], mid: ["¡Qué brillo!", "¡Adiós, gérmenes!", "¡Sigue así!", "¡Qué reluciente!", "¡Tú puedes!"], late: ["¡Casi listo!", "¡El último trocito!", "¡Guau, brillante!"] },
     insideFront: "Por dentro delante",
     brushUpDown: "cepilla arriba y abajo",
     colourOf: (n) => "Color: " + n,
@@ -264,6 +268,7 @@ const I18N = {
     frontTeeth: "Vorderzähne",
     first: "Zuerst:",
     sparkling: "Jeder Zahn glänzt",
+    cheers: { early: ["Toller Start!", "Schön sanft", "Putz, putz, putz!", "Los geht's!"], mid: ["Das glänzt schon!", "Tschüss, Keime!", "Weiter so!", "So blitzblank!", "Du schaffst das!"], late: ["Fast geschafft!", "Letztes Stück!", "Wow, strahlend!"] },
     insideFront: "Vorne innen",
     brushUpDown: "putz auf und ab",
     colourOf: (n) => "Farbe: " + n,
@@ -306,8 +311,8 @@ window.BrushI18n = { t: t, lang: function () { return lang; } };
 // ---- Elements --------------------------------------------------------------
 const els = {
   app: document.getElementById("app"),
-  dots: document.getElementById("dots"),
   scene: document.getElementById("scene"),
+  cheer: document.getElementById("cheerLine"),
   card: document.getElementById("zoneCard"),
   zcBadge: document.getElementById("zcBadge"),
   zcBig: document.getElementById("zcBig"),
@@ -416,7 +421,6 @@ const SCENE_DEFS = `<defs><filter id="sh" x="-20%" y="-20%" width="140%" height=
 let zoneEls = [];   // per SECTIONS index: { hl, teeth: [g], spots: [{x,y,rot,d}], r }
 let sceneEls = {};
 let sceneGap = -1;
-const dotEls = [];
 function jawGap() {
   // viewBox height is 262 + 2 * gap for a width of 316: match the box's shape.
   const r = els.scene.getBoundingClientRect();
@@ -522,13 +526,21 @@ function buildScene() {
   // the germ layer is new and empty: let updateBrushing() put this surface's germs back
   activeGerms = []; germWindowTotal = 0; currentWindow = -1;
 }
-function buildDots() {
-  SECTIONS.forEach(() => {
-    const dot = document.createElement("span");
-    dot.className = "dot";
-    els.dots.appendChild(dot);
-    dotEls.push(dot);
-  });
+// The cheer under the title: a new line each zone (early / middle / last zone),
+// random, never the same one twice in a brush.
+let cheerSi = -1, cheersUsed = new Set(), cheerTimer2 = null;
+function renderCheer() {
+  const brushing = started && !done;
+  if (!brushing) { cheerSi = -1; if (!started) cheersUsed.clear(); return; }
+  if (si === cheerSi) return;
+  cheerSi = si;
+  const c = t().cheers, pool = si < 2 ? c.early : si < N_SECTIONS - 1 ? c.mid : c.late;
+  const fresh = pool.filter((x) => !cheersUsed.has(x)), pick = (fresh.length ? fresh : pool)[Math.floor(Math.random() * (fresh.length || pool.length))];
+  cheersUsed.add(pick);
+  const el = els.cheer;
+  el.classList.add("swap");
+  clearTimeout(cheerTimer2);
+  cheerTimer2 = setTimeout(() => { el.textContent = pick; el.classList.remove("swap"); }, el.textContent ? 300 : 0);
 }
 // Re-fit the mouth when the space for it changes (rotation, split screen).
 if (window.ResizeObserver) {
@@ -713,8 +725,6 @@ function render() {
   for (let q = 0; q < N_SECTIONS; q++) {
     const active = started && !done && q === si;
     const completed = done || (started && q < si);
-    dotEls[q].classList.toggle("active", active);
-    dotEls[q].classList.toggle("done", completed);
     zoneEls[q].hl.classList.toggle("on", active);
     zoneEls[q].hl.classList.toggle("next", !started && q === 0);
     zoneEls[q].teeth.forEach((tooth) => {
@@ -751,6 +761,7 @@ function render() {
   els.buddyBody.classList.toggle("excited", done);
 
   renderCard(updateBrushing());
+  renderCheer();
 
   els.primary.textContent = !started ? t().start : done ? t().again : running ? t().pause : t().resume;
 }
@@ -1356,7 +1367,6 @@ els.reset.addEventListener("click", dropReview);
 reviewEl.addEventListener("click", (e) => { if (e.target === reviewEl) closeReview(); });
 
 // ---- Init ------------------------------------------------------------------
-buildDots();
 buildScene();
 applyTheme(currentTheme());
 setAppIcons(currentHero());

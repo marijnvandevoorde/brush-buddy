@@ -68,14 +68,6 @@ body {
   font-size: 24px;
   line-height: 1;
 }
-.dots { display: flex; gap: 8px; }
-.dot {
-  flex: 1; height: 8px; border-radius: 999px;
-  background: rgba(0,0,0,0.10);
-  transition: background-color .3s ease;
-}
-.dot.done   { background: var(--happy); }
-.dot.active { background: var(--accent2); }
 .streak-mount { display: flex; justify-content: center; }
 
 /* ---- Stage ----------------------------------------------------------------
@@ -164,6 +156,19 @@ body {
 
 /* The streak pill belongs to the ready and done screens. */
 .app[data-phase="brushing"] .streak-mount { display: none; }
+/* ...and while brushing a cheer takes its spot: plum, not pink (pink is the zone,
+   the ring and Pause), changed only when the zone changes. None on short screens
+   or in calm mode: there the mouth gets the room. */
+.cheer-line {
+  display: none; margin: 0; height: 30px; line-height: 30px; text-align: center;
+  font: 800 16px/30px 'Baloo 2', cursive; color: var(--text); opacity: .75;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transition: opacity .3s ease, transform .3s ease;
+}
+.cheer-line.swap { opacity: 0; transform: translateY(4px); }
+.app[data-phase="brushing"] .cheer-line { display: block; }
+.app[data-calm="true"] .cheer-line { display: none !important; }
+@media (max-height: 699px) { .app[data-phase="brushing"] .cheer-line { display: none; } }
 
 /* ---- Controls ------------------------------------------------------------- */
 .controls {
