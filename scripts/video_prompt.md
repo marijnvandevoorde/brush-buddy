@@ -2,7 +2,7 @@
 
 ## Todo
 
-18 buddies still to make, plus the builder redone as a boy; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; only the nurse, the doctor and the genie still need a (new) still first. Leave `all` off the key step for blue/mint characters if they turn grey.
+18 buddies still to make, plus the builder redone as a boy; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; only the doctor still needs a new still first. Leave `all` off the key step for blue/mint characters if they turn grey.
 
 - [ ] Picker search: with this many buddies the picker needs one.
 - [ ] Zookeeper (boy, people)
@@ -62,14 +62,6 @@ Animate this exact cute 3D Pixar-style little builder boy; keep his design, colo
 ```
 
 #### Nurse (boy, people)
-
-Redo: in the first still he read as a doctor (stethoscope) and the gold star sticker looked like a coin. Doctor and nurse may look related, that's fine, but each needs its own props kids know: the nurse has the scrub cap, the plasters and the bandage; the stethoscope goes to the doctor.
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little nurse boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short brown hair peeking out under the cap, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Teal nurse scrubs (short-sleeved top and trousers) with a matching teal scrub cap, a small white tooth badge on the chest, white shoes. He holds a big white roll of bandage in one hand and a large beige sticking plaster in the other. NO stethoscope, NO white doctor's coat, NO stickers, coins or medals. Pose: standing, holding the plaster up toward the viewer like he is about to stick it on, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY teal, white, beige, sky blue and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -191,27 +183,9 @@ Animate this exact cute 3D Pixar-style little star; keep its design, colors and 
 
 #### Genie (neither, magic)
 
-Gemini refused two genie prompts ("interests of third-party content providers"): the word genie with blue skin, a smoke tail from a gold lamp and crossed arms reads as Disney's Aladdin. Try the lamp spirit first (blue and lamp back, never says genie, no crossed arms). If that is refused, the turban wish-maker below has no lamp and no blue.
+The still that got through is the turban wish-maker on a sparkle cloud (no lamp, never called a genie: Gemini refuses anything close to Disney's Aladdin genie).
 
-Still (lamp spirit):
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little friendly lamp spirit mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Soft sky-blue skin, a small round gold cap with a tiny orange tassel. Instead of legs, a swirly tail of soft white-and-gold sparkle-mist that curls down into the spout of a small round copper oil lamp sitting below it (squat and round like a teapot, with a curly handle). Pose: floating above the lamp, waving hello with one hand, holding up a tiny glowing star in the other, looking at the camera. Colour palette for the character: ONLY sky blue, gold, copper, orange and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Video (lamp spirit):
-
-```
-Animate this exact cute 3D Pixar-style little sky-blue lamp spirit floating above its copper lamp; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It swirls up out of the lamp in a spiral of golden sparkles, tosses the tiny star up, does one happy loop-the-loop, catches the star, which bursts into a puff of sparkles, then waves and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the lamp, the star at the top of its toss and the loop-the-loop stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-Still (fallback: wish-maker):
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little magical wish-maker mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Warm sandy-gold skin, a big puffy teal turban with a round orange gem on the front, a short orange vest with gold trim. Instead of legs, its body tapers into a soft round puff of golden sparkle-cloud it floats on. Pose: floating, one hand waving hello, the other hand holding up a tiny glowing star, looking at the camera. Colour palette for the character: ONLY sandy gold, teal, orange and white. Absolutely no pink, magenta, rose, purple, lavender or blue anywhere on the character, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Video (fallback: wish-maker):
+Video:
 
 ```
 Animate this exact cute 3D Pixar-style little wish-maker with the teal turban, floating on a golden sparkle-cloud; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It tosses the tiny star up, does one happy loop-the-loop in the air, catches the star, which bursts into a puff of golden sparkles, then waves and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the star at the top of its toss and the loop-the-loop stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
