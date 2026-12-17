@@ -46,7 +46,7 @@ const I18N = {
     colour: "Colour",
     buddy: "Buddy",
     sound: "Toggle sound",
-    calmToggle: "Toggle calm mode", calmName: "Calm mode", calmSub: "Softer colours and sounds, slower animation, no vibration or cheers",
+    calmToggle: "Toggle calm mode", calmName: "Calm mode", calmSub: "Softer colours and sounds, slower animation, no cheers",
     calmOn: "Calm mode on",
     calmOff: "Calm mode off",
     buddyImg: "Brushing buddy",
@@ -98,7 +98,7 @@ const I18N = {
     colour: "Kleur",
     buddy: "Maatje",
     sound: "Geluid aan/uit",
-    calmToggle: "Rustmodus aan/uit", calmName: "Rustmodus", calmSub: "Zachtere kleuren en geluiden, tragere animatie, geen trillen of aanmoedigingen",
+    calmToggle: "Rustmodus aan/uit", calmName: "Rustmodus", calmSub: "Zachtere kleuren en geluiden, tragere animatie, geen aanmoedigingen",
     calmOn: "Rustmodus aan",
     calmOff: "Rustmodus uit",
     buddyImg: "Poetsmaatje",
@@ -148,7 +148,7 @@ const I18N = {
     colour: "Couleur",
     buddy: "Copain",
     sound: "Activer ou couper le son",
-    calmToggle: "Activer ou désactiver le mode calme", calmName: "Mode calme", calmSub: "Couleurs et sons plus doux, animation plus lente, sans vibration ni encouragements",
+    calmToggle: "Activer ou désactiver le mode calme", calmName: "Mode calme", calmSub: "Couleurs et sons plus doux, animation plus lente, sans encouragements",
     calmOn: "Mode calme activé",
     calmOff: "Mode calme désactivé",
     buddyImg: "Copain de brossage",
@@ -199,7 +199,7 @@ const I18N = {
     colour: "Color",
     buddy: "Amigo",
     sound: "Activar o silenciar el sonido",
-    calmToggle: "Activar o desactivar el modo tranquilo", calmName: "Modo tranquilo", calmSub: "Colores y sonidos más suaves, animación más lenta, sin vibración ni ánimos",
+    calmToggle: "Activar o desactivar el modo tranquilo", calmName: "Modo tranquilo", calmSub: "Colores y sonidos más suaves, animación más lenta, sin ánimos",
     calmOn: "Modo tranquilo activado",
     calmOff: "Modo tranquilo desactivado",
     buddyImg: "Amigo de cepillado",
@@ -249,7 +249,7 @@ const I18N = {
     colour: "Farbe",
     buddy: "Freund",
     sound: "Ton an/aus",
-    calmToggle: "Ruhemodus an/aus", calmName: "Ruhemodus", calmSub: "Sanftere Farben und Töne, langsamere Animation, kein Vibrieren und kein Anfeuern",
+    calmToggle: "Ruhemodus an/aus", calmName: "Ruhemodus", calmSub: "Sanftere Farben und Töne, langsamere Animation, kein Anfeuern",
     calmOn: "Ruhemodus an",
     calmOff: "Ruhemodus aus",
     buddyImg: "Putzfreund",
@@ -588,7 +588,6 @@ function endSound() {
   if (calm) { tone(523, 0, 0.3, "sine", 0.1); tone(659, 0.18, 0.34, "sine", 0.1); return; }
   [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.16, 0.32, "triangle", 0.2));
 }
-function buzz(p) { if (calm || !navigator.vibrate) return; try { navigator.vibrate(p); } catch (e) {} }
 
 // ---- Wake lock -------------------------------------------------------------
 let wakeLock = null;
@@ -656,7 +655,7 @@ function moodIndex() {
 function enterSection(i, announce) {
   clearGerms();
   currentWindow = -1; // germs for the first surface are spawned by updateBrushing()
-  if (announce) { cheerBuddy(); sectionBeep(); buzz([110, 50, 110]); }
+  if (announce) { cheerBuddy(); sectionBeep(); }  // never vibrate: the phone stands by the sink and would walk off
 }
 
 // Drives the zone card's surface row + the surface-sequenced germs. Within a
@@ -789,7 +788,6 @@ function finish() {
   cheerBuddy();
   launchFairy();
   endSound();
-  buzz([90, 40, 90, 40, 220]);
   releaseWake();
   document.dispatchEvent(new CustomEvent("brush:complete", { detail: { sections: N_SECTIONS, seconds: 120 } }));
 }

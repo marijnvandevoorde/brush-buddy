@@ -2,14 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!--
-      VIBRATE is the only permission. The app buzzes once per quadrant change
-      (navigator.vibrate, app.js) so a child brushing with the screen face-down
-      still gets the cue. It is not a runtime permission and grants no access to
-      data. There is deliberately no INTERNET permission: the whole app, fonts
-      and hero clips included, ships inside the APK and is served to the WebView
-      from assets/, so nothing here can leave the device.
+      No permissions at all. Not VIBRATE: the phone stands on the edge of a sink,
+      and a buzz can walk it off. Deliberately no INTERNET either: the whole app,
+      fonts and hero clips included, ships inside the APK and is served to the
+      WebView from assets/, so nothing here can leave the device.
     -->
-    <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
         android:allowBackup="true"

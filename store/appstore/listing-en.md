@@ -84,8 +84,8 @@ MADE TO SUIT YOUR CHILD
 
 • Nine colour schemes, from candy pink to calm teal.
 • More than 20 buddies to choose between.
-• A calm mode that turns off the buzzing and the livelier animation, for
-  children who find that too much.
+• A calm mode with softer colours and sounds and calmer animation, for
+  children who find the livelier version too much.
 • Sound on or off, with soft cues rather than jingles.
 • Five languages: English, Dutch, French, Spanish and German.
 

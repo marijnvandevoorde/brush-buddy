@@ -53,7 +53,7 @@ ADAPTÉ À VOTRE ENFANT
 
 • Neuf palettes de couleurs, du rose bonbon au turquoise apaisant.
 • Plus de 20 copains au choix.
-• Un mode calme qui coupe les vibrations et les animations les plus vives, pour les enfants qui trouvent ça trop.
+• Un mode calme aux couleurs et aux sons plus doux, et aux animations plus calmes, pour les enfants qui trouvent ça trop.
 • Son activé ou coupé, avec des signaux doux plutôt que des jingles.
 • Cinq langues : anglais, néerlandais, français, espagnol et allemand.
 

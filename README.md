@@ -15,8 +15,8 @@ Get it on the [App Store](https://apps.apple.com/app/id6807365051) or
   **smile at 2:00** (the recommended brushing time)…
 - …and then **⭐ star eyes + confetti at 2:30** as a little reward for finishing
   with a rinse.
-- A progress ring frames the face, with gentle beeps and a vibration each time
-  it's time to switch quadrants.
+- A progress ring frames the face, with gentle beeps each time it's time to
+  switch quadrants. Never a vibration: the phone stands by the sink.
 
 ## Features
 

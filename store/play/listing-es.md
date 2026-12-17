@@ -53,7 +53,7 @@ PENSADO PARA TU HIJO
 
 • Nueve combinaciones de colores, del rosa caramelo al turquesa tranquilo.
 • Más de 20 amigos para elegir.
-• Un modo tranquilo que apaga la vibración y las animaciones más intensas, para los niños a los que les resulta demasiado.
+• Un modo tranquilo con colores y sonidos más suaves y animaciones más tranquilas, para los niños a los que les resulta demasiado.
 • Sonido activado o desactivado, con avisos suaves en lugar de melodías.
 • Cinco idiomas: inglés, neerlandés, francés, español y alemán.
 

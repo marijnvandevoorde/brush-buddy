@@ -77,8 +77,8 @@ AANPASBAAR AAN JOUW KIND
 
 • Negen kleurenschema's, van snoeproze tot rustig mintgroen.
 • Meer dan 20 maatjes om uit te kiezen.
-• Een rustmodus die het trillen en de drukkere animaties uitzet, voor kinderen
-  die dat te veel vinden.
+• Een rustmodus met zachtere kleuren en geluiden en rustigere animaties, voor
+  kinderen die het anders te veel vinden.
 • Geluid aan of uit, met zachte tikjes in plaats van deuntjes.
 • Vijf talen: Nederlands, Engels, Frans, Spaans en Duits.
 

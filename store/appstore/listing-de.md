@@ -62,7 +62,7 @@ PASSEND FÜR IHR KIND
 
 • Neun Farbthemen, von Bonbonrosa bis zu ruhigem Türkis.
 • Mehr als 20 Freunde zur Auswahl.
-• Ein Ruhemodus, der das Vibrieren und die lebhafteren Animationen abschaltet, für Kinder, denen das zu viel ist.
+• Ein Ruhemodus mit sanfteren Farben und Tönen und ruhigeren Animationen, für Kinder, denen das zu viel ist.
 • Ton an oder aus, mit sanften Signalen statt Jingles.
 • Fünf Sprachen: Englisch, Niederländisch, Französisch, Spanisch und Deutsch.
 
