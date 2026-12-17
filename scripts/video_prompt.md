@@ -2,11 +2,12 @@
 
 ## Todo
 
-17 buddies still to make, all prompts below; animation moves are suggestions. Same steps as "Making a new buddy". Leave `all` off the key step for blue/mint characters if they turn grey.
+18 buddies still to make; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; ballerina, race car driver and genie still need a still first. Leave `all` off the key step for blue/mint characters if they turn grey.
 
 - [ ] Picker search: with this many buddies the picker needs one.
 - [ ] Zookeeper (boy, people)
-- [ ] Ballet dancer (boy, people)
+- [ ] Ballerina (girl, people)
+- [ ] Race car driver (boy, people)
 - [ ] Nurse (boy, people)
 - [ ] Doctor (girl, people)
 - [ ] Bunny (neither, animals)
@@ -23,15 +24,9 @@
 - [ ] Star (neither, magic)
 - [ ] Genie (neither, magic)
 
-Balance once all are in: 13 girls / 13 boys / 26 neither.
+Balance once all are in: 14 girls / 13 boys / 26 neither.
 
 #### Zookeeper (boy, people)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little zookeeper boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short curly brown hair, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A tan cap, a tan shirt with an orange paw-print patch, brown shorts, brown boots, a fluffy little yellow duckling sitting on his shoulder. Pose: standing, one hand raised toward the duckling, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY tan, brown, orange, yellow and white (no khaki green). Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -39,27 +34,35 @@ Video:
 Animate this exact cute 3D Pixar-style little zookeeper boy with a duckling on his shoulder; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. The duckling hops from his shoulder onto his cap; he looks up in surprise, the duckling hops down into his cupped hands, and he holds it up proudly with a big toothy grin. Then the duckling hops back onto his shoulder. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the duckling on his cap stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-#### Ballet dancer (boy, people)
+#### Ballerina (girl, people)
 
 Still:
 
 ```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little ballet dancer boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short neat brown hair, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A royal-blue ballet top, white tights, white ballet slippers. Pose: standing in ballet first position, arms rounded in front of the tummy, looking at the camera. Colour palette for the character: ONLY royal blue, white, gold and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little ballerina girl mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl (brown hair in a neat bun, a girlish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A royal-blue leotard with a short white tutu, white tights, white ballet slippers, a small gold star clip in her bun. Pose: standing in ballet first position, arms rounded in front of the tummy, looking at the camera. Colour palette for the character: ONLY royal blue, white, gold and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
 ```
 
 Video:
 
 ```
-Animate this exact cute 3D Pixar-style little ballet dancer boy; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. He rises onto his toes, lifts his rounded arms above his head and does one full pirouette, lands softly, takes a small bow and pops back up with a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including his arms raised above his head stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+Animate this exact cute 3D Pixar-style little ballerina girl; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She rises onto her toes, lifts her rounded arms above her head and does one full pirouette, lands softly, takes a small bow and pops back up with a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including her arms raised above her head stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-#### Nurse (boy, people)
+#### Race car driver (boy, people)
 
 Still:
 
 ```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little nurse boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short spiky brown hair, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Light-blue nurse scrubs with a small white tooth badge, a silver stethoscope round his neck, white shoes, holding a big round gold star sticker. Pose: standing, holding the sticker up, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY light blue, sky blue, white, gold, silver and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little race car driver boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short messy brown hair, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A bright red racing suit with white stripes and a small white tooth badge on the chest, red racing gloves, black boots, a shiny red helmet with a white stripe held under one arm. Pose: standing, a thumbs-up with the free hand, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY red, white, black, yellow and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
 ```
+
+Video:
+
+```
+Animate this exact cute 3D Pixar-style little race car driver boy holding his helmet; keep his design, colors and style identical, and do not add any pink. He stays clearly the same little boy the whole time. Fixed camera, no camera movement, no zoom. He pulls the helmet on, grips an invisible steering wheel and "drives" on the spot with his feet pattering and little puffs of white dust behind him, then pulls the helmet off, tucks it under his arm and gives a thumbs-up with a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the helmet and the dust puffs stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+```
+
+#### Nurse (boy, people)
 
 Video:
 
@@ -69,12 +72,6 @@ Animate this exact cute 3D Pixar-style little nurse boy; keep his design, colors
 
 #### Doctor (girl, people)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little doctor girl mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl (a short curly brown bob, a girlish face); friendly and confident, not frilly. No makeup, no lipstick, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A white doctor's coat over a sky-blue top, navy trousers, white shoes, a small silver reflex hammer in one hand (no stethoscope). Pose: standing, holding the reflex hammer up, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY white, sky blue, navy, silver and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -82,12 +79,6 @@ Animate this exact cute 3D Pixar-style little doctor girl; keep her design, colo
 ```
 
 #### Bunny (neither, animals)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby bunny mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth with two big front teeth. Soft white fur with clean, not-too-fluffy edges, cream inner ears (NOT pink), a dark-brown nose, a small round fluffy tail, a light-blue bandana. Pose: standing on its hind legs, front paws up, ears up, looking at the camera. Colour palette for the character: ONLY white, cream, light blue, dark brown and orange. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -97,12 +88,6 @@ Animate this exact cute 3D Pixar-style baby bunny; keep its design, colors and s
 
 #### Fox (neither, animals)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby fox mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Soft orange fur with clean edges, a cream muzzle and chest, black socks, a big fluffy tail with a white tip, a dark-brown nose, a small light-blue scarf. Pose: standing, tail curled round to the front, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY orange, cream, white, black and light blue. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -110,12 +95,6 @@ Animate this exact cute 3D Pixar-style baby fox; keep its design, colors and sty
 ```
 
 #### Koala (neither, animals)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby koala mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Soft grey fur, big round fluffy ears with white edges, a big dark nose, a cream belly. No leaves, no branch. Pose: standing, paws held together in front, looking at the camera. Colour palette for the character: ONLY grey, white, cream, dark brown and gold. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -125,12 +104,6 @@ Animate this exact cute 3D Pixar-style baby koala; keep its design, colors and s
 
 #### Sloth (neither, animals)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby sloth mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth, a sleepy-happy look. Soft light-brown fur, a cream face with dark-brown eye patches, long arms with three little rounded (not sharp) claws, an orange sweatband round its head. No leaves, no branch. Pose: standing, one arm slowly raised in a wave, looking at the camera. Colour palette for the character: ONLY light brown, cream, dark brown, orange and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -138,12 +111,6 @@ Animate this exact cute 3D Pixar-style baby sloth; keep its design, colors and s
 ```
 
 #### Owl (neither, animals)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby owl mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: a round fluffy body, huge round golden-amber sparkly eyes, a big happy open-beak smile, a small orange beak, small round ear tufts. Soft caramel-brown and cream feathers with clean edges, tiny orange feet, small wings. Pose: standing, wings slightly open, looking at the camera. Colour palette for the character: ONLY caramel brown, cream, orange, gold and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -153,12 +120,6 @@ Animate this exact cute 3D Pixar-style baby owl; keep its design, colors and sty
 
 #### Bear cub (neither, animals)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby bear cub mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Soft honey-brown fur with clean edges, a cream muzzle and belly, small round ears, a small red scarf. Pose: standing, paws up, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY honey brown, cream, red, dark brown and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -166,12 +127,6 @@ Animate this exact cute 3D Pixar-style baby bear cub; keep its design, colors an
 ```
 
 #### Elephant (neither, animals)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby elephant mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Soft light-grey skin, big floppy ears, a short curly trunk, a tiny sky-blue cap, small round toenails. Pose: standing, trunk curled up, looking at the camera. Colour palette for the character: ONLY light grey, sky blue, white and gold. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -181,12 +136,6 @@ Animate this exact cute 3D Pixar-style baby elephant; keep its design, colors an
 
 #### Giraffe (neither, animals)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby giraffe mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A SHORT chibi neck so the whole giraffe fits in a portrait frame, golden-yellow fur with warm-brown patches, two small horns with brown tips, small round ears, a cream muzzle. Pose: standing, head tilted, looking at the camera. Colour palette for the character: ONLY golden yellow, warm brown, cream and orange. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -194,12 +143,6 @@ Animate this exact cute 3D Pixar-style baby giraffe; keep its design, colors and
 ```
 
 #### Yeti (neither, magic)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby yeti mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: big round body, big sparkly eyes, a big happy smile with shiny white teeth. Fluffy white fur with clean edges, a light-blue face, hands and feet, two small rounded horns. Pose: standing, arms open, looking at the camera. Colour palette for the character: ONLY white, light blue, ice blue and grey. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -209,12 +152,6 @@ Animate this exact cute 3D Pixar-style baby yeti; keep its design, colors and st
 
 #### Phoenix (neither, magic)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute baby phoenix chick mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. Chibi proportions: a round fluffy body, big sparkly eyes, a big happy open-beak smile, a small golden beak. Red, orange and golden feathers, a flame-shaped crest and tail made of soft warm feathers (not real fire). Pose: standing, wings slightly open, looking at the camera. Colour palette for the character: ONLY red, orange, gold, yellow and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -223,12 +160,6 @@ Animate this exact cute 3D Pixar-style baby phoenix chick; keep its design, colo
 
 #### Rainbow cloud (neither, magic)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little rainbow cloud mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. A fluffy round white cloud with a face: big sparkly eyes, a big happy smile with shiny white teeth. A small rainbow arching over it like a crown, with ONLY red, orange, yellow and blue stripes (NO green, no purple), tiny stubby arms and legs. Pose: standing, arms open, looking at the camera. Colour palette for the character: ONLY white, red, orange, yellow and blue. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -236,12 +167,6 @@ Animate this exact cute 3D Pixar-style little rainbow cloud; keep its design, co
 ```
 
 #### Star (neither, magic)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little star mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Do not make it look like a boy or like a girl. A plump five-pointed golden-yellow star with a face: big sparkly eyes, a big happy smile with shiny white teeth. Its two side points are its arms and its two bottom points are its little legs, a soft golden glow. Pose: standing, arm points open, looking at the camera. Colour palette for the character: ONLY golden yellow, gold, orange and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -263,12 +188,11 @@ Video:
 Animate this exact cute 3D Pixar-style little genie; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It swirls up out of the golden lamp in a spiral of gold sparkles, crosses its arms and nods once, a puff of sparkles pops, and it gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the lamp and the whole sparkle spiral stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-
 ## Status
 
-35 buddies are in the app. The next 17 are under Todo.
+35 buddies are in the app. The next 18 are under Todo.
 
-Balance: 12 girls / 10 boys / 13 neither. Once Todo is done: 13 / 13 / 26.
+Balance: 12 girls / 10 boys / 13 neither. Once Todo is done: 14 / 13 / 26.
 
 - Girls: fairy, unicorn, girl dentist, girl superhero, astronaut, princess, mermaid, skateboarder, police officer, builder, explorer, chef.
 - Boys: boy dentist, boy superhero, pirate, ninja, wizard, knight, dragon, soccer player, firefighter, cowboy.
