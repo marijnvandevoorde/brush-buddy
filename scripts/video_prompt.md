@@ -27,12 +27,18 @@ Animate this exact cute 3D Pixar-style little star; keep its design, colors and 
 
 #### Genie (neither, magic)
 
-Still: `genie.png` (made in ChatGPT; Gemini refuses genies). If Flow refuses to animate it, ask again in a new chat or try ChatGPT/Sora.
+Still: `genie.png` (made in ChatGPT; Gemini refuses genies). Flow blocked the video prompt that says "genie of the lamp", also in Flow's own rewrite. Try A (no genie, no lamp), then B (movement only). If B is blocked too, Flow refuses the image itself: use Kling (klingai.com, start and end frame both `genie.png`).
 
-Video:
+Video A:
 
 ```
-Animate this exact cute 3D Pixar-style little genie of the lamp with the teal turban, rising out of its brass oil lamp on a swirl of orange-gold smoke; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. The lamp gives a little wobble, the genie spirals up out of the spout in a whoosh of golden sparkles, spreads its arms wide, a burst of sparkles pops above its open palms, and it gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the lamp, the smoke swirl and the sparkle burst stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+Cute 3D animated little character with a big teal turban and an orange vest, floating on a swirl of orange-gold smoke that rises from a small shiny brass teapot-shaped vessel below it. Keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time. Fixed camera, no camera movement, no zoom. The little brass vessel gives a happy wobble, the character bobs up on its smoke swirl in a whoosh of golden sparkles, spreads its arms wide, a burst of sparkles pops above its open palms, and it gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. Everything stays fully inside the frame at all times. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no shadows, no text. Keep the bottom-right corner empty. Matte, even lighting, no green reflections, no motion blur, crisp edges. No sound.
+```
+
+Video B (short):
+
+```
+Animate this exact character, keeping its design and colors identical. Fixed camera. It bobs gently up and down, spreads its arms wide, golden sparkles pop above its open palms, and it gives a big happy grin, then settles back into exactly the starting pose. Playful, smooth animation for a children's app. Everything stays fully inside the frame. Solid flat chroma-green #00FF00 background the whole time, no shadows, no text. No sound.
 ```
 
 ## Status
