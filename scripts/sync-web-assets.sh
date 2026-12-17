@@ -33,6 +33,8 @@ mkdir -p "$DEST"
 
 for f in $FILES; do cp "$SRC/$f" "$DEST/$f"; done
 for d in $DIRS;  do cp -R "$SRC/$d" "$DEST/$d"; done
+# The 512px icons only served the retired web app's install manifests (11 MB).
+rm -f "$DEST"/icons/*-512.png
 mkdir -p "$DEST/heroes" "$DEST/manifests"
 for h in $HEROES; do
   cp "$SRC/manifests/$h.webmanifest" "$DEST/manifests/"
