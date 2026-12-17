@@ -400,6 +400,8 @@ body {
   .app      { height: calc(100dvh / var(--zoom)); }  /* a definite height, so the mouth fits the screen instead of growing it */
   .scene    { grid-area: scene; align-self: stretch; height: 100%; min-height: 0; padding: 8px 0; }
   .zcard    { grid-area: card; }
+  /* the right column has room for the cheer, short as a landscape phone is */
+  .app[data-phase="brushing"] .cheer-line { display: block; }
   .controls { grid-area: controls; align-self: start; padding-top: 10px; }
 
   /* The finale clip is framed for a portrait canvas; over a wide one it would
