@@ -1,6 +1,6 @@
 /* Brush Buddy service worker — offline-first caching. */
-const CACHE = "brush-buddy-v37";
-const HEROES = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn", "astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara", "firefighter", "police", "cowboy", "builder", "chef", "explorer", "axolotl", "ghost"];
+const CACHE = "brush-buddy-v38";
+const HEROES = ["fairy", "girl-dentist", "boy-dentist", "girl-super", "boy-super", "unicorn", "astronaut", "pirate", "puppy", "ninja", "princess", "panda", "dinosaur", "dolphin", "robot", "wizard", "knight", "dragon", "kitten", "lion", "mermaid", "soccer", "skateboarder", "penguin", "planet", "monkey", "capybara", "firefighter", "police", "cowboy", "builder", "chef", "explorer", "axolotl", "ghost", "ballerina", "racer", "nurse"];
 const ASSETS = [
   ".",
   "index.html",
