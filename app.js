@@ -46,7 +46,7 @@ const I18N = {
     colour: "Colour",
     buddy: "Buddy",
     sound: "Toggle sound",
-    calmToggle: "Toggle calm mode",
+    calmToggle: "Toggle calm mode", calmName: "Calm mode", calmSub: "Softer colours and sounds, slower animation, no vibration or cheers",
     calmOn: "Calm mode on",
     calmOff: "Calm mode off",
     buddyImg: "Brushing buddy",
@@ -98,7 +98,7 @@ const I18N = {
     colour: "Kleur",
     buddy: "Maatje",
     sound: "Geluid aan/uit",
-    calmToggle: "Rustmodus aan/uit",
+    calmToggle: "Rustmodus aan/uit", calmName: "Rustmodus", calmSub: "Zachtere kleuren en geluiden, tragere animatie, geen trillen of aanmoedigingen",
     calmOn: "Rustmodus aan",
     calmOff: "Rustmodus uit",
     buddyImg: "Poetsmaatje",
@@ -148,7 +148,7 @@ const I18N = {
     colour: "Couleur",
     buddy: "Copain",
     sound: "Activer ou couper le son",
-    calmToggle: "Activer ou désactiver le mode calme",
+    calmToggle: "Activer ou désactiver le mode calme", calmName: "Mode calme", calmSub: "Couleurs et sons plus doux, animation plus lente, sans vibration ni encouragements",
     calmOn: "Mode calme activé",
     calmOff: "Mode calme désactivé",
     buddyImg: "Copain de brossage",
@@ -199,7 +199,7 @@ const I18N = {
     colour: "Color",
     buddy: "Amigo",
     sound: "Activar o silenciar el sonido",
-    calmToggle: "Activar o desactivar el modo tranquilo",
+    calmToggle: "Activar o desactivar el modo tranquilo", calmName: "Modo tranquilo", calmSub: "Colores y sonidos más suaves, animación más lenta, sin vibración ni ánimos",
     calmOn: "Modo tranquilo activado",
     calmOff: "Modo tranquilo desactivado",
     buddyImg: "Amigo de cepillado",
@@ -249,7 +249,7 @@ const I18N = {
     colour: "Farbe",
     buddy: "Freund",
     sound: "Ton an/aus",
-    calmToggle: "Ruhemodus an/aus",
+    calmToggle: "Ruhemodus an/aus", calmName: "Ruhemodus", calmSub: "Sanftere Farben und Töne, langsamere Animation, kein Vibrieren und kein Anfeuern",
     calmOn: "Ruhemodus an",
     calmOff: "Ruhemodus aus",
     buddyImg: "Putzfreund",
@@ -323,7 +323,7 @@ const els = {
   primary: document.getElementById("primary"),
   reset: document.getElementById("reset"),
   soundBtn: document.getElementById("soundBtn"),
-  calmBtn: document.getElementById("calmBtn"),
+  calmSwitch: document.getElementById("calmSwitch"),
   fairy: document.getElementById("fairyLayer"),
 };
 
@@ -553,9 +553,7 @@ let calm = false;
 try { calm = localStorage.getItem("brushBuddy.calm") === "1"; } catch (e) {}
 function applyCalm() {
   els.app.setAttribute("data-calm", calm ? "true" : "false");
-  els.calmBtn.textContent = calm ? "🌙" : "☀️";
-  els.calmBtn.setAttribute("aria-pressed", String(calm));
-  els.calmBtn.title = calm ? t().calmOn : t().calmOff;
+  els.calmSwitch.checked = calm;
 }
 
 // ---- Sound (Web Audio, no assets) -----------------------------------------
@@ -976,8 +974,8 @@ els.soundBtn.addEventListener("click", () => {
   els.soundBtn.textContent = soundOn ? "🔊" : "🔇";
   if (soundOn) ensureAudio();
 });
-els.calmBtn.addEventListener("click", () => {
-  calm = !calm;
+els.calmSwitch.addEventListener("change", () => {
+  calm = els.calmSwitch.checked;
   try { localStorage.setItem("brushBuddy.calm", calm ? "1" : "0"); } catch (e) {}
   applyCalm();
 });
@@ -1201,7 +1199,7 @@ function applyI18n() {
   const setText = (id, s) => { const el = document.getElementById(id); if (el) el.textContent = s; };
   if (els.settingsBtn) { els.settingsBtn.setAttribute("aria-label", d.settings); els.settingsBtn.title = d.settings; }
   els.soundBtn.setAttribute("aria-label", d.sound); els.soundBtn.title = d.sound;
-  els.calmBtn.setAttribute("aria-label", d.calmToggle);
+  setText("calmName", d.calmName); setText("calmSub", d.calmSub);
   setText("settingsTitle", d.settings);
   setText("langHead", d.language);
   setText("colourHead", d.colour);
@@ -1213,7 +1211,7 @@ function applyI18n() {
   if (card) card.setAttribute("aria-label", d.settings);
   els.scene.setAttribute("aria-label", d.buddyImg);
   els.reset.setAttribute("aria-label", d.startOver); els.reset.title = d.startOver;
-  applyCalm();  // refresh the calm-button title in the new language
+  applyCalm();
   render();     // zone card, primary button
 }
 

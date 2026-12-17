@@ -52,7 +52,6 @@
         <h1 class="title">Brush Buddy</h1>
         <div class="hdr-right">
           <button id="settingsBtn" class="sound-btn" aria-label="Settings" title="Settings">⚙️</button>
-          <button id="calmBtn" class="sound-btn" aria-label="Toggle calm mode" aria-pressed="false" title="Calm mode">☀️</button>
           <button id="soundBtn" class="sound-btn" aria-label="Toggle sound" title="Toggle sound">🔊</button>
         </div>
       </div>
@@ -97,6 +96,11 @@
         <div id="langGrid" class="lang-grid"></div>
         <h3 id="colourHead">Colour</h3>
         <div id="themeGrid" class="theme-grid"></div>
+        <!-- calm mode used to be a sun/moon button in the header, which read as dark mode -->
+        <label class="calm-row">
+          <span class="calm-text"><b id="calmName">Calm mode</b><small id="calmSub"></small></span>
+          <input type="checkbox" id="calmSwitch" class="switch" role="switch" />
+        </label>
         <h3 id="buddyHead">Buddy</h3>
         <button id="buddyRow" class="buddy-row"></button>
         <!-- iOS app only: shown by app.js when the native icon bridge is there -->
