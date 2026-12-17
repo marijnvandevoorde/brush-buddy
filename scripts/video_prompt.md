@@ -2,7 +2,7 @@
 
 ## Todo
 
-18 buddies still to make, plus the builder redone as a boy; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; ballerina, race car driver, genie, builder, nurse and doctor still need a (new) still first. Leave `all` off the key step for blue/mint characters if they turn grey.
+18 buddies still to make, plus the builder redone as a boy; animation moves are suggestions. Same steps as "Making a new buddy". Most stills are done (in `~/Downloads/brush-buddy`, named after the buddy), so those only have a video prompt left; only the nurse, the doctor and the genie still need a (new) still first. Leave `all` off the key step for blue/mint characters if they turn grey.
 
 - [ ] Picker search: with this many buddies the picker needs one.
 - [ ] Zookeeper (boy, people)
@@ -37,12 +37,6 @@ Animate this exact cute 3D Pixar-style little zookeeper boy with a duckling on h
 
 #### Ballerina (girl, people)
 
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little ballerina girl mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl (brown hair in a neat bun, a girlish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A royal-blue leotard with a short white tutu, white tights, white ballet slippers, a small gold star clip in her bun. Pose: standing in ballet first position, arms rounded in front of the tummy, looking at the camera. Colour palette for the character: ONLY royal blue, white, gold and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 Video:
 
 ```
@@ -50,12 +44,6 @@ Animate this exact cute 3D Pixar-style little ballerina girl; keep her design, c
 ```
 
 #### Race car driver (boy, people)
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little race car driver boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short messy brown hair, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A bright red racing suit with white stripes and a small white tooth badge on the chest, red racing gloves, black boots, a shiny red helmet with a white stripe held under one arm. Pose: standing, a thumbs-up with the free hand, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY red, white, black, yellow and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
 
 Video:
 
@@ -65,13 +53,7 @@ Animate this exact cute 3D Pixar-style little race car driver boy holding his he
 
 #### Builder (boy, people)
 
-Replaces the builder girl that is in the app now: same outfit and move, as a boy. Ship it under the same key (`builder`) so whoever picked her keeps the builder.
-
-Still:
-
-```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new character: a cute little builder boy mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (short messy brown hair under the hard hat, a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A yellow hard hat, an orange high-visibility vest with silver stripes, blue denim overalls, brown work boots, a small wooden toy hammer. Pose: standing, the hammer resting on his shoulder, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY yellow, orange, blue denim, silver, brown and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character: not on the clothes, accessories, cheeks, ears, nose, belly, paws or tongue, and no blush. Ignore the colours of the reference images. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
+Replaces the builder girl that is in the app now; ship it under the same key (`builder`) so whoever picked her keeps the builder.
 
 Video:
 
