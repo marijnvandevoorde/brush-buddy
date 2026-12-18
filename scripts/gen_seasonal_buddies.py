@@ -254,11 +254,11 @@ VIDEO = {
  "easterbunny": ("caramel Easter bunny with a basket of painted eggs on its back", "It adds a last dot of paint to the egg with its paintbrush, holds the egg up to admire it, does two bouncy hops so the eggs in its basket bob, and gives a big toothy grin with its two big front teeth.", "its ears at the top of each hop and the basket on its back"),
  "easterbell": ("little flying golden bell with white wings", "It flaps its wings and flies a small figure-eight, swings from side to side like a ringing bell with a happy ding-dong wobble, drops one egg that it catches again in the basket, and gives a big toothy grin.", "its wings and the basket the whole time"),
  "koinobori": ("little fabric carp streamer fish", "It ripples and swishes in an invisible breeze from head to tail like a windsock, does one happy twirl in the air, waves a fin and gives a big toothy grin.", "its whole flowing tail"),
- "mooncake": ("little mooncake character holding a lantern", "It swings the lantern gently so it glows, looks up at it with wonder, then holds it up high, does a little happy hop and gives a big toothy grin.", "the lantern held up high"),
+ "mooncake": ("little mooncake character holding a lantern", "It swings the lantern gently on its stick so it glows, looks up at it with wonder, does a little happy hop and gives a big toothy grin. The lantern stays on the same side and never moves further out.", "the lantern on its stick"),
  "diwali": ("little girl in an orange-and-gold festive outfit holding a small clay oil light", "She holds the little light forward; its flame flickers and grows brighter, a few tiny golden sparkles rise from it and fade away; she does a little twirl that swirls her skirt and gives a big toothy grin.", "the sparkles at their highest point"),
  "pumpkin": ("little friendly jack-o'-lantern pumpkin", "It holds the candy bucket up, shakes it so the sweets rattle, its carved smile glows brighter, it does a little hop and gives a big toothy grin.", "its stem and leaf at the top of the hop"),
  "lantern": ("little girl with a glowing sun-shaped paper lantern", "She walks on the spot, swinging the lantern gently in time as if singing, the lantern glowing warmly; she lifts it high, gives it a little twirl and gives a big toothy grin.", "the lantern at its highest point"),
- "turkey": ("little turkey with a big fan of tail feathers", "It fluffs up and spreads its tail fan wide with a proud wiggle, waddles a little side step to each side, waves a wing and gives a big toothy grin.", "the whole spread tail fan"),
+ "turkey": ("little turkey with a big fan of tail feathers", "Its tail fan is already fully spread and stays exactly that size: it gives it a proud little shake, bobs its head, waves a wing and gives a big toothy grin. It stays on the spot, no steps to the sides.", "the whole tail fan, which never gets wider"),
  "sinterklaas": ("kindly old man in a red mitre and cape with a white beard", "He taps his tall staff on the floor once, strokes his long white beard with a twinkle in his eye, holds the gingerbread out toward the camera and gives a big warm toothy smile.", "the top of his mitre and staff"),
  "dreidel": ("little spinning-top character", "It spins round on its tip twice, wobbles playfully, catches its balance with its arms out wide, and gives a big toothy grin.", "its handle and tip the whole time"),
  "santa": ("jolly round man in a red suit with a white beard", "He waves, laughs a big belly laugh so his belly jiggles, swings the sack off his shoulder, pulls out one small wrapped present and holds it toward the camera, and gives a big toothy grin.", "his hat's pompom and the sack"),
@@ -267,8 +267,8 @@ VIDEO = {
  "threekings": ("little boy in a golden paper crown holding a paper star on a stick", "He turns the star round on its stick so it twinkles, sings a few happy notes with his mouth open, adjusts his crown that slips a little, and gives a big toothy grin.", "the star at the top of its stick"),
  "frog": ("little green frog holding a flat cracker", "It does two springy hops on the spot, holding the cracker up like a prize, takes a crunchy bite out of one corner, and gives a big toothy grin.", "its legs at the top of each hop"),
  "bee": ("little honey bee holding an apple and a honey dipper", "It buzzes in a small happy circle, its wings a soft shimmer, dips the honey dipper and drizzles a golden drop of honey onto the apple slice, and gives a big toothy grin.", "its wings and antennae the whole time"),
- "muertos": ("little girl with a marigold flower crown and cute face paint", "She twirls round once so her skirt swirls out wide, lifts the marigolds up, sways happily side to side and gives a big toothy grin.", "her swirling skirt and the raised flowers"),
- "piet": ("little girl in a blue-and-gold page costume with a feathered beret and a few soot smudges", "She dips into the sack and tosses a few round gingerbread cookies up toward the camera, catches one and pops it in her mouth, her feather bobbing, and gives a big toothy grin.", "the feather on her beret and the tossed cookies"),
+ "muertos": ("little girl with a marigold flower crown and cute face paint", "She sways happily from side to side so her skirt swings gently (it never flares out wider than at the start), lifts the marigolds up to smell them, and gives a big toothy grin.", "her skirt and the raised flowers"),
+ "piet": ("little girl in a blue-and-gold page costume with a feathered beret and a few soot smudges", "She dips into the sack and tosses one round gingerbread cookie straight up above her head, catches it and pops it in her mouth, her feather bobbing, and gives a big toothy grin.", "the feather on her beret and the cookie at the top of its toss"),
 }
 
 out = ["""# Seasonal buddies: a 2027 calendar
@@ -325,16 +325,33 @@ ship = {"goat":"2 Feb (1.4)","liondancer":"2 Feb (1.4)","carnival":"2 Feb (1.4)"
 DONE = ["santa", "reindeer", "firework", "threekings", "goat", "liondancer", "fanous", "eid", "irishdancer",
         "goldfish", "easterbell", "easterbunny", "dreidel"]
 # Still done, video not yet: these show their video prompt.
-STILL_ONLY = []  # holi: redo both, on green
+# Still done, video not yet, most urgent first (the next time it comes round after 18 Dec 2026):
+# these get their video prompt in a section at the top.
+STILL_ONLY = [("carnival", "Sun 7 to Tue 9 Feb 2027 (window from 24 Jan)"), ("holi", "Mon 22 / Tue 23 Mar 2027 (window from 8 Mar)"),
+              ("frog", "Wed 21 Apr 2027 (window from 7 Apr)"), ("koinobori", "Wed 5 May 2027 (window from 21 Apr)"),
+              ("mooncake", "Wed 15 Sep 2027 (window from 1 Sep)"), ("bee", "Fri 1 Oct 2027 (window from 17 Sep)"),
+              ("diwali", "Fri 29 Oct 2027 (window from 15 Oct)"), ("pumpkin", "Sun 31 Oct 2027 (window from 15 Oct)"),
+              ("muertos", "Mon 1 Nov 2027 (window from 18 Oct)"), ("lantern", "Thu 11 Nov 2027 (window from 28 Oct)"),
+              ("turkey", "Thu 25 Nov 2027 (window from 8 Nov)"), ("sinterklaas", "Sun 5 Dec 2027 (window from 8 Nov)"),
+              ("piet", "Sun 5 Dec 2027 (window from 8 Nov)"), ("earthmonkey", "Wed 26 Jan 2028 (window from 12 Jan)")]
+STILL_KEYS = [k for k, _ in STILL_ONLY]
 def still_done(key):
-    if key not in STILL_ONLY: return ""
-    g, bg = ALL[key][6], ALL[key][8][-1]
-    return f"\n\nStill done: `art/stills/{key}.jpg`. Video:\n\n```\n{video(VIDEO[key][0], g, *VIDEO[key][1:], bg='magenta' if bg == 'magenta' else 'green')}\n```"
+    return f"\n\nStill done: `art/stills/{key}.jpg`; its video prompt is at the top." if key in STILL_KEYS else ""
 ALL = {e[4]: e for e in B + B2}
 B = [e for e in B if e[4] not in DONE]
 B2 = [e for e in B2 if e[4] not in DONE]
+_top = ["## Still done: make the video, most urgent first\n\n"
+        "Ordered by the next time the celebration comes round. The still is `art/stills/<key>.jpg`; in Flow, image-to-video "
+        "with that still as first AND last frame, then \"Making a new buddy\" in `video_prompt.md` (and `scripts/loop-hero-clip.sh` "
+        "if it ends in another pose).\n\n"]
+for _i, (_k, _when) in enumerate(STILL_ONLY, 1):
+    _e = ALL[_k]; _bg = "magenta" if _e[8][-1] == "magenta" else "green"
+    _top.append(f"### {_i}. {_e[5]} (`{_k}`, {_e[6]}): {_when}\n\n**{_e[2].split(' (')[0]}.** Still: `art/stills/{_k}.jpg`"
+                + (" (magenta)" if _bg == "magenta" else "") + ".\n\nVideo:\n\n```\n"
+                + video(VIDEO[_k][0], _e[6], *VIDEO[_k][1:], bg=_bg) + "\n```\n\n")
+out[0] = out[0].replace("## The list", "".join(_top) + "## The list", 1)
 out[0] = out[0].replace("## The list", "**In the app** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): "
-    + ", ".join(f"{ALL[k][5]} (`{k}`)" for k in DONE) + ".\n\n## Still to make", 1)
+    + ", ".join(f"{ALL[k][5]} (`{k}`)" for k in DONE) + ".\n\n## Not in the app yet: the calendar", 1)
 
 for m,d,occ,who,key,title,g,note,args in B:
     mag = " (magenta)" if args[-1] == "magenta" else ""
