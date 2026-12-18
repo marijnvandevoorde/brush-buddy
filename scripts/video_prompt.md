@@ -26,7 +26,7 @@ Balance: 19 girls / 17 boys / 41 neither / 2 men (Santa, Sinterklaas).
    - `scripts/key-hero-clip.sh art/videos/<name>.mp4 <name> 0 4.0 2.2` (the Flow clips are 4 s and loop back to the first frame, so the whole clip at 2.2x gives the usual 1.8 s; add `all` for a mascot that picks up green reflections) -> `heroes/<name>.webm`
    - `scripts/make-hero-clips.sh heroes/<name>.webm` -> the HEVC copy for WebKit
    - `scripts/hero-thumb.sh <name> [seconds]` -> `heroes/<name>.png` and `art/frames/<name>.png`
-   - add a background to `BG` in `scripts/genheroes.py`, then `python3 scripts/genheroes.py <name> icons` (web) and `IOS=1 python3 scripts/genheroes.py <name> <dir>` (1024 iOS icon: strip alpha into `ios/BrushBuddy/Assets.xcassets/AppIcon-<name>.appiconset/icon-1024.png`, and a 180 px copy to `icons/app-<name>-180.png`)
+   - add a background to `BG` in `scripts/genheroes.py`, then `python3 scripts/genheroes.py <name> icons` (web). No iOS app-icon set: only the 13 in `APP_ICONS` (app.js) have one, each costs ~1.1 MB of download
    - `manifests/<name>.webmanifest` (copy another, change the icon names)
    - add the buddy to HEROES in `app.js` (plus its name in all five languages), `sw.js` and `scripts/sync-web-assets.sh`, and bump `CACHE` in `sw.js`.
    - a seasonal buddy also gets its window in `seasons.js` (otherwise it shows all year); the calendar and prompts are in `scripts/seasonal_buddies.md`.

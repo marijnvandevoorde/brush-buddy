@@ -1182,7 +1182,9 @@ function buildBuddyRow() {
 // The iOS app can change its home-screen icon (a separate choice from the buddy;
 // iOS shows its own "icon changed" alert, so it is only ever done on a tap).
 const nativeIcon = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.icon;
-function currentIcon() { try { return localStorage.getItem("brushBuddy.icon") || "girl-dentist"; } catch (e) { return "girl-dentist"; } }
+// Only these have an iOS icon set: each costs ~1.1 MB of download.
+const APP_ICONS = ["girl-dentist", "boy-dentist", "girl-super", "boy-super", "mermaid", "fairy", "pirate", "knight", "unicorn", "dinosaur", "puppy", "kitten", "panda"];
+function currentIcon() { let k; try { k = localStorage.getItem("brushBuddy.icon"); } catch (e) {} return APP_ICONS.indexOf(k) >= 0 ? k : "girl-dentist"; }
 function buildIconRow() {
   if (!nativeIcon) return;
   const key = currentIcon(), d = t();
@@ -1201,7 +1203,7 @@ function buildPicker() {
   const d = t(), icon = pickerMode === "icon", current = icon ? currentIcon() : currentHero();
   document.getElementById("pickerTitle").textContent = icon ? d.pickIcon : d.pickBuddy;
   document.getElementById("pickerBack").setAttribute("aria-label", d.back);
-  const heroes = shownHeroes();
+  const heroes = icon ? HEROES.filter((h) => APP_ICONS.indexOf(h.key) >= 0) : shownHeroes();
   const chips = document.getElementById("pickerChips");
   chips.innerHTML = "";
   ["all"].concat(HERO_GROUPS).forEach((g) => {

@@ -86,7 +86,7 @@ art/                       # (git-ignored) raw Gemini stills, Flow clips, full-r
 `scripts/video_prompt.md` has the prompts and the steps: key the green-screen
 clip (`scripts/key-hero-clip.sh`), make the HEVC copy
 (`scripts/make-hero-clips.sh`), the thumbnail (`scripts/hero-thumb.sh`) and the
-icons (`scripts/genheroes.py`, and `IOS=1` for the iOS app-icon sets), then add
+icons (`scripts/genheroes.py`; iOS app-icon sets only for the 13 in `APP_ICONS`), then add
 the buddy to the HEROES lists in `app.js`, `sw.js` and
 `scripts/sync-web-assets.sh`.
 
