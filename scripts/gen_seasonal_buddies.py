@@ -340,8 +340,8 @@ def still_done(key):
 ALL = {e[4]: e for e in B + B2}
 B = [e for e in B if e[4] not in DONE]
 B2 = [e for e in B2 if e[4] not in DONE]
-REDO = {"sinterklaas": "the first one had a big gold cross on his mitre", "koinobori": "the first one came out coral and salmon, too close to pink"}
-_redo = ["## Redo these two stills first\n\nThen replace `art/stills/<key>.jpg` and make the video from the new still (its prompt is in the list below).\n\n"]
+REDO = {}  # key -> why; a "Redo these stills first" section shows while it has entries
+_redo = [] if not REDO else ["## Redo these two stills first\n\nThen replace `art/stills/<key>.jpg` and make the video from the new still (its prompt is in the list below).\n\n"]
 for _k, _why in REDO.items():
     _e = ALL[_k]
     _redo.append(f"### {_e[5]} (`{_k}`): {_why}\n\nStill:\n\n```\n{prompt(*_e[8])}\n```\n\n")

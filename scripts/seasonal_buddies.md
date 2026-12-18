@@ -38,26 +38,6 @@ table. Pink still never appears (the house rule, and it would key out).
 **Gender balance** of this set: 7 girls, 3 boys, 2 men (Santa, Sinterklaas),
 14 neither.
 
-## Redo these two stills first
-
-Then replace `art/stills/<key>.jpg` and make the video from the new still (its prompt is in the list below).
-
-### Sinterklaas (`sinterklaas`): the first one had a big gold cross on his mitre
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute, kindly Sinterklaas (Saint Nicholas) mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a cheerful grandfatherly man, drawn chibi like the other buddies (not a realistic adult). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A long fluffy white beard, warm smiling face, a tall red mitre with gold edging and one plain round gold jewel on the front (NO cross, no religious symbols anywhere), a long red cape with gold trim over a white robe, white gloves, a gold ring, and a tall golden staff with a curl at the top (plain, no cross). He carries a small sack of gingerbread and a chocolate letter-shaped treat with no actual letter on it. Pose: standing, holding the staff in one hand and offering a piece of gingerbread toward the viewer with the other, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY red, gold, white, cream and warm brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-### Carp streamer (`koinobori`): the first one came out coral and salmon, too close to pink
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little carp streamer (koinobori) fish mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A soft fabric carp shaped like a windsock, with big round eyes, a round open mouth that is also its smile, a clear bright red head and back (a true fire-engine red, NOT coral, salmon or pink), scale patterns in red, royal blue and gold, a cream-white belly, and a flowing tail with gold and royal-blue fins. Tiny gold fabric fins used like little hands. No coral, salmon, peach or pink anywhere, also not on the fins or the face. Pose: swimming upright in the air as if in the wind, tail swishing, waving one fin, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY true red, royal blue, sky blue, gold, black and cream white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
 ## Still done: make the video, most urgent first
 
 Ordered by the next time the celebration comes round. The still is `art/stills/<key>.jpg`; in Flow, image-to-video with that still as first AND last frame, then "Making a new buddy" in `video_prompt.md` (and `scripts/loop-hero-clip.sh` if it ends in another pose).
