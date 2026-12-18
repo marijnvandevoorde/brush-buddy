@@ -8,17 +8,19 @@ All buddies from the list are in. New ones: write a prompt here and follow "Maki
 
 ## Status
 
-53 buddies are in the app.
+66 buddies are in the app: 53 all year and 13 seasonal ones that show only around their celebration (`seasons.js`; calendar and prompts in `seasonal_buddies.md`).
 
-Balance: 13 girls / 14 boys / 26 neither.
+Balance: 14 girls / 17 boys / 34 neither / 1 man (Santa).
 
 - Girls: fairy, unicorn, girl dentist, girl superhero, astronaut, princess, mermaid, skateboarder, police officer, explorer, chef, ballerina, doctor.
 - Boys: boy dentist, boy superhero, pirate, ninja, wizard, knight, dragon, soccer player, firefighter, cowboy, builder (redone as a boy, same key), race car driver (`racer`), nurse, zookeeper.
 - Neither: puppy, dolphin, panda, dinosaur, robot, kitten, lion cub, penguin, gymnast monkey, planet, capybara, axolotl, ghost, bunny, fox, koala, sloth, owl, bear cub (`bear`), elephant, giraffe, yeti, phoenix, rainbow cloud (`rainbow`), star, genie (the turban wish-maker on a cloud; Flow refuses a genie with a lamp, the lamp still is `art/stills/genie-lamp.png`).
 
+- Seasonal: Santa (man), reindeer, firework, Three Kings (boy), goat, lion dancer (boy), Ramadan lantern (`fanous`), Eid kid (boy), Irish dancer (girl), goldfish, Easter bell, Easter bunny, dreidel.
+
 ## Making a new buddy
 
-1. Still in Gemini. Attach `art/stills/ref-fairy.png` and `art/stills/ref-boy-super.png` as style reference (with the fairy alone everything came out girly). Spell out the gender (or that it has none) and the colours: without "no pink" every mascot gets pink accents. Solid #00FF00 background, nothing green on the character. Save it as `art/stills/<name>.jpg`.
+1. Still in Gemini. Start the chat by uploading the four style references once (`art/stills/explorer`, `firefighter`, `fox` and `star`; copies named `ref-explorer-girl`, `ref-firefighter-boy`, `ref-fox`, `ref-star` on the Desktop) and refer to them by name in each prompt, as `seasonal_buddies.md` does (with the fairy alone everything came out girly). Spell out the gender (or that it has none) and the colours: without "no pink" every mascot gets pink accents. Solid #00FF00 background, nothing green on the character. Save it as `art/stills/<name>.jpg`.
 2. Video in Flow: image-to-video with that still as first AND last frame (without the last frame the clip ends in another pose and jumps when it loops; if it ends in another pose anyway, cross-fade it after keying: `scripts/loop-hero-clip.sh <name>`). The whole body stays in frame the whole time. Save it as `art/videos/<name>.mp4`.
 3. Key and process, from the repo root:
    - `scripts/key-hero-clip.sh art/videos/<name>.mp4 <name> 0 4.0 2.2` (the Flow clips are 4 s and loop back to the first frame, so the whole clip at 2.2x gives the usual 1.8 s; add `all` for a mascot that picks up green reflections) -> `heroes/<name>.webm`

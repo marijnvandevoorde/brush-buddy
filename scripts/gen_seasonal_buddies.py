@@ -13,7 +13,8 @@ def gender_line(g):
 
 def prompt(what, g, look, pose, palette, extra_no="", bg="green"):
     return (
-        "Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly "
+        "Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, "
+        "the fox and the star) ONLY as a style reference: match exactly "
         "their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or "
         f"colours. Create a new, completely original character: {what} mascot for a children's toothbrushing app (audience 6-9). "
         f"{gender_line(g)} Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. {look} "
@@ -274,11 +275,19 @@ out = ["""# Seasonal buddies: a 2027 calendar
 
 One buddy (sometimes two to choose from) per celebration, in date order, with
 the Gemini still prompt for each. Same pipeline as every buddy: still in
-Gemini with the two style references, video in Flow (the still as first
+Gemini, video in Flow (the still as first
 AND last frame), then "Making a new buddy" in `video_prompt.md`. A video
 prompt shows under a buddy once its still is done (`STILL_ONLY` in
 `gen_seasonal_buddies.py`); a buddy with both still and video goes to `DONE`
 and leaves this list.
+
+**Style references:** start each Gemini chat by uploading the four on the
+Desktop, `ref-explorer-girl.jpg`, `ref-firefighter-boy.jpg`, `ref-fox.jpg`
+and `ref-star.jpg` (copies of `art/stills/explorer`, `firefighter`, `fox` and
+`star`), with "These are style references for the images I'll ask for." Every
+prompt then refers to them by name, so they are not attached again. A girl, a
+boy, a gender-neutral animal and an object with a face: so the style doesn't
+lean girly, as it did with the fairy alone.
 
 **Ship by** is about two weeks before the day, so the NEW badge (14 days after
 the release that ships a buddy) runs into the celebration. In the app a
@@ -324,7 +333,7 @@ def still_done(key):
 ALL = {e[4]: e for e in B + B2}
 B = [e for e in B if e[4] not in DONE]
 B2 = [e for e in B2 if e[4] not in DONE]
-out[0] = out[0].replace("## The list", "**Done** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): "
+out[0] = out[0].replace("## The list", "**In the app** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): "
     + ", ".join(f"{ALL[k][5]} (`{k}`)" for k in DONE) + ".\n\n## Still to make", 1)
 
 for m,d,occ,who,key,title,g,note,args in B:
