@@ -15,6 +15,12 @@
 # Raw clips come from veo3ai.io (Veo 3.1 Lite, 9:16, 720p) on a #00FF00 background;
 # the prompt is in scripts/video_prompt.md.
 #
+# A buddy that is green itself (a frog, an Irish dancer) is made on magenta
+# #FF00FF instead and keyed with KEY=magenta:
+#   KEY=magenta scripts/key-hero-clip.sh art/videos/frog.mp4 frog 0 4.0 2.2
+# Magenta spill is red AND blue together, so its despill pulls both down to
+# green along the edge; the mascot itself has no pink (the house rule) to lose.
+#
 # Order matters: chromakey FIRST, despill AFTER. Despill before keying neutralises the
 # green so the key fails; without despill the edges keep a green halo. Despill only
 # touches a few pixels along the edge (eroded alpha mask): run over the whole frame it
@@ -31,14 +37,25 @@ src=$(cd "$(dirname "$1")" && pwd)/$(basename "$1") name=$2 start=$3 end=$4 spee
 inner="if(lt(b(X,Y),r(X,Y)),min(g(X,Y),r(X,Y)),g(X,Y))"
 [ "$spill" = all ] && inner="min(g(X,Y),max(r(X,Y),b(X,Y)))"
 
+key=0x00FF00
+keyed="geq=r='r(X,Y)':b='b(X,Y)':a='alpha(X,Y)':g='$inner'"
+despill="despill=type=green:mix=0.6:expand=0.1"
+if [ "${KEY:-green}" = magenta ]; then
+  key=0xFF00FF
+  keyed="null"
+  # magenta despill: take the part of red and blue above green back off both.
+  m="max(0,min(r(X,Y),b(X,Y))-g(X,Y))*0.6"
+  despill="geq=r='r(X,Y)-$m':g='g(X,Y)':b='b(X,Y)-$m':a='alpha(X,Y)'"
+fi
+
 cd "$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
 command -v ffmpeg >/dev/null || { echo "error: ffmpeg not installed" >&2; exit 1; }
 
 ffmpeg -y -v error -ss "$start" -to "$end" -i "$src" -an \
   -filter_complex "[0:v]setpts=PTS/$speed,\
-drawbox=x=iw-230:y=ih-80:w=230:h=80:color=0x00FF00:t=fill,\
-chromakey=0x00FF00:0.18:0.06,format=gbrap,geq=r='r(X,Y)':b='b(X,Y)':a='alpha(X,Y)':g='$inner',split=3[k][d][m];\
-[d]despill=type=green:mix=0.6:expand=0.1[ds];\
+drawbox=x=iw-230:y=ih-80:w=230:h=80:color=$key:t=fill,\
+chromakey=$key:0.18:0.06,format=gbrap,$keyed,split=3[k][d][m];\
+[d]$despill[ds];\
 [m]alphaextract,erosion,erosion,erosion,erosion,gblur=sigma=2,format=gbrap[mask];\
 [ds][k][mask]maskedmerge,format=yuva420p" \
   -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 0 -crf 32 -row-mt 1 -auto-alt-ref 0 \

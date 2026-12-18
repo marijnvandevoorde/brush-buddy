@@ -27,3 +27,5 @@ Balance: 13 girls / 14 boys / 26 neither.
    - add a background to `BG` in `scripts/genheroes.py`, then `python3 scripts/genheroes.py <name> icons` (web) and `IOS=1 python3 scripts/genheroes.py <name> <dir>` (1024 iOS icon: strip alpha into `ios/BrushBuddy/Assets.xcassets/AppIcon-<name>.appiconset/icon-1024.png`, and a 180 px copy to `icons/app-<name>-180.png`)
    - `manifests/<name>.webmanifest` (copy another, change the icon names)
    - add the buddy to HEROES in `app.js` (plus its name in all five languages), `sw.js` and `scripts/sync-web-assets.sh`, and bump `CACHE` in `sw.js`.
+   - a seasonal buddy also gets its window in `seasons.js` (otherwise it shows all year); the calendar and prompts are in `scripts/seasonal_buddies.md`.
+4. A buddy that is green itself goes on magenta #FF00FF instead (still and video), keyed with `KEY=magenta scripts/key-hero-clip.sh ...`.
