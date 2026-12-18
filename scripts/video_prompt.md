@@ -8,15 +8,15 @@ All buddies from the list are in. New ones: write a prompt here and follow "Maki
 
 ## Status
 
-66 buddies are in the app: 53 all year and 13 seasonal ones that show only around their celebration (`seasons.js`; calendar and prompts in `seasonal_buddies.md`).
+72 buddies are in the app: 53 all year and 19 seasonal ones that show only around their celebration (`seasons.js`; calendar and prompts in `seasonal_buddies.md`).
 
-Balance: 14 girls / 17 boys / 34 neither / 1 man (Santa).
+Balance: 16 girls / 17 boys / 38 neither / 1 man (Santa).
 
 - Girls: fairy, unicorn, girl dentist, girl superhero, astronaut, princess, mermaid, skateboarder, police officer, explorer, chef, ballerina, doctor.
 - Boys: boy dentist, boy superhero, pirate, ninja, wizard, knight, dragon, soccer player, firefighter, cowboy, builder (redone as a boy, same key), race car driver (`racer`), nurse, zookeeper.
 - Neither: puppy, dolphin, panda, dinosaur, robot, kitten, lion cub, penguin, gymnast monkey, planet, capybara, axolotl, ghost, bunny, fox, koala, sloth, owl, bear cub (`bear`), elephant, giraffe, yeti, phoenix, rainbow cloud (`rainbow`), star, genie (the turban wish-maker on a cloud; Flow refuses a genie with a lamp, the lamp still is `art/stills/genie-lamp.png`).
 
-- Seasonal: Santa (man), reindeer, firework, Three Kings (boy), goat, lion dancer (boy), Ramadan lantern (`fanous`), Eid kid (boy), Irish dancer (girl), goldfish, Easter bell, Easter bunny, dreidel.
+- Seasonal: Santa (man), reindeer, firework, Three Kings (boy), goat, lion dancer (boy), Ramadan lantern (`fanous`), Eid kid (boy), Irish dancer (girl), goldfish, Easter bell, Easter bunny, dreidel, Carnival kid (girl), Holi kid (girl), Passover frog, carp streamer (`koinobori`), mooncake, honey bee.
 
 ## Making a new buddy
 

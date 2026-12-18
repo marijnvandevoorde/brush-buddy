@@ -323,14 +323,11 @@ ship = {"goat":"2 Feb (1.4)","liondancer":"2 Feb (1.4)","carnival":"2 Feb (1.4)"
         "santa":"10 Dec","reindeer":"10 Dec","firework":"17 Dec"}
 # Still and video both made (art/stills and art/videos, which git ignores): left out of the md.
 DONE = ["santa", "reindeer", "firework", "threekings", "goat", "liondancer", "fanous", "eid", "irishdancer",
-        "goldfish", "easterbell", "easterbunny", "dreidel"]
+        "goldfish", "easterbell", "easterbunny", "dreidel", "carnival", "holi", "frog", "koinobori", "mooncake", "bee"]
 # Still done, video not yet: these show their video prompt.
 # Still done, video not yet, most urgent first (the next time it comes round after 18 Dec 2026):
 # these get their video prompt in a section at the top.
-STILL_ONLY = [("carnival", "Sun 7 to Tue 9 Feb 2027 (window from 24 Jan)"), ("holi", "Mon 22 / Tue 23 Mar 2027 (window from 8 Mar)"),
-              ("frog", "Wed 21 Apr 2027 (window from 7 Apr)"), ("koinobori", "Wed 5 May 2027 (window from 21 Apr)"),
-              ("mooncake", "Wed 15 Sep 2027 (window from 1 Sep)"), ("bee", "Fri 1 Oct 2027 (window from 17 Sep)"),
-              ("diwali", "Fri 29 Oct 2027 (window from 15 Oct)"), ("pumpkin", "Sun 31 Oct 2027 (window from 15 Oct)"),
+STILL_ONLY = [("diwali", "Fri 29 Oct 2027 (window from 15 Oct)"), ("pumpkin", "Sun 31 Oct 2027 (window from 15 Oct)"),
               ("muertos", "Mon 1 Nov 2027 (window from 18 Oct)"), ("lantern", "Thu 11 Nov 2027 (window from 28 Oct)"),
               ("turkey", "Thu 25 Nov 2027 (window from 8 Nov)"), ("sinterklaas", "Sun 5 Dec 2027 (window from 8 Nov)"),
               ("piet", "Sun 5 Dec 2027 (window from 8 Nov)"), ("earthmonkey", "Wed 26 Jan 2028 (window from 12 Jan)")]

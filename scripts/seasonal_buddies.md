@@ -42,67 +42,7 @@ table. Pink still never appears (the house rule, and it would key out).
 
 Ordered by the next time the celebration comes round. The still is `art/stills/<key>.jpg`; in Flow, image-to-video with that still as first AND last frame, then "Making a new buddy" in `video_prompt.md` (and `scripts/loop-hero-clip.sh` if it ends in another pose).
 
-### 1. Carnival kid (`carnival`, girl): Sun 7 to Tue 9 Feb 2027 (window from 24 Jan)
-
-**Carnival.** Still: `art/stills/carnival.jpg`.
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little carnival girl in a harlequin costume; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She jumps and tosses a handful of confetti up high; the confetti rains down around her and fades away before it reaches the bottom of the frame; she shakes her head so the bells on her jester hat jingle, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including her hat and the confetti at its highest point stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### 2. Holi kid (`holi`, girl): Mon 22 / Tue 23 Mar 2027 (window from 8 Mar)
-
-**Holi, festival of colours.** Still: `art/stills/holi.jpg`.
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little girl splashed with coloured powder; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She tosses the handful of yellow and orange powder up into the air; it pops into a few small, dense, opaque puffs and specks that fall and vanish quickly, with no see-through haze lingering in the air; she giggles, gives a little squirt of clear water from the squirter, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the powder cloud at its highest point stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### 3. Passover frog (`frog`, neither): Wed 21 Apr 2027 (window from 7 Apr)
-
-**Passover.** Still: `art/stills/frog.jpg` (magenta).
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little green frog holding a flat cracker; keep its design, colors and style identical, and do not add any pink, magenta or purple: nothing on the character turns magenta. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It does two springy hops on the spot, holding the cracker up like a prize, takes a crunchy bite out of one corner, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its legs at the top of each hop stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-magenta #FF00FF the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no magenta reflections, no magenta rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### 4. Carp streamer (`koinobori`, neither): Wed 5 May 2027 (window from 21 Apr)
-
-**Kodomo no Hi, Children's Day.** Still: `art/stills/koinobori.jpg`.
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little fabric carp streamer fish; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It ripples and swishes in an invisible breeze from head to tail like a windsock, does one happy twirl in the air, waves a fin and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its whole flowing tail stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### 5. Mooncake (`mooncake`, neither): Wed 15 Sep 2027 (window from 1 Sep)
-
-**Mid-Autumn Festival.** Still: `art/stills/mooncake.jpg`.
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little mooncake character holding a lantern; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It swings the lantern gently on its stick so it glows, looks up at it with wonder, does a little happy hop and gives a big toothy grin. The lantern stays on the same side and never moves further out. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the lantern on its stick stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### 6. Honey bee (`bee`, neither): Fri 1 Oct 2027 (window from 17 Sep)
-
-**Rosh Hashanah, Jewish New Year.** Still: `art/stills/bee.jpg`.
-
-Video:
-
-```
-Animate this exact cute 3D Pixar-style little honey bee holding an apple and a honey dipper; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It buzzes in a small happy circle, its wings a soft shimmer, dips the honey dipper and drizzles a golden drop of honey onto the apple slice, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its wings and antennae the whole time stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
-```
-
-### 7. Diwali kid (`diwali`, girl): Fri 29 Oct 2027 (window from 15 Oct)
+### 1. Diwali kid (`diwali`, girl): Fri 29 Oct 2027 (window from 15 Oct)
 
 **Diwali, festival of lights.** Still: `art/stills/diwali.jpg`.
 
@@ -112,7 +52,7 @@ Video:
 Animate this exact cute 3D Pixar-style little girl in an orange-and-gold festive outfit holding a small clay oil light; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She holds the little light forward; its flame flickers and grows brighter, a few tiny golden sparkles rise from it and fade away; she does a little twirl that swirls her skirt and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the sparkles at their highest point stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 8. Pumpkin (`pumpkin`, neither): Sun 31 Oct 2027 (window from 15 Oct)
+### 2. Pumpkin (`pumpkin`, neither): Sun 31 Oct 2027 (window from 15 Oct)
 
 **Halloween.** Still: `art/stills/pumpkin.jpg` (magenta).
 
@@ -122,7 +62,7 @@ Video:
 Animate this exact cute 3D Pixar-style little friendly jack-o'-lantern pumpkin; keep its design, colors and style identical, and do not add any pink, magenta or purple: nothing on the character turns magenta. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It holds the candy bucket up, shakes it so the sweets rattle, its carved smile glows brighter, it does a little hop and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its stem and leaf at the top of the hop stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-magenta #FF00FF the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no magenta reflections, no magenta rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 9. Día de los Muertos kid (`muertos`, girl): Mon 1 Nov 2027 (window from 18 Oct)
+### 3. Día de los Muertos kid (`muertos`, girl): Mon 1 Nov 2027 (window from 18 Oct)
 
 **Día de los Muertos.** Still: `art/stills/muertos.jpg`.
 
@@ -132,7 +72,7 @@ Video:
 Animate this exact cute 3D Pixar-style little girl with a marigold flower crown and cute face paint; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She sways happily from side to side so her skirt swings gently (it never flares out wider than at the start), lifts the marigolds up to smell them, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including her skirt and the raised flowers stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 10. St Martin's lantern kid (`lantern`, girl): Thu 11 Nov 2027 (window from 28 Oct)
+### 4. St Martin's lantern kid (`lantern`, girl): Thu 11 Nov 2027 (window from 28 Oct)
 
 **Sint-Maarten, St Martin's lantern walk.** Still: `art/stills/lantern.jpg`.
 
@@ -142,7 +82,7 @@ Video:
 Animate this exact cute 3D Pixar-style little girl with a glowing sun-shaped paper lantern; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She walks on the spot, swinging the lantern gently in time as if singing, the lantern glowing warmly; she lifts it high, gives it a little twirl and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the lantern at its highest point stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 11. Turkey (`turkey`, neither): Thu 25 Nov 2027 (window from 8 Nov)
+### 5. Turkey (`turkey`, neither): Thu 25 Nov 2027 (window from 8 Nov)
 
 **Thanksgiving.** Still: `art/stills/turkey.jpg`.
 
@@ -152,7 +92,7 @@ Video:
 Animate this exact cute 3D Pixar-style little turkey with a big fan of tail feathers; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. Its tail fan is already fully spread and stays exactly that size: it gives it a proud little shake, bobs its head, waves a wing and gives a big toothy grin. It stays on the spot, no steps to the sides. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the whole tail fan, which never gets wider stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 12. Sinterklaas (`sinterklaas`, man): Sun 5 Dec 2027 (window from 8 Nov)
+### 6. Sinterklaas (`sinterklaas`, man): Sun 5 Dec 2027 (window from 8 Nov)
 
 **Sinterklaas.** Still: `art/stills/sinterklaas.jpg`.
 
@@ -162,7 +102,7 @@ Video:
 Animate this exact cute 3D Pixar-style kindly old man in a red mitre and cape with a white beard; keep his design, colors and style identical, and do not add any pink. He stays clearly the same kindly grandfatherly man, chibi like the other buddies, the whole time. Fixed camera, no camera movement, no zoom. He taps his tall staff on the floor once, strokes his long white beard with a twinkle in his eye, holds the gingerbread out toward the camera and gives a big warm toothy smile. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the top of his mitre and staff stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 13. Piet (`piet`, girl): Sun 5 Dec 2027 (window from 8 Nov)
+### 7. Piet (`piet`, girl): Sun 5 Dec 2027 (window from 8 Nov)
 
 **Sinterklaas.** Still: `art/stills/piet.jpg`.
 
@@ -172,7 +112,7 @@ Video:
 Animate this exact cute 3D Pixar-style little girl in a blue-and-gold page costume with a feathered beret and a few soot smudges; keep her design, colors and style identical, and do not add any pink. She stays clearly the same little girl the whole time. Fixed camera, no camera movement, no zoom. She dips into the sack and tosses one round gingerbread cookie straight up above her head, catches it and pops it in her mouth, her feather bobbing, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including the feather on her beret and the cookie at the top of its toss stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-### 14. Earth Monkey kid (`earthmonkey`, neither): Wed 26 Jan 2028 (window from 12 Jan)
+### 8. Earth Monkey kid (`earthmonkey`, neither): Wed 26 Jan 2028 (window from 12 Jan)
 
 **Lunar New Year 2028.** Still: `art/stills/earthmonkey.jpg`.
 
@@ -182,16 +122,12 @@ Video:
 Animate this exact cute 3D Pixar-style baby monkey in a red festive jacket; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It hops from foot to foot, tosses the peach up and catches it with its curly tail, swings it back into its hands, holds it out toward the camera and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its tail and the peach at the top of the toss stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
-**In the app** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): Santa (`santa`), Reindeer (`reindeer`), Firework (`firework`), Three Kings kid (`threekings`), Fire Goat kid (`goat`), Lion dance kid (`liondancer`), Ramadan lantern (`fanous`), Eid kid (`eid`), Irish dancer (`irishdancer`), Nowruz goldfish (`goldfish`), Easter bell (`easterbell`), Easter bunny (`easterbunny`), Dreidel (`dreidel`).
+**In the app** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): Santa (`santa`), Reindeer (`reindeer`), Firework (`firework`), Three Kings kid (`threekings`), Fire Goat kid (`goat`), Lion dance kid (`liondancer`), Ramadan lantern (`fanous`), Eid kid (`eid`), Irish dancer (`irishdancer`), Nowruz goldfish (`goldfish`), Easter bell (`easterbell`), Easter bunny (`easterbunny`), Dreidel (`dreidel`), Carnival kid (`carnival`), Holi kid (`holi`), Passover frog (`frog`), Carp streamer (`koinobori`), Mooncake (`mooncake`), Honey bee (`bee`).
 
 ## Not in the app yet: the calendar
 
 | Date 2027 | Celebration | Buddy | Gender | Ship by |
 |---|---|---|---|---|
-| Sun 7 to Tue 9 Feb | Carnival | Carnival kid (`carnival`) | girl | 2 Feb (1.4) |
-| Mon 22 / Tue 23 Mar (sources differ by a day) | Holi, festival of colours | Holi kid (`holi`) | girl | 8 Mar |
-| Wed 5 May | Kodomo no Hi, Children's Day | Carp streamer (`koinobori`) | neither | 21 Apr |
-| Wed 15 Sep | Mid-Autumn Festival | Mooncake (`mooncake`) | neither | 1 Sep |
 | Fri 29 Oct | Diwali, festival of lights | Diwali kid (`diwali`) | girl | 15 Oct |
 | Sun 31 Oct | Halloween | Pumpkin (`pumpkin`) (magenta) | neither | 15 Oct |
 | Thu 11 Nov | Sint-Maarten, St Martin's lantern walk | St Martin's lantern kid (`lantern`) | girl | 28 Oct |
@@ -204,70 +140,6 @@ Piet) are at the back, under "Also coming".
 Left out, and why:
 - **Dragon Boat Festival** (9 Jun) and **Vesak** (about 20 May): a dragon is already in the app; Vesak's lanterns repeat the fanous.
 - **Eid al-Adha** (about 16-17 May): the Eid kid or the lantern again, not a sheep.
-
-## February
-
-### Sun 7 to Tue 9 Feb: Carnival kid (`carnival`, girl)
-
-**Carnival (Mardi Gras 9 Feb).** Belgium (Aalst, Binche), the Netherlands, Germany, Brazil, Venice.
-
-Generic carnival, deliberately not the Gilles of Binche (UNESCO heritage, with strict rules on who may wear the costume).
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little carnival girl in a harlequin costume mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Curly brown hair in two puffs. A harlequin costume of big diamonds in yellow, sky blue, orange and red, a ruffled white collar, a small jester hat with three bells, and a simple sky-blue eye mask pushed up on her forehead so her eyes are fully visible. Little paper confetti dots in yellow, blue and orange float around her. Pose: jumping with joy, one arm flung up tossing a handful of confetti, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY yellow, sky blue, orange, red, white and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Still done: `art/stills/carnival.jpg`; its video prompt is at the top.
-
-## March
-
-### Mon 22 / Tue 23 Mar (sources differ by a day): Holi kid (`holi`, girl)
-
-**Holi, festival of colours.** Hindu families, India, Nepal and the diaspora.
-
-Redo (Dec 2026): the first one was on magenta, and its see-through powder cloud mixed with the background into a pink haze no key removes. Now on green, with no green powder, and the thrown powder in yellow and orange only (the keyer cleans green out of warm colours, not out of blue).
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little girl celebrating Holi mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Black hair in a long plait. A plain white kurta and trousers playfully splashed with patches of bright yellow, orange, red and sky-blue colour powder. Her hand is dusted yellow. NO green powder anywhere. Pose: laughing, tossing a small handful of yellow and orange powder up into the air with one hand, the powder as a few small, dense, opaque puffs and specks (no big see-through cloud), holding a small brass water squirter in the other, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY white, yellow, orange, red, sky blue, brass gold and black. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Still done: `art/stills/holi.jpg`; its video prompt is at the top.
-
-## May
-
-### Wed 5 May: Carp streamer (`koinobori`, neither)
-
-**Kodomo no Hi, Children's Day.** Japan.
-
-Japan's day for children: carp streamers fly for every child in the house.
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little carp streamer (koinobori) fish mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A soft fabric carp shaped like a windsock, with big round eyes, a round open mouth that is also its smile, a clear bright red head and back (a true fire-engine red, NOT coral, salmon or pink), scale patterns in red, royal blue and gold, a cream-white belly, and a flowing tail with gold and royal-blue fins. Tiny gold fabric fins used like little hands. No coral, salmon, peach or pink anywhere, also not on the fins or the face. Pose: swimming upright in the air as if in the wind, tail swishing, waving one fin, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY true red, royal blue, sky blue, gold, black and cream white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Still done: `art/stills/koinobori.jpg`; its video prompt is at the top.
-
-## September
-
-### Wed 15 Sep: Mooncake (`mooncake`, neither)
-
-**Mid-Autumn Festival.** Chinese, Vietnamese (Tết Trung Thu, a children's festival), Korean (Chuseok, 14-16 Sep) families.
-
-Not the moon rabbit: a bunny is already in the app.
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little mooncake mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. The body is a round golden-brown baked mooncake with a pretty embossed flower-and-swirl pattern on its face-side rim (NO characters or writing), a soft yellow egg-yolk centre showing where a small bite is missing at the top. Tiny arms and legs. It carries a small round red paper lantern on a stick. Pose: standing, holding the lantern up high, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY golden brown, yellow, red, orange and cream. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Still done: `art/stills/mooncake.jpg`; its video prompt is at the top.
 
 ## October
 
@@ -352,8 +224,6 @@ Added later, same rules; dates and windows are in `seasons.js` too.
 | Date | Celebration | Buddy | Gender |
 |---|---|---|---|
 | Wed 26 Jan 2028 (ship by 29 Dec 2027) | Lunar New Year 2028 | Earth Monkey kid (`earthmonkey`) | neither |
-| Wed 21 Apr (sundown) to Thu 29 Apr | Passover | Passover frog (`frog`) (magenta) | neither |
-| Fri 1 Oct (sundown) to Sun 3 Oct | Rosh Hashanah, Jewish New Year | Honey bee (`bee`) | neither |
 | Mon 1 to Tue 2 Nov | Día de los Muertos | Día de los Muertos kid (`muertos`) | girl |
 | Sun 5 / Mon 6 Dec | Sinterklaas | Piet (`piet`) | girl |
 
@@ -370,34 +240,6 @@ Generate an image. Use the four style reference images I uploaded earlier in thi
 ```
 
 Still done: `art/stills/earthmonkey.jpg`; its video prompt is at the top.
-
-### April, Wed 21 Apr (sundown) to Thu 29 Apr: Passover frog (`frog`, neither)
-
-**Passover (Pesach).** Jewish families. Not New Year: that's Rosh Hashanah, below.
-
-The frogs from the Passover story are the children's favourite ("frogs here, frogs there"). A frog is green, so it's made on magenta.
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little frog for Passover mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A round, shiny bright-green frog with a pale yellow belly, big round eyes on top of its head, long springy legs. It holds a square piece of matzah (a flat, pale-golden cracker with neat rows of little dots and browned stripes). Pose: mid-hop, legs springing, holding the matzah up in both hands like a prize, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY bright green, pale yellow, golden beige, brown and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-magenta #FF00FF background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is magenta or pink, and no magenta reflections or magenta rim light on the character. Green on the character is fine. Keep the bottom-right corner empty.
-```
-
-Still done: `art/stills/frog.jpg`; its video prompt is at the top.
-
-### October, Fri 1 Oct (sundown) to Sun 3 Oct: Honey bee (`bee`, neither)
-
-**Rosh Hashanah, Jewish New Year.** Jewish families.
-
-Apples dipped in honey for a sweet year. Hebcal gives 1-3 October 2027.
-
-Still:
-
-```
-Generate an image. Use the four style reference images I uploaded earlier in this chat (the explorer girl, the firefighter boy, the fox and the star) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little honey bee for Rosh Hashanah mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A round fuzzy bee with soft yellow and dark-brown stripes, small shiny see-through wings, two little antennae with round tips. It carries a round red apple (NO leaf) with one slice cut out and a little drip of golden honey from a small wooden honey dipper. Pose: hovering, holding the apple up toward the viewer with the honey dipper in its other hand, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY honey yellow, dark brown, red, gold and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
-```
-
-Still done: `art/stills/bee.jpg`; its video prompt is at the top.
 
 ### November, Mon 1 to Tue 2 Nov: Día de los Muertos kid (`muertos`, girl)
 
