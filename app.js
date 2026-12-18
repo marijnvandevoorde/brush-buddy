@@ -1065,6 +1065,9 @@ const newHeroesShown = (() => {
   } catch (e) { return true; }
 })();
 let heroFilter = "all";
+// Seasonal buddies show only around their celebration (seasons.js), by the
+// phone's own date; the child's buddy and the app icon always stay in the list.
+const shownHeroes = () => (window.BrushSeasons ? BrushSeasons.shown(HEROES, new Date(), [currentHero(), currentIcon()]) : HEROES);
 
 function currentTheme() { try { return localStorage.getItem("brushBuddy.theme") || "candy"; } catch (e) { return "candy"; } }
 function currentHero() { try { return localStorage.getItem("brushBuddy.hero") || "fairy"; } catch (e) { return "fairy"; } }
@@ -1142,7 +1145,7 @@ function buildBuddyRow() {
   const row = document.getElementById("buddyRow");
   row.setAttribute("aria-label", `${d.buddyOf(heroName(key))}. ${d.change}`);
   row.innerHTML = `<img src="icons/hero-${key}-192.png" alt="" />` +
-    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.buddyCount(HEROES.length)}</small></span>` +
+    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.buddyCount(shownHeroes().length)}</small></span>` +
     `<span class="buddy-row-go">${d.change}<svg width="9" height="14" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
 }
 
@@ -1168,10 +1171,11 @@ function buildPicker() {
   const d = t(), icon = pickerMode === "icon", current = icon ? currentIcon() : currentHero();
   document.getElementById("pickerTitle").textContent = icon ? d.pickIcon : d.pickBuddy;
   document.getElementById("pickerBack").setAttribute("aria-label", d.back);
+  const heroes = shownHeroes();
   const chips = document.getElementById("pickerChips");
   chips.innerHTML = "";
   ["all"].concat(HERO_GROUPS).forEach((g) => {
-    const n = g === "all" ? HEROES.length : HEROES.filter((h) => h.group === g).length;
+    const n = g === "all" ? heroes.length : heroes.filter((h) => h.group === g).length;
     const b = document.createElement("button");
     b.className = "chip" + (g === heroFilter ? " sel" : "");
     b.setAttribute("aria-pressed", String(g === heroFilter));
@@ -1186,7 +1190,7 @@ function buildPicker() {
     h3.textContent = d.groups[g];
     const grid = document.createElement("div");
     grid.className = "hero-grid";
-    HEROES.filter((h) => h.group === g).forEach((h) => {
+    heroes.filter((h) => h.group === g).forEach((h) => {
       const name = heroName(h.key);
       const b = document.createElement("button");
       b.className = "hero-pick" + (h.key === current ? " sel" : "");
