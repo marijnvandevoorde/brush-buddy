@@ -367,6 +367,7 @@ body {
   position: absolute; top: 2px; right: 2px; padding: 3px 7px; border-radius: 9px;
   background: var(--text); color: #fff; font: 800 10px/1 'Nunito', sans-serif; font-style: normal; letter-spacing: .4px;
 }
+.badge-special { background: linear-gradient(135deg, #ff5fa2, #ffb020); box-shadow: 0 1px 4px rgba(255, 95, 162, .45); }
 
 /* ---- Landscape / short viewport ------------------------------------------
    From Android 16 the platform ignores an app's orientation lock on large
