@@ -14,11 +14,15 @@ the release that ships a buddy) runs into the celebration. Moon-based dates
 holy writing (Arabic and Hebrew script come out garbled and can be sacred
 text), no letters or numbers at all. Celebrations are shown by what children
 love about them: lanterns, sweets, colours, costumes. Every prompt keeps the
-house rules: no pink, purple or green on the character, and a #00FF00
-background.
+house rules: no pink or purple on the character, and a #00FF00
+background (green buddies: magenta, below).
 
-**Gender balance** of this set: 5 girls, 2 boys, 2 men (Santa, Sinterklaas),
-11 neither.
+**Green buddies** are made on magenta #FF00FF instead of green, and keyed
+with `KEY=magenta scripts/key-hero-clip.sh ...`. They are marked in the
+table. Pink still never appears (the house rule, and it would key out).
+
+**Gender balance** of this set: 7 girls, 3 boys, 2 men (Santa, Sinterklaas),
+13 neither.
 
 ## The list
 
@@ -29,14 +33,14 @@ background.
 | Sun 7 to Tue 9 Feb | Carnival | Carnival kid (`carnival`) | girl | 2 Feb (1.4) |
 | about Mon 8 Feb to Tue 9 / Wed 10 Mar | Ramadan | Ramadan lantern (`fanous`) | neither | 2 Feb (1.4) |
 | about Tue 9 / Wed 10 Mar | Eid al-Fitr, end of Ramadan | Eid kid (`eid`) | boy | late Feb |
-| Wed 17 Mar | St Patrick's Day | Irish dancer (`irishdancer`) | girl | 3 Mar |
+| Wed 17 Mar | St Patrick's Day | Irish dancer (`irishdancer`) (magenta) | girl | 3 Mar |
 | Sat 20 / Sun 21 Mar | Nowruz, Persian New Year | Nowruz goldfish (`goldfish`) | neither | 6 Mar |
-| Mon 22 / Tue 23 Mar (sources differ by a day) | Holi, festival of colours | Holi kid (`holi`) | girl | 8 Mar |
+| Mon 22 / Tue 23 Mar (sources differ by a day) | Holi, festival of colours | Holi kid (`holi`) (magenta) | girl | 8 Mar |
 | Sun 28 Mar | Easter | Easter bell (`easterbell`) | neither | 14 Mar |
 | Wed 5 May | Kodomo no Hi, Children's Day | Carp streamer (`koinobori`) | neither | 21 Apr |
 | Wed 15 Sep | Mid-Autumn Festival | Mooncake (`mooncake`) | neither | 1 Sep |
 | Fri 29 Oct | Diwali, festival of lights | Diwali kid (`diwali`) | girl | 15 Oct |
-| Sun 31 Oct | Halloween | Pumpkin (`pumpkin`) | neither | 15 Oct |
+| Sun 31 Oct | Halloween | Pumpkin (`pumpkin`) (magenta) | neither | 15 Oct |
 | Thu 11 Nov | Sint-Maarten, St Martin's lantern walk | St Martin's lantern kid (`lantern`) | girl | 28 Oct |
 | Thu 25 Nov | Thanksgiving | Turkey (`turkey`) | neither | 11 Nov |
 | Sun 5 / Mon 6 Dec | Sinterklaas | Sinterklaas (`sinterklaas`) | man | 22 Nov |
@@ -45,11 +49,11 @@ background.
 | Sat 25 Dec | Christmas | Reindeer (`reindeer`) | neither | 10 Dec |
 | Fri 31 Dec | New Year's Eve | Firework (`firework`) | neither | 17 Dec |
 
+Five more (Three Kings, Passover, Rosh Hashanah, Día de los Muertos, Piet)
+are at the back, under "Also coming".
+
 Left out, and why:
-- **Passover** (from sundown 21 Apr): its child-friendly symbols are food and frogs, and frogs are green.
-- **Three Kings / Driekoningen / Reyes** (6 Jan): too close to ship this time; a strong one for January 2028 (Belgium, the Netherlands, Spain).
 - **Dragon Boat Festival** (9 Jun) and **Vesak** (about 20 May): a dragon is already in the app; Vesak's lanterns repeat the fanous.
-- **Día de los Muertos** (1-2 Nov): its look is skulls and marigold altars for the dead; hard to make a toothbrushing mascot without it feeling borrowed.
 - **Eid al-Adha** (about 16-17 May): the Eid kid or the lantern again, not a sheep.
 
 ## February
@@ -120,12 +124,12 @@ Generate an image. Use the two attached characters (a tooth fairy and a boy supe
 
 **St Patrick's Day.** Ireland and the Irish everywhere.
 
-Green is the colour of the day, and the one colour the green-screen pipeline can't key. The dress is royal blue with gold, which Irish dance dresses often are; the shamrock is gold. Not a leprechaun: that's a cliché many Irish people dislike. If a green one is wanted, the still and video need a blue background and a key-script change.
+Green, so made on magenta (see the top). Not a leprechaun: that's a cliché many Irish people dislike.
 
 Still:
 
 ```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little Irish dancer girl mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Bouncy ginger curls with a small gold headband. A royal-blue Irish dance dress with gold Celtic-knot embroidery and a short flared skirt, white ankle socks and black lace-up dance shoes, a small gold shamrock brooch on the dress. Pose: mid-dance: up on her toes with one leg kicked forward, arms straight down by her sides as Irish dancers hold them, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY royal blue, gold, white, black and ginger orange. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little Irish dancer girl mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Bouncy ginger curls with a small gold headband. An emerald-green Irish dance dress with gold Celtic-knot embroidery and a short flared skirt, white ankle socks and black lace-up dance shoes, a small green shamrock brooch on the dress. Pose: mid-dance: up on her toes with one leg kicked forward, arms straight down by her sides as Irish dancers hold them, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY emerald green, gold, white, black and ginger orange. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-magenta #FF00FF background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is magenta or pink, and no magenta reflections or magenta rim light on the character. Green on the character is fine. Keep the bottom-right corner empty.
 ```
 
 ### Sat 20 / Sun 21 Mar: Nowruz goldfish (`goldfish`, neither)
@@ -144,12 +148,12 @@ Generate an image. Use the two attached characters (a tooth fairy and a boy supe
 
 **Holi, festival of colours.** Hindu families, India, Nepal and the diaspora.
 
-Holi powder is famously pink and green, both of which this pipeline forbids. Keep it to yellow, orange, red and blue splashes.
+Made on magenta so the green powder can stay. Pink stays out (the house rule, and it would key out against magenta).
 
 Still:
 
 ```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little girl celebrating Holi mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Black hair in a long plait. A plain white kurta and trousers playfully splashed with patches of bright yellow, orange, red and sky-blue colour powder, little puffs of the same coloured powder floating around her. Pose: laughing, throwing a handful of yellow and orange powder up into the air with one hand, holding a small brass water squirter in the other, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY white, yellow, orange, red, sky blue, brass gold and black. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little girl celebrating Holi mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Black hair in a long plait. A plain white kurta and trousers playfully splashed with patches of bright yellow, orange, green and sky-blue colour powder, little puffs of the same coloured powder floating around her. Pose: laughing, throwing a handful of yellow and green powder up into the air with one hand, holding a small brass water squirter in the other, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY white, yellow, orange, green, sky blue, brass gold and black. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-magenta #FF00FF background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is magenta or pink, and no magenta reflections or magenta rim light on the character. Green on the character is fine. Keep the bottom-right corner empty.
 ```
 
 ### Sun 28 Mar: Easter bell (`easterbell`, neither)
@@ -210,12 +214,12 @@ Generate an image. Use the two attached characters (a tooth fairy and a boy supe
 
 **Halloween.** Belgium, the Netherlands, the US, UK, Ireland (its birthplace).
 
-Friendly, not spooky. A ghost is already in the app. Brown stem: a green one won't key.
+Friendly, not spooky. A ghost is already in the app. Made on magenta for the green stem.
 
 Still:
 
 ```
-Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little friendly jack-o'-lantern pumpkin mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A round, shiny orange pumpkin body with a curly BROWN stem on top, a carved friendly smiling face with a warm candle glow inside, tiny arms and legs. It holds a small round candy bucket. Pose: standing, holding the candy bucket up toward the viewer as if saying trick or treat, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY orange, warm yellow, brown and black. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little friendly jack-o'-lantern pumpkin mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A round, shiny orange pumpkin body with a curly green stem and one small green leaf on top, a carved friendly smiling face with a warm candle glow inside, tiny arms and legs. It holds a small round candy bucket. Pose: standing, holding the candy bucket up toward the viewer as if saying trick or treat, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY orange, warm yellow, green, brown and black. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-magenta #FF00FF background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is magenta or pink, and no magenta reflections or magenta rim light on the character. Green on the character is fine. Keep the bottom-right corner empty.
 ```
 
 ## November
@@ -286,7 +290,7 @@ Generate an image. Use the two attached characters (a tooth fairy and a boy supe
 
 **Christmas.** as above.
 
-Not Rudolph: the name and the glowing red nose belong to a trademarked character, so this reindeer has a plain dark nose and no name in the app beyond Reindeer.
+Not Rudolph: he is a 1939 character (Robert L. May), not just a song, and his name and look are licensed out by Character Arts. A generic reindeer with a plain dark nose, called Reindeer.
 
 Still:
 
@@ -304,5 +308,77 @@ Still:
 
 ```
 Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little firework mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. The body is a round, shiny sky-blue rocket shape with gold stripes, and around its head a big burst of sparkles in gold, orange, sky blue and white like a starry crown. Tiny arms and legs. Pose: jumping up with both arms in the air as the sparkle burst crowns its head, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY sky blue, gold, orange, white and navy blue. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+## Also coming
+
+Added later, same rules; dates and windows are in `seasons.js` too.
+
+| Date | Celebration | Buddy | Gender |
+|---|---|---|---|
+| Wed 6 Jan 2027 (ship by 23 Dec) or 2028 | Three Kings: Driekoningen, Reyes, Epiphany | Three Kings kid (`threekings`) | boy |
+| Wed 21 Apr (sundown) to Thu 29 Apr | Passover | Passover frog (`frog`) (magenta) | neither |
+| Fri 1 Oct (sundown) to Sun 3 Oct | Rosh Hashanah, Jewish New Year | Honey bee (`bee`) | neither |
+| Mon 1 to Tue 2 Nov | Día de los Muertos | Día de los Muertos kid (`muertos`) | girl |
+| Sun 5 / Mon 6 Dec | Sinterklaas | Piet (`piet`) | girl |
+
+### January, Wed 6 Jan 2027 (ship by 23 Dec) or 2028: Three Kings kid (`threekings`, boy)
+
+**Three Kings: Driekoningen, Reyes, Epiphany.** Belgium, the Netherlands, Spain, Latin America.
+
+In Flanders children go door to door singing in paper crowns with a star on a stick; in Spain the Kings bring the presents. One kid, not the three kings: no king of a particular skin colour to get wrong.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little boy dressed up as one of the Three Kings for Driekoningen mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little boy (a boyish face). No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Short brown hair under a big golden paper crown with points and coloured paper jewels, a royal-blue cape with gold trim over a red tunic, brown boots. He holds a big golden paper star on a stick, with a few gold streamers. Pose: standing, holding the star up high on its stick, mouth open as if singing, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY gold, royal blue, red, white and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+### April, Wed 21 Apr (sundown) to Thu 29 Apr: Passover frog (`frog`, neither)
+
+**Passover (Pesach).** Jewish families. Not New Year: that's Rosh Hashanah, below.
+
+The frogs from the Passover story are the children's favourite ("frogs here, frogs there"). A frog is green, so it's made on magenta.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little frog for Passover mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A round, shiny bright-green frog with a pale yellow belly, big round eyes on top of its head, long springy legs. It holds a square piece of matzah (a flat, pale-golden cracker with neat rows of little dots and browned stripes). Pose: mid-hop, legs springing, holding the matzah up in both hands like a prize, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY bright green, pale yellow, golden beige, brown and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-magenta #FF00FF background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is magenta or pink, and no magenta reflections or magenta rim light on the character. Green on the character is fine. Keep the bottom-right corner empty.
+```
+
+### October, Fri 1 Oct (sundown) to Sun 3 Oct: Honey bee (`bee`, neither)
+
+**Rosh Hashanah, Jewish New Year.** Jewish families.
+
+Apples dipped in honey for a sweet year. Hebcal gives 1-3 October 2027.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little honey bee for Rosh Hashanah mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. A round fuzzy bee with soft yellow and dark-brown stripes, small shiny see-through wings, two little antennae with round tips. It carries a round red apple (NO leaf) with one slice cut out and a little drip of golden honey from a small wooden honey dipper. Pose: hovering, holding the apple up toward the viewer with the honey dipper in its other hand, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY honey yellow, dark brown, red, gold and white. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+### November, Mon 1 to Tue 2 Nov: Día de los Muertos kid (`muertos`, girl)
+
+**Día de los Muertos.** Mexico and Mexican families everywhere.
+
+A day of remembering family with flowers, music and sweets, not Halloween. Cute and warm: marigolds and a soft face paint, no skulls or skeletons.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little girl celebrating Día de los Muertos mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Long black hair in two braids, a crown of bright orange marigold flowers. Soft, cute face paint (not scary): white around her eyes with little orange flowers and sky-blue swirls on her cheeks and forehead, her smile and teeth unpainted. A white embroidered blouse with orange and blue flowers and a wide flowing skirt in orange, yellow and sky blue. She holds a small bouquet of marigolds. Pose: twirling so her skirt swirls out, holding the marigolds up, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY marigold orange, yellow, white, sky blue, black and gold. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+### December, Sun 5 / Mon 6 Dec: Piet (`piet`, girl)
+
+**Sinterklaas.** Belgium and the Netherlands.
+
+A sooty Piet (roetveegpiet): her own natural face with a few smudges from the chimney. Nothing of the old caricature.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little Piet, the helper of Sinterklaas, after climbing down a chimney mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Light-brown hair in a ponytail. Her own natural light skin with just two or three small grey soot smudges, one on a cheek and one on the tip of her nose, like she just came down a chimney. NO black or dark face paint, NO red painted lips, NO earrings, NO curly black wig. A colourful velvet page costume: puffed sleeves and short puffed breeches in royal blue and gold, a white ruffled collar, a matching beret with a big orange feather, tights and little black shoes. She carries a small jute sack of round gingerbread cookies. Pose: standing, tossing a few cookies from the sack toward the viewer with a big grin, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY royal blue, gold, orange, white, black and warm brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
 ```
 
