@@ -27,7 +27,7 @@ with `KEY=magenta scripts/key-hero-clip.sh ...`. They are marked in the
 table. Pink still never appears (the house rule, and it would key out).
 
 **Gender balance** of this set: 7 girls, 3 boys, 2 men (Santa, Sinterklaas),
-13 neither.
+14 neither.
 
 ## The list
 
@@ -42,6 +42,7 @@ table. Pink still never appears (the house rule, and it would key out).
 | Sat 20 / Sun 21 Mar | Nowruz, Persian New Year | Nowruz goldfish (`goldfish`) | neither | 6 Mar |
 | Mon 22 / Tue 23 Mar (sources differ by a day) | Holi, festival of colours | Holi kid (`holi`) (magenta) | girl | 8 Mar |
 | Sun 28 Mar | Easter | Easter bell (`easterbell`) | neither | 14 Mar |
+| Sun 28 Mar | Easter | Easter bunny (`easterbunny`) | neither | 14 Mar |
 | Wed 5 May | Kodomo no Hi, Children's Day | Carp streamer (`koinobori`) | neither | 21 Apr |
 | Wed 15 Sep | Mid-Autumn Festival | Mooncake (`mooncake`) | neither | 1 Sep |
 | Fri 29 Oct | Diwali, festival of lights | Diwali kid (`diwali`) | girl | 15 Oct |
@@ -213,7 +214,7 @@ Animate this exact cute 3D Pixar-style little girl splashed with coloured powder
 
 **Easter (Orthodox Easter Sun 2 May).** Christian families; in Belgium and France the bells bring the eggs.
 
-Belgian: the church bells fly to Rome and drop the eggs in the garden on the way back. A bunny is already in the app.
+Belgian: the church bells fly to Rome and drop the eggs in the garden on the way back. The Easter bunny is the other choice for Easter.
 
 Still:
 
@@ -225,6 +226,24 @@ Video:
 
 ```
 Animate this exact cute 3D Pixar-style little flying golden bell with white wings; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It flaps its wings and flies a small figure-eight, swings from side to side like a ringing bell with a happy ding-dong wobble, drops one egg that it catches again in the basket, and gives a big toothy grin. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its wings and the basket the whole time stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
+```
+
+### Sun 28 Mar: Easter bunny (`easterbunny`, neither)
+
+**Easter.** Germany, the Netherlands, the UK, the US, Australia and many more; the bell is the Belgian and French one.
+
+Where the eggs come from in most countries. It must not look like the bunny already in the app (`bunny`: white, sky-blue bandana): caramel fur, a basket of painted eggs on its back, a paintbrush.
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little Easter bunny mascot for a children's toothbrushing app (audience 6-9). GENDER: it has NO gender; it must read as neither a boy nor a girl, like a plush toy. A simple, round, friendly face: NO eyelashes drawn, no lipstick, no makeup, no blush, no bows, ribbons, hair clips, flowers, hearts or jewellery, no hairstyle. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Soft warm caramel-brown fur with a cream tummy, muzzle and fluffy cotton tail, long upright ears that are cream inside (NOT pink), a small brown nose. A little sunny-yellow waistcoat with two round buttons. On its back it wears a small woven basket like a backpack, full of painted eggs in yellow, orange, sky blue and red with simple dots and zigzag stripes. It holds one sky-blue painted egg in one paw and a small paintbrush in the other. Pose: standing, holding the painted egg up toward the viewer and the paintbrush in the other paw, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY caramel brown, cream, sunny yellow, orange, sky blue and red. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+Video:
+
+```
+Animate this exact cute 3D Pixar-style caramel Easter bunny with a basket of painted eggs on its back; keep its design, colors and style identical, and do not add any pink. It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl. Fixed camera, no camera movement, no zoom. It adds a last dot of paint to the egg with its paintbrush, holds the egg up to admire it, does two bouncy hops so the eggs in its basket bob, and gives a big toothy grin with its two big front teeth. Settles back into exactly the starting pose. Bouncy, smooth, playful character animation for a children's app. The whole body including its ears at the top of each hop and the basket on its back stays fully inside the frame at all times, never cropped. Background stays solid flat chroma-green #00FF00 the entire time: no scenery, no ground, no shadows on the background, no text. Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no green reflections, no green rim light, no motion blur, crisp edges. No sound needed.
 ```
 
 ## May

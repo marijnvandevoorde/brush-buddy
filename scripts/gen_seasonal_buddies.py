@@ -88,11 +88,18 @@ B = [
    "white, yellow, orange, green, sky blue, brass gold and black", "", "magenta")),
  ("March", "Sun 28 Mar", "Easter (Orthodox Easter Sun 2 May)", "Christian families; in Belgium and France the bells bring the eggs",
   "easterbell", "Easter bell", "neither",
-  "Belgian: the church bells fly to Rome and drop the eggs in the garden on the way back. A bunny is already in the app.",
+  "Belgian: the church bells fly to Rome and drop the eggs in the garden on the way back. The Easter bunny is the other choice for Easter.",
   ("a cute little flying Easter bell", "neither",
    "The body is a shiny round golden church bell with a small clapper peeking out underneath like little feet, a pair of fluffy white wings on its back and a sky-blue ribbon bow tied at its top. It carries a small woven basket of chocolate eggs wrapped in shiny gold, sky-blue and orange foil.",
    "flying, wings spread, holding the basket out toward the viewer as if about to drop an egg, body three-quarter toward the viewer, looking at the camera.",
    "gold, white, sky blue, orange and chocolate brown")),
+ ("March", "Sun 28 Mar", "Easter", "Germany, the Netherlands, the UK, the US, Australia and many more; the bell is the Belgian and French one",
+  "easterbunny", "Easter bunny", "neither",
+  "Where the eggs come from in most countries. It must not look like the bunny already in the app (`bunny`: white, sky-blue bandana): caramel fur, a basket of painted eggs on its back, a paintbrush.",
+  ("a cute little Easter bunny", "neither",
+   "Soft warm caramel-brown fur with a cream tummy, muzzle and fluffy cotton tail, long upright ears that are cream inside (NOT pink), a small brown nose. A little sunny-yellow waistcoat with two round buttons. On its back it wears a small woven basket like a backpack, full of painted eggs in yellow, orange, sky blue and red with simple dots and zigzag stripes. It holds one sky-blue painted egg in one paw and a small paintbrush in the other.",
+   "standing, holding the painted egg up toward the viewer and the paintbrush in the other paw, body three-quarter toward the viewer, looking at the camera.",
+   "caramel brown, cream, sunny yellow, orange, sky blue and red")),
  ("May", "Wed 5 May", "Kodomo no Hi, Children's Day", "Japan",
   "koinobori", "Carp streamer", "neither",
   "Japan's day for children: carp streamers fly for every child in the house.",
@@ -243,6 +250,7 @@ VIDEO = {
  "irishdancer": ("little Irish dancer girl", "With her arms held still by her sides, she does a quick, bouncy step dance: two kicks, a little hop and a toe tap, her curls bouncing; then she lands neatly and gives a big toothy grin.", "her feet at the top of each kick and hop"),
  "goldfish": ("little goldfish in a round water bubble", "It swims a happy loop-the-loop inside its bubble, blows three little bubbles that float up and pop, waves a fin and gives a big toothy grin.", "the whole round bubble"),
  "holi": ("little girl splashed with coloured powder", "She throws the handful of yellow and green powder up into the air; it bursts into a soft cloud that drifts and fades away; she giggles, gives a little squirt of clear water from the squirter, and gives a big toothy grin.", "the powder cloud at its highest point"),
+ "easterbunny": ("caramel Easter bunny with a basket of painted eggs on its back", "It adds a last dot of paint to the egg with its paintbrush, holds the egg up to admire it, does two bouncy hops so the eggs in its basket bob, and gives a big toothy grin with its two big front teeth.", "its ears at the top of each hop and the basket on its back"),
  "easterbell": ("little flying golden bell with white wings", "It flaps its wings and flies a small figure-eight, swings from side to side like a ringing bell with a happy ding-dong wobble, drops one egg that it catches again in the basket, and gives a big toothy grin.", "its wings and the basket the whole time"),
  "koinobori": ("little fabric carp streamer fish", "It ripples and swishes in an invisible breeze from head to tail like a windsock, does one happy twirl in the air, waves a fin and gives a big toothy grin.", "its whole flowing tail"),
  "mooncake": ("little mooncake character holding a lantern", "It swings the lantern gently so it glows, looks up at it with wonder, then holds it up high, does a little happy hop and gives a big toothy grin.", "the lantern held up high"),
@@ -291,7 +299,7 @@ with `KEY=magenta scripts/key-hero-clip.sh ...`. They are marked in the
 table. Pink still never appears (the house rule, and it would key out).
 
 **Gender balance** of this set: 7 girls, 3 boys, 2 men (Santa, Sinterklaas),
-13 neither.
+14 neither.
 
 ## The list
 
@@ -300,7 +308,7 @@ table. Pink still never appears (the house rule, and it would key out).
 """]
 import datetime
 ship = {"goat":"2 Feb (1.4)","liondancer":"2 Feb (1.4)","carnival":"2 Feb (1.4)","fanous":"2 Feb (1.4)","eid":"late Feb",
-        "irishdancer":"3 Mar","goldfish":"6 Mar","holi":"8 Mar","easterbell":"14 Mar","koinobori":"21 Apr","mooncake":"1 Sep",
+        "irishdancer":"3 Mar","goldfish":"6 Mar","holi":"8 Mar","easterbell":"14 Mar","easterbunny":"14 Mar","koinobori":"21 Apr","mooncake":"1 Sep",
         "diwali":"15 Oct","pumpkin":"15 Oct","lantern":"28 Oct","turkey":"11 Nov","sinterklaas":"22 Nov","dreidel":"10 Dec",
         "santa":"10 Dec","reindeer":"10 Dec","firework":"17 Dec"}
 for m,d,occ,who,key,title,g,note,args in B:

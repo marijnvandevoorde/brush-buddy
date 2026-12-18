@@ -62,6 +62,7 @@
     holi:        dated({ 2027: [["2027-03-08", "2027-03-30"]],            // 22/23 Mar
                          2028: [["2028-02-25", "2028-03-18"]] }),         // 10/11 Mar
     easterbell:  fromEaster(-14, 8),                                       // to a week after Easter Monday
+    easterbunny: fromEaster(-14, 8),
     koinobori:   every("04-21", "05-12"),
     mooncake:    dated({ 2027: [["2027-09-01", "2027-09-22"]],            // 15 Sep
                          2028: [["2028-09-19", "2028-10-10"]] }),         // 3 Oct
