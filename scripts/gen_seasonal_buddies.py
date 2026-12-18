@@ -105,9 +105,9 @@ B = [
   "koinobori", "Carp streamer", "neither",
   "Japan's day for children: carp streamers fly for every child in the house.",
   ("a cute little carp streamer (koinobori) fish", "neither",
-   "A soft fabric carp shaped like a windsock, with big round eyes, a round open mouth that is also its smile, scale patterns in red, blue and gold, and a flowing tail. Tiny fabric fins used like little hands.",
+   "A soft fabric carp shaped like a windsock, with big round eyes, a round open mouth that is also its smile, a clear bright red head and back (a true fire-engine red, NOT coral, salmon or pink), scale patterns in red, royal blue and gold, a cream-white belly, and a flowing tail with gold and royal-blue fins. Tiny gold fabric fins used like little hands. No coral, salmon, peach or pink anywhere, also not on the fins or the face.",
    "swimming upright in the air as if in the wind, tail swishing, waving one fin, body three-quarter toward the viewer, looking at the camera.",
-   "red, royal blue, sky blue, gold, black and white")),
+   "true red, royal blue, sky blue, gold, black and cream white")),
  ("September", "Wed 15 Sep", "Mid-Autumn Festival", "Chinese, Vietnamese (Tết Trung Thu, a children's festival), Korean (Chuseok, 14-16 Sep) families",
   "mooncake", "Mooncake", "neither",
   "Not the moon rabbit: a bunny is already in the app.",
@@ -147,7 +147,7 @@ B = [
   "sinterklaas", "Sinterklaas", "man",
   "Sinterklaas alone: no Piet. A chibi saint, kindly, not a realistic bishop.",
   ("a cute, kindly Sinterklaas (Saint Nicholas)", "man",
-   "A long fluffy white beard, warm smiling face, a tall red mitre with a gold cross-shaped trim and gold edging, a long red cape with gold trim over a white robe, white gloves, a gold ring, and a tall golden crozier staff with a curl at the top. He carries a small sack of gingerbread and a chocolate letter-shaped treat with no actual letter on it.",
+   "A long fluffy white beard, warm smiling face, a tall red mitre with gold edging and one plain round gold jewel on the front (NO cross, no religious symbols anywhere), a long red cape with gold trim over a white robe, white gloves, a gold ring, and a tall golden staff with a curl at the top (plain, no cross). He carries a small sack of gingerbread and a chocolate letter-shaped treat with no actual letter on it.",
    "standing, holding the staff in one hand and offering a piece of gingerbread toward the viewer with the other, body three-quarter toward the viewer, looking at the camera.",
    "red, gold, white, cream and warm brown")),
  ("December", "Fri 24 Dec (sundown) to Sat 1 Jan", "Hanukkah", "Jewish families",
@@ -340,7 +340,12 @@ def still_done(key):
 ALL = {e[4]: e for e in B + B2}
 B = [e for e in B if e[4] not in DONE]
 B2 = [e for e in B2 if e[4] not in DONE]
-_top = ["## Still done: make the video, most urgent first\n\n"
+REDO = {"sinterklaas": "the first one had a big gold cross on his mitre", "koinobori": "the first one came out coral and salmon, too close to pink"}
+_redo = ["## Redo these two stills first\n\nThen replace `art/stills/<key>.jpg` and make the video from the new still (its prompt is in the list below).\n\n"]
+for _k, _why in REDO.items():
+    _e = ALL[_k]
+    _redo.append(f"### {_e[5]} (`{_k}`): {_why}\n\nStill:\n\n```\n{prompt(*_e[8])}\n```\n\n")
+_top = _redo + ["## Still done: make the video, most urgent first\n\n"
         "Ordered by the next time the celebration comes round. The still is `art/stills/<key>.jpg`; in Flow, image-to-video "
         "with that still as first AND last frame, then \"Making a new buddy\" in `video_prompt.md` (and `scripts/loop-hero-clip.sh` "
         "if it ends in another pose).\n\n"]
