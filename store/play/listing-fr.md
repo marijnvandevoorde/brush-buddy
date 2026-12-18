@@ -31,7 +31,7 @@ Les dentistes demandent deux minutes, mais aussi que ce temps soit réparti équ
 • Haut droite, haut gauche, bas gauche, bas droite : 25 secondes chacune, car c'est sur les molaires du fond que le brossage est le plus souvent bâclé.
 • Haut devant et bas devant : 10 secondes chacune. Elles sont faciles à atteindre et n'ont pas besoin d'un tour complet.
 
-Cela fait exactement 120 secondes. Un anneau de dents autour du copain s'allume pour montrer où brosser maintenant, et un arc de progression se remplit au fil des secondes.
+Cela fait exactement 120 secondes. Un dessin de la bouche, dents du haut et du bas avec le palais et la langue, éclaire la zone à brosser maintenant, une carte en dessous montre quelle face, et un anneau autour du copain se remplit au fil des secondes.
 
 IL PENSE AUSSI AUX FACES DES DENTS
 
@@ -43,7 +43,7 @@ Chaque zone commence avec des microbes éparpillés sur la dent du copain. Ils �
 
 UNE RÉCOMPENSE QUI DONNE ENVIE D'ALLER AU BOUT
 
-À la fin, le personnage choisi surgit à l'écran pour fêter ça. Il y en a 26 au choix : une fée des dents, des dentistes, des super-héros, un pirate, un chevalier, un magicien, une astronaute, un footballeur, une skateuse, un dragon, une licorne, une sirène, une planète qui fait du hula-hoop avec son propre anneau, et tout un zoo d'animaux. C'est votre enfant qui choisit, et c'est vraiment pour ça qu'il reviendra demain.
+À la fin, le personnage choisi surgit à l'écran pour fêter ça. Il y en a plus de 20 au choix : une fée des dents, des dentistes, des super-héros, un pirate, un chevalier, un magicien, une astronaute, un footballeur, une skateuse, un dragon, une licorne, une sirène, une planète qui fait du hula-hoop avec son propre anneau, et tout un zoo d'animaux. C'est votre enfant qui choisit, et c'est vraiment pour ça qu'il reviendra demain.
 
 UNE SÉRIE QUI CRÉE L'HABITUDE
 
@@ -52,8 +52,8 @@ Une petite pastille en haut compte les jours de brossage consécutifs et les ét
 ADAPTÉ À VOTRE ENFANT
 
 • Neuf palettes de couleurs, du rose bonbon au turquoise apaisant.
-• 26 copains au choix.
-• Un mode calme qui coupe les vibrations et les animations les plus vives, pour les enfants qui trouvent ça trop.
+• Plus de 20 copains au choix.
+• Un mode calme aux couleurs et aux sons plus doux, et aux animations plus calmes, pour les enfants qui trouvent ça trop.
 • Son activé ou coupé, avec des signaux doux plutôt que des jingles.
 • Cinq langues : anglais, néerlandais, français, espagnol et allemand.
 

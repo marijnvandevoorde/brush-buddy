@@ -68,209 +68,112 @@ body {
   font-size: 24px;
   line-height: 1;
 }
-.status {
-  font-family: 'Baloo 2', cursive;
-  font-weight: 800;
-  font-size: 15px;
-  background: rgba(255,255,255,0.6);
-  padding: 6px 12px;
-  border-radius: 999px;
-}
-.dots { display: flex; gap: 8px; }
-.dot {
-  flex: 1; height: 8px; border-radius: 999px;
-  background: rgba(0,0,0,0.10);
-  transition: background-color .3s ease;
-}
-.dot.done   { background: var(--happy); }
-.dot.active { background: var(--accent2); }
 .streak-mount { display: flex; justify-content: center; }
 
-/* ---- Stage ---------------------------------------------------------------- */
+/* ---- Stage ----------------------------------------------------------------
+   The mouth SVG takes the height that is left (flex: 1, min-height: 0), so the
+   button is always on screen; app.js opens the jaws to fill tall screens. */
 .stage {
   flex: 1;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: 16px;
-  padding: 18px 18px 0;
+  justify-content: center;
+  gap: 12px;
+  padding: 6px 0 0;
 }
-.ring-box { position: relative; width: 320px; height: 320px; }
+.scene { display: block; flex: 1 1 0; min-height: 0; width: 100%; padding: 0 6px; }
 
-/* active-quadrant arc */
-.arc-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.arc-track { stroke: rgba(0,0,0,0.04); }
-.arc-hl {
-  stroke: var(--accent2);
-  transform-origin: 160px 160px;
-  opacity: 0;
-  transition: opacity .2s ease;
-}
-.arc-hl.show { animation: tbb-arc 0.9s ease-in-out infinite; }
+.gum-rim { fill: none; stroke: #F4AFC3; stroke-width: 46; stroke-linecap: round; stroke-linejoin: round; }
+.gum     { fill: none; stroke: #FFD6E1; stroke-width: 39; stroke-linecap: round; stroke-linejoin: round; }
+.gum-hl  { fill: none; stroke: var(--accent2); stroke-width: 52; stroke-linecap: round; opacity: 0; transition: opacity .3s ease; }
+.gum-hl.next { opacity: .35; }
+.gum-hl.on   { opacity: .55; animation: tbb-arc 1.6s ease-in-out infinite; }
+.tag { fill: var(--accent); stroke: #fff; stroke-width: 2.5; }
 
-/* teeth ring */
-.teeth { position: absolute; inset: 0; }
-.tooth-anchor { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
-.tooth {
-  width: 16px; height: 25px;
-  margin: -12.5px 0 0 -8px;
-  background: #fff;
-  border: 2.5px solid rgba(0,0,0,0.10);
-  /* organic little-tooth silhouette (rounded crown, slightly tapered root) */
-  border-radius: 46% 46% 38% 38% / 56% 56% 44% 44%;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.12);
-  transition: border-color .3s ease;
-}
-.tooth { position: relative; }
-.tooth.done   { border-color: var(--happy); }
-.tooth.active { border-color: var(--accent); animation: tbb-toothpulse 0.7s ease-in-out infinite; }
+.teeth { filter: drop-shadow(0 1.5px 1.2px rgba(107,58,86,.18)); }
+.tooth .body   { stroke: #DCCBB0; stroke-width: 1; vector-effect: non-scaling-stroke; transition: stroke .3s ease; }
+.tooth .edge   { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.tooth .tip    { fill: #fff; }
+.tooth .cusp   { stroke: none; }
+.tooth.done .body   { stroke: var(--happy); stroke-width: 1.6; }
+.tooth.active .body { stroke: var(--accent); stroke-width: 2.2; }
 
-/* scrub-away germs sitting on the active teeth */
-.germ {
-  position: absolute;
-  width: 12px; height: 12px;
-  background: #86CB6A;
-  border-radius: 52% 48% 50% 50% / 55% 55% 45% 45%;
-  box-shadow: 0 1px 2px rgba(0,0,0,0.18);
-  z-index: 2; pointer-events: none;
-  animation: germ-wobble 1.2s ease-in-out infinite;
-}
-.germ::before, .germ::after {
-  content: ""; position: absolute; top: 4px;
-  width: 2.4px; height: 2.4px;
-  background: #21303a; border-radius: 50%;
-}
-.germ::before { left: 3px; }
-.germ::after  { right: 3px; }
+.germ { transform-box: fill-box; transform-origin: center; animation: germ-wobble 1.2s ease-in-out infinite; }
 .germ.pop { animation: germ-pop .3s ease forwards; }
 
-/* quadrant labels */
-.qlabel {
-  position: absolute;
-  font-weight: 800; font-size: 11px;
-  letter-spacing: 0.5px; text-transform: uppercase;
-  color: rgba(0,0,0,0.32);
-  transition: color .3s ease;
-}
-.qlabel.side   { max-width: 72px; }
-.qlabel.done   { color: var(--happy); }
-.qlabel.active { color: var(--accent); }
+.ring-bg    { fill: var(--bg); }
+.ring-track { fill: none; stroke: rgba(107,58,86,.08); stroke-width: 8; }
+.ring-fg    { fill: none; stroke: var(--accent); stroke-width: 8; stroke-linecap: round; transition: stroke-dasharray .9s linear; }
+.ring-fg.happy { stroke: var(--happy); }
+.ring-knob  { fill: #fff; stroke: var(--accent); stroke-width: 3.5; }
 
-/* mascot */
-.buddy {
-  position: absolute; top: 50%; left: 50%;
-  width: 150px; height: 150px;
-  transform: translate(-50%, -50%);
-  display: flex; align-items: center; justify-content: center;
-  z-index: 3;
-}
-.buddy-halo { position: absolute; inset: -6px; background: var(--bg); border-radius: 50%; }
-.cd-svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
-.cd-track { stroke: rgba(0,0,0,0.06); }
-.cd-ring  { stroke: var(--accent); transition: stroke-dashoffset 0.9s linear; }
-
-.buddy-body {
-  position: relative;
-  width: 104px; height: 116px;
-  animation: tbb-float 3s ease-in-out infinite;
-}
-/* cartoon molar mascot (rounded crown + two little roots) */
-.tooth-svg {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
-  filter: drop-shadow(0 8px 14px rgba(0,0,0,0.14));
-  z-index: 0;
-}
-.tooth-shape { fill: #F6F6F3; }
-.tooth-groove { stroke: #E2E2DC; stroke-width: 2.2; stroke-linecap: round; opacity: .7; }
-.tooth-shine { fill: #ffffff; opacity: .92; }
-
-/* sandy dirt smudges that fade away as the tooth gets clean */
-.dirt { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
-.dirt-spot {
-  position: absolute;
-  opacity: .9;
-  transform: rotate(var(--rot, 0deg));
-  transition: opacity .7s ease, transform .7s ease;
-}
-/* scattered sand grains (child spans, randomly placed in JS) */
-.dirt-grain {
-  position: absolute;
-  background: inherit;
-  box-shadow: inset -1px -1px 1px rgba(0,0,0,0.18);
-}
-.dirt-spot.clean { opacity: 0; transform: scale(0.2) rotate(var(--rot, 0deg)); }
+.buddy-float { transform-box: fill-box; transform-origin: center; animation: tbb-float 3s ease-in-out infinite; }
+.buddy-body  { transform-box: fill-box; transform-origin: center; }
 .buddy-body.cheer { animation: tbb-cheer .6s ease; }
+.buddy-body .eyes { transform-box: fill-box; transform-origin: center; animation: tbb-blink 4.5s infinite; }
+#spotTop, #spotRoot { transition: opacity .7s ease; }
+#buddyFill { transition: fill .7s ease; }
+#mouth { fill: none; transition: all 0.4s ease; }
+#mouth.open { fill: var(--mouth-excited); }
+.buddy-body.excited .stars { animation: tbb-twinkle 1.2s ease-in-out infinite; }
 
-.face {
-  position: absolute; inset: 0;
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 7px;
-  padding-bottom: 26px; /* sit the face on the crown, above the roots */
-  z-index: 2;
+/* ---- Zone card: where to brush, under the mouth, next to the button ------- */
+.zcard {
+  flex: none; align-self: stretch; margin: 0 16px;
+  display: flex; align-items: center; gap: 12px;
+  background: #fff; border-radius: 22px; padding: 10px 14px;
+  box-shadow: 0 3px 14px rgba(107,58,86,.08);
 }
-.eyes { display: flex; gap: 16px; }
-.eye {
-  position: relative;
-  display: block;
-  width: 15px; height: 20px;
-  background: var(--eye);
-  border-radius: 50%;
-  animation: tbb-blink 4.5s infinite;
+.zcard.done { box-shadow: 0 0 0 2.5px var(--happy), 0 3px 14px rgba(107,58,86,.08); }
+.zc-badge {
+  --p: 0%;
+  flex: none; width: 60px; height: 60px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(closest-side, #fff 76%, transparent 78% 100%), conic-gradient(var(--happy) var(--p), rgba(107,58,86,.1) 0);
 }
-.eye::before { /* glossy catch-light */
-  content: "";
-  position: absolute; top: 16%; left: 18%;
-  width: 36%; height: 30%;
-  background: #fff; border-radius: 50%;
-}
-.face.sad .eye { height: 14px; }
+.zc-badge b { font: 800 30px/1 'Baloo 2', cursive; color: var(--accent); padding-top: 4px; }
+.zc-badge i { font: 800 13px/1 'Baloo 2', cursive; font-style: normal; opacity: .6; margin: 10px 0 0 1px; }
+.zc-badge.ready { background: radial-gradient(closest-side, #fff 76%, transparent 78% 100%), conic-gradient(var(--accent) 100%, #fff 0); }
+.zc-badge.ready b { color: var(--text); }
+.zc-badge.done b { color: var(--happy); filter: brightness(.85); }
+.zc-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.zc-zone { font: 800 26px/1.05 'Baloo 2', cursive; color: var(--accent); overflow-wrap: anywhere; }
+.zcard.ready .zc-zone { color: var(--text); font-size: 23px; }
+.zcard.done .zc-zone { color: var(--happy); filter: brightness(.85); }
+.zc-surf { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; font: 800 15px/1.1 'Nunito', sans-serif; }
+.zc-surf:empty { display: none; }
+.zc-surf strong { margin-left: 4px; }
+.zc-chip { width: 30px; height: 30px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; background: rgba(107,58,86,.05); }
+.zc-chip svg { width: 19px; height: 21px; }
+.zc-chip .zc-edge { stroke: rgba(107,58,86,.22); }
+.zc-chip.on { background: color-mix(in srgb, var(--accent) 18%, #fff); box-shadow: inset 0 0 0 2px var(--accent); }
+.zc-chip.on .zc-edge { stroke: var(--accent); }
+.zc-chip.past { background: color-mix(in srgb, var(--happy) 20%, #fff); }
+.zc-chip.past .zc-edge { stroke: var(--happy); }
+.zc-hint { font: 600 14px/1.25 'Nunito', sans-serif; opacity: .85; }
 
-/* rosy cheeks */
-.cheek {
-  position: absolute; top: 49%;
-  width: 13px; height: 9px;
-  background: #F6A6A6; border-radius: 50%;
-  opacity: .85;
+/* The streak pill belongs to the ready and done screens. */
+.app[data-phase="brushing"] .streak-mount { display: none; }
+/* ...and while brushing a cheer takes its spot: plum, not pink (pink is the zone,
+   the ring and Pause), changed only when the zone changes. None on short screens
+   or in calm mode: there the mouth gets the room. */
+.cheer-line {
+  display: none; margin: 0; height: 30px; line-height: 30px; text-align: center;
+  font: 800 16px/30px 'Baloo 2', cursive; color: var(--text); opacity: .75;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transition: opacity .3s ease, transform .3s ease;
 }
-.cheek-l { left: 21%; }
-.cheek-r { right: 21%; }
-.mouth-svg { width: 58px; height: 30px; }
-#mouth { transition: all 0.4s ease; }
-
-.sparkle { position: absolute; opacity: 0; pointer-events: none; }
-.sparkle-1 { top: -6px; right: -10px; font-size: 22px; }
-.sparkle-2 { bottom: 6px; left: -12px; font-size: 16px; }
-.buddy-body.excited .sparkle-1 { opacity: 1; animation: tbb-sparkle 1.0s infinite; }
-.buddy-body.excited .sparkle-2 { opacity: 1; animation: tbb-sparkle 1.3s infinite; }
-
-/* in-quadrant surface cue (Outsides / Insides / Chewing tops) */
-.surface-cue {
-  margin: 0;
-  min-height: 1.2em;
-  font-family: 'Baloo 2', cursive;
-  font-weight: 700; font-size: 15px;
-  text-align: center;
-  color: var(--accent);
-  opacity: 0;
-  transition: opacity .3s ease;
-}
-.surface-cue:not(:empty) { opacity: 1; }
-
-/* speech line */
-.says {
-  margin: 0;
-  font-family: 'Baloo 2', cursive;
-  font-weight: 700; font-size: 19px;
-  text-align: center;
-  min-height: 1.4em;
-}
+.cheer-line.swap { opacity: 0; transform: translateY(4px); }
+.app[data-phase="brushing"] .cheer-line { display: block; }
+.app[data-calm="true"] .cheer-line { display: none !important; }
+@media (max-height: 699px) { .app[data-phase="brushing"] .cheer-line { display: none; } }
 
 /* ---- Controls ------------------------------------------------------------- */
 .controls {
-  padding: 16px 24px max(28px, env(safe-area-inset-bottom));
-  display: flex; flex-direction: column; gap: 10px;
+  padding: 12px 20px max(28px, env(safe-area-inset-bottom));
+  display: flex; gap: 10px;
 }
 .btn-primary {
   border: none; cursor: pointer;
@@ -279,14 +182,36 @@ body {
   color: #fff; background: var(--accent);
   padding: 16px; border-radius: 20px;
   box-shadow: 0 6px 0 rgba(0,0,0,0.12);
-  width: 100%;
+  flex: 1;
   transition: transform .08s ease, box-shadow .08s ease;
 }
 .btn-primary:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0,0,0,0.12); }
-.btn-text {
-  border: none; cursor: pointer; background: transparent;
-  font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 14px;
-  color: var(--text); opacity: 0.6; padding: 4px;
+.btn-sq {
+  flex: none; width: 58px; cursor: pointer;
+  border: none; border-radius: 20px; background: #fff; color: var(--text);
+  box-shadow: 0 6px 0 rgba(107,58,86,.08);
+  display: flex; align-items: center; justify-content: center;
+}
+.btn-sq svg { width: 24px; height: 24px; }
+.btn-sq:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(107,58,86,.08); }
+.app[data-phase="ready"] .btn-sq, .app[data-phase="done"] .btn-sq { display: none; }
+
+/* Small phones (320x568 and the like): tighter card and controls. */
+@media (max-height: 640px) {
+  .hdr { gap: 8px; padding-top: max(12px, env(safe-area-inset-top)); }
+  .stage { gap: 6px; }
+  .zcard { margin: 0 10px; padding: 7px 10px; gap: 9px; border-radius: 16px; }
+  .zc-badge { width: 50px; height: 50px; }
+  .zc-badge b { font-size: 25px; }
+  .zc-badge i { font-size: 10px; }
+  .zc-zone { font-size: 21px; }
+  .zcard.ready .zc-zone { font-size: 20px; }
+  .zc-chip { width: 23px; height: 23px; }
+  .zc-chip svg { width: 15px; height: 17px; }
+  .zc-hint { font-size: 13px; }
+  .controls { padding: 8px 10px max(12px, env(safe-area-inset-bottom)); }
+  .btn-primary { padding: 13px; }
+  .btn-sq { width: 50px; }
 }
 
 /* sound toggle (inline, left of the status pill) */
@@ -381,6 +306,26 @@ body {
 .buddy-row-text small { font: 700 12.5px/1.2 'Nunito', sans-serif; opacity: .75; }
 .buddy-row-go { display: flex; align-items: center; gap: 5px; font: 700 15px/1 'Baloo 2', cursive; }
 
+/* Calm mode switch in settings */
+.calm-row {
+  display: flex; align-items: center; gap: 14px; cursor: pointer; margin: 18px 0 4px;
+  padding: 12px 14px; border-radius: 18px; background: rgba(0,0,0,0.04); color: var(--text);
+}
+.calm-text { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.calm-text b { font: 800 19px/1.1 'Baloo 2', cursive; }
+.calm-text small { font: 700 12.5px/1.25 'Nunito', sans-serif; opacity: .75; }
+.switch {
+  appearance: none; -webkit-appearance: none; flex: none; margin: 0; cursor: pointer;
+  width: 52px; height: 32px; border-radius: 999px; background: rgba(0,0,0,0.16);
+  position: relative; transition: background-color .2s ease;
+}
+.switch::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s ease;
+}
+.switch:checked { background: var(--happy); }
+.switch:checked::after { transform: translateX(20px); }
+
 /* Full-screen buddy picker, above settings. */
 .picker { position: fixed; inset: 0; z-index: 31; display: flex; justify-content: center; background: rgba(20,10,20,0.34); }
 .picker[hidden] { display: none; }
@@ -407,7 +352,8 @@ body {
   margin: 8px 2px 8px; font-family: 'Baloo 2', cursive; font-size: 13px;
   text-transform: uppercase; letter-spacing: .5px; opacity: .65; color: var(--text);
 }
-.hero-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+/* minmax(0, 1fr): a long one-word name (Dutch "Ontdekkingsreizigster") must not widen its column */
+.hero-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
 .hero-pick {
   position: relative; cursor: pointer; border: none; background: rgba(0,0,0,0.04);
   border-radius: 18px; padding: 6px 6px 8px;
@@ -415,7 +361,7 @@ body {
 }
 .hero-pick img { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 13px; display: block; }
 .hero-pick img.app-icon { border-radius: 22.5%; }  /* the iOS home-screen squircle, near enough */
-.hero-pick span { font: 700 14px/1.1 'Baloo 2', cursive; color: var(--text); text-align: center; }
+.hero-pick span { font: 700 14px/1.1 'Baloo 2', cursive; color: var(--text); text-align: center; max-width: 100%; hyphens: auto; overflow-wrap: anywhere; }
 .hero-pick.sel { background: color-mix(in srgb, var(--accent) 22%, #fff); box-shadow: 0 0 0 3px var(--accent); }
 .badge-new {
   position: absolute; top: 2px; right: 2px; padding: 3px 7px; border-radius: 9px;
@@ -426,8 +372,8 @@ body {
    From Android 16 the platform ignores an app's orientation lock on large
    screens, so the phone-portrait layout has to survive being turned sideways.
    A 440px column with a 320px ring wants ~400px of height and a landscape
-   phone has ~390px, so the single column splits in two: ring on the left,
-   header and controls stacked on the right.
+   phone has ~390px, so the single column splits in two: the mouth on the left,
+   header, zone card and controls stacked on the right.
 
    The ring keeps its 320px coordinate space — app.js positions the teeth and
    labels with hard-coded maths against it (160 ± 150) — so it is scaled with a
@@ -437,25 +383,26 @@ body {
   .app {
     max-width: none;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto auto;
     grid-template-areas:
-      "stage hdr"
-      "stage hdr"
-      "stage controls";
+      "scene hdr"
+      "scene ."
+      "scene card"
+      "scene controls";
     align-items: center;
     padding-left: env(safe-area-inset-left);
     padding-right: env(safe-area-inset-right);
   }
   .hdr      { grid-area: hdr; align-self: end; }
-  .stage    { grid-area: stage; justify-content: center; padding: 8px 8px 0; gap: 8px; }
+  /* the mouth alone on the left at full height; header, zone card and buttons on the right */
+  .stage    { display: contents; }
+  .app      { height: calc(100dvh / var(--zoom)); }  /* a definite height, so the mouth fits the screen instead of growing it */
+  .scene    { grid-area: scene; align-self: stretch; height: 100%; min-height: 0; padding: 8px 0; }
+  .zcard    { grid-area: card; }
+  /* the right column has room for the cheer, short as a landscape phone is */
+  .app[data-phase="brushing"] .cheer-line { display: block; }
   .controls { grid-area: controls; align-self: start; padding-top: 10px; }
-
-  .ring-box {
-    --ring-scale: 0.78;
-    transform: scale(var(--ring-scale));
-    margin: calc(320px * (var(--ring-scale) - 1) / 2) 0;
-  }
 
   /* The finale clip is framed for a portrait canvas; over a wide one it would
      otherwise centre across both columns and drift behind the buttons. */
@@ -465,9 +412,9 @@ body {
 /* ---- Keyframes ------------------------------------------------------------ */
 @keyframes tbb-blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
 @keyframes tbb-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-@keyframes tbb-toothpulse { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-3px) scale(1.12); } }
 @keyframes tbb-sparkle { 0%, 100% { opacity: 0.2; transform: scale(0.7); } 50% { opacity: 1; transform: scale(1.2); } }
-@keyframes tbb-arc { 0%, 100% { opacity: 0.6; } 50% { opacity: 0.18; } }
+@keyframes tbb-arc { 0%, 100% { opacity: 0.6; } 50% { opacity: 0.3; } }
+@keyframes tbb-twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
 @keyframes tbb-cheer {
   0%   { transform: translateY(0) scale(1) rotate(0); }
   20%  { transform: translateY(-6px) scale(1.12) rotate(-7deg); }
@@ -485,20 +432,16 @@ body {
 
 /* ---- Calm / bedtime mode: dim, steady, gentle ----------------------------- */
 [data-theme][data-calm="true"] { filter: saturate(0.88) brightness(0.97); }
-[data-calm="true"] .arc-hl.show { animation: none; opacity: .42; }
-[data-calm="true"] .tooth.active { animation: none; border-width: 3.5px; }
+[data-calm="true"] .gum-hl.on { animation: none; opacity: .45; }
 [data-calm="true"] .germ { animation: none; }
-[data-calm="true"] .buddy-body { animation-duration: 5s; }
+[data-calm="true"] .buddy-float { animation-duration: 5s; }
 [data-calm="true"] .buddy-body.cheer { animation: none; }
 
 /* ---- Reduced motion: swap blinking/pulsing for a static high-contrast cue - */
 @media (prefers-reduced-motion: reduce) {
-  .buddy-body, .eye, .tooth.active, .arc-hl.show, .germ, .buddy-body.cheer,
-  .buddy-body.excited .sparkle-1, .buddy-body.excited .sparkle-2,
+  .buddy-float, .buddy-body .eyes, .gum-hl.on, .germ, .buddy-body.cheer,
+  .buddy-body.excited .stars,
   .confetti i { animation: none !important; }
-  .arc-hl.show { opacity: .5; }
-  .tooth.active { border-width: 3.5px; transform: scale(1.1); }
-  .sparkle { opacity: 1 !important; }
 }
 
 /* ---- Store review card (grown-ups; native apps only) ---------------------- */

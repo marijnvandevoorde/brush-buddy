@@ -24,7 +24,7 @@ SRC=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 # privacy.html is web-only — the stores link to the policy on small-victories.co.
 FILES="index.html styles.css fonts.css app.js streak-logic.js streaks.js manifest.webmanifest"
 DIRS="fonts icons"
-HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin planet monkey capybara"
+HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin planet monkey capybara firefighter police cowboy builder chef explorer axolotl ghost ballerina racer nurse doctor zookeeper bunny fox koala sloth owl bear elephant giraffe yeti phoenix rainbow star genie"
 
 [ -f "$SRC/index.html" ] || { echo "error: no index.html at $SRC" >&2; exit 1; }
 
@@ -33,6 +33,8 @@ mkdir -p "$DEST"
 
 for f in $FILES; do cp "$SRC/$f" "$DEST/$f"; done
 for d in $DIRS;  do cp -R "$SRC/$d" "$DEST/$d"; done
+# The 512px icons only served the retired web app's install manifests (11 MB).
+rm -f "$DEST"/icons/*-512.png
 mkdir -p "$DEST/heroes" "$DEST/manifests"
 for h in $HEROES; do
   cp "$SRC/manifests/$h.webmanifest" "$DEST/manifests/"

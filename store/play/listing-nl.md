@@ -39,9 +39,10 @@ mond af in zes stappen en houdt elke stap precies zo lang vol als nodig:
 • Vooraan boven en vooraan onder — telkens 10 seconden. Die zijn makkelijk
   bereikbaar en hebben geen volledige beurt nodig.
 
-Samen precies 120 seconden. Een ring van tandjes rond het maatje licht op waar
-er nú gepoetst moet worden, en een voortgangsboog loopt vol terwijl de seconden
-aftellen.
+Samen precies 120 seconden. Een tekening van de mond, boven- en ondertanden met
+het gehemelte en de tong, licht op waar er nú gepoetst moet worden, een kaartje
+eronder toont welke kant, en een ring rond het maatje loopt vol terwijl de
+seconden aftellen.
 
 OOK DE VLAKKEN KOMEN AAN BOD
 
@@ -60,7 +61,7 @@ de mond schoner wordt.
 EEN BELONING OM VOOR DOOR TE ZETTEN
 
 Haal het einde en het gekozen personage springt het scherm op om te vieren.
-Er zijn er 26 om uit te kiezen: een tandenfee, tandartsen, superhelden, een
+Er zijn er meer dan 20 om uit te kiezen: een tandenfee, tandartsen, superhelden, een
 piraat, een ridder, een tovenaar, een astronaut, een voetballer, een skater, een
 draak, een eenhoorn, een zeemeermin, een planeet die met haar eigen ring hoelahoept
 en een hele dierentuin. Je kind kiest zelf welk, en dat is eerlijk gezegd de reden
@@ -75,9 +76,9 @@ gaat nooit iets verloren.
 AANPASBAAR AAN JOUW KIND
 
 • Negen kleurenschema's, van snoeproze tot rustig mintgroen.
-• 26 maatjes om uit te kiezen.
-• Een rustmodus die het trillen en de drukkere animaties uitzet, voor kinderen
-  die dat te veel vinden.
+• Meer dan 20 maatjes om uit te kiezen.
+• Een rustmodus met zachtere kleuren en geluiden en rustigere animaties, voor
+  kinderen die het anders te veel vinden.
 • Geluid aan of uit, met zachte tikjes in plaats van deuntjes.
 • Vijf talen: Nederlands, Engels, Frans, Spaans en Duits.
 
