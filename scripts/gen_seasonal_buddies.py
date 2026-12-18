@@ -275,9 +275,10 @@ out = ["""# Seasonal buddies: a 2027 calendar
 One buddy (sometimes two to choose from) per celebration, in date order, with
 the Gemini still prompt for each. Same pipeline as every buddy: still in
 Gemini with the two style references, video in Flow (the still as first
-AND last frame), then "Making a new buddy" in `video_prompt.md`. Check
-the video prompt against the still you picked: the props and pose may
-differ a little.
+AND last frame), then "Making a new buddy" in `video_prompt.md`. A video
+prompt shows under a buddy once its still is done (`STILL_ONLY` in
+`gen_seasonal_buddies.py`); a buddy with both still and video goes to `DONE`
+and leaves this list.
 
 **Ship by** is about two weeks before the day, so the NEW badge (14 days after
 the release that ships a buddy) runs into the celebration. In the app a
@@ -311,30 +312,46 @@ ship = {"goat":"2 Feb (1.4)","liondancer":"2 Feb (1.4)","carnival":"2 Feb (1.4)"
         "irishdancer":"3 Mar","goldfish":"6 Mar","holi":"8 Mar","easterbell":"14 Mar","easterbunny":"14 Mar","koinobori":"21 Apr","mooncake":"1 Sep",
         "diwali":"15 Oct","pumpkin":"15 Oct","lantern":"28 Oct","turkey":"11 Nov","sinterklaas":"22 Nov","dreidel":"10 Dec",
         "santa":"10 Dec","reindeer":"10 Dec","firework":"17 Dec"}
+# Still and video both made (art/stills and art/videos, which git ignores): left out of the md.
+DONE = ["santa", "reindeer", "firework", "threekings", "goat", "liondancer", "fanous", "eid", "irishdancer",
+        "goldfish", "holi", "easterbell", "easterbunny", "dreidel"]
+# Still done, video not yet: these show their video prompt.
+STILL_ONLY = []
+def still_done(key):
+    if key not in STILL_ONLY: return ""
+    g, bg = ALL[key][6], ALL[key][8][-1]
+    return f"\n\nStill done: `art/stills/{key}.jpg`. Video:\n\n```\n{video(VIDEO[key][0], g, *VIDEO[key][1:], bg='magenta' if bg == 'magenta' else 'green')}\n```"
+ALL = {e[4]: e for e in B + B2}
+B = [e for e in B if e[4] not in DONE]
+B2 = [e for e in B2 if e[4] not in DONE]
+out[0] = out[0].replace("## The list", "**Done** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): "
+    + ", ".join(f"{ALL[k][5]} (`{k}`)" for k in DONE) + ".\n\n## Still to make", 1)
+
 for m,d,occ,who,key,title,g,note,args in B:
     mag = " (magenta)" if args[-1] == "magenta" else ""
     out.append(f"| {d} | {occ.split(' (')[0]} | {title} (`{key}`){mag} | {g} | {ship[key]} |\n")
 out.append("""
-Six more (the 2028 Monkey, Three Kings, Passover, Rosh Hashanah, Día de los
-Muertos, Piet) are at the back, under "Also coming".
+Five more (the 2028 Monkey, Passover, Rosh Hashanah, Día de los Muertos,
+Piet) are at the back, under "Also coming".
 
 Left out, and why:
 - **Dragon Boat Festival** (9 Jun) and **Vesak** (about 20 May): a dragon is already in the app; Vesak's lanterns repeat the fanous.
 - **Eid al-Adha** (about 16-17 May): the Eid kid or the lantern again, not a sheep.
 
 """)
+
 month = None
 for m,d,occ,who,key,title,g,note,args in B:
     if m != month:
         out.append(f"## {m}\n\n"); month = m
-    out.append(f"### {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```\n\nVideo:\n\n```\n{video(VIDEO[key][0], g, *VIDEO[key][1:], bg=args[-1] if args[-1] == 'magenta' else 'green')}\n```\n\n")
+    out.append(f"### {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```{still_done(key)}\n\n")
 out.append("## Also coming\n\nAdded later, same rules; dates and windows are in `seasons.js` too.\n\n| Date | Celebration | Buddy | Gender |\n|---|---|---|---|\n")
 for m,d,occ,who,key,title,g,note,args in B2:
     mag = " (magenta)" if args[-1] == "magenta" else ""
     out.append(f"| {d} | {occ.split(' (')[0]} | {title} (`{key}`){mag} | {g} |\n")
 out.append("\n")
 for m,d,occ,who,key,title,g,note,args in B2:
-    out.append(f"### {m}, {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```\n\nVideo:\n\n```\n{video(VIDEO[key][0], g, *VIDEO[key][1:], bg=args[-1] if args[-1] == 'magenta' else 'green')}\n```\n\n")
+    out.append(f"### {m}, {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```{still_done(key)}\n\n")
 text = "".join(out)
 for bad in ("NO pink",):
     pass
