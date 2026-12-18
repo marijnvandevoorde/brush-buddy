@@ -10,6 +10,9 @@ on:
       - '**/*.md'
       - 'docs/**'
   workflow_dispatch:
+  # Monthly, so seasons.test.js can warn in time that the moon-dated buddies run out of dates.
+  schedule:
+    - cron: '0 7 1 * *'
 
 permissions:
   contents: read

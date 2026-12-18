@@ -173,6 +173,13 @@ B = [
 ]
 
 B2 = [
+ ("January 2028", "Wed 26 Jan 2028 (ship by 29 Dec 2027)", "Lunar New Year 2028 (Year of the Monkey; Lantern Festival 9 Feb)", "Chinese, Vietnamese (Tết), Korean (Seollal) families and many others",
+  "earthmonkey", "Earth Monkey kid", "neither",
+  "The goat's successor: 2028 is the Year of the (Earth) Monkey. It shows only around Lunar New Year 2028, like the goat in 2027. It must not look like the gymnast monkey already in the app (`monkey`): festive red and gold, a peach, no leotard.",
+  ("a cute little baby monkey celebrating Lunar New Year", "neither",
+   "Soft warm golden-brown fur with a light cream face, ears and tummy, a long curly tail. A bright red quilted festive jacket with gold frog-button fastenings and a small gold cloud pattern at the hem, and a little round red-and-gold cap. It holds a big round peach (orange-gold with a green leaf). NO zodiac symbols or characters on it.",
+   "sitting up with its tail curled into a spiral, offering the peach toward the viewer with both hands, body three-quarter toward the viewer, looking at the camera.",
+   "golden brown, cream, red, gold, orange and a little leaf green")),
  ("January", "Wed 6 Jan 2027 (ship by 23 Dec) or 2028", "Three Kings: Driekoningen, Reyes, Epiphany", "Belgium, the Netherlands, Spain, Latin America",
   "threekings", "Three Kings kid", "boy",
   "In Flanders children go door to door singing in paper crowns with a star on a stick; in Spain the Kings bring the presents. One kid, not the three kings: no king of a particular skin colour to get wrong.",
@@ -210,16 +217,66 @@ B2 = [
    "royal blue, gold, orange, white, black and warm brown")),
 ]
 
+def video(subject, g, action, keep_in, bg="green"):
+    he, his = {"boy": ("He", "his"), "man": ("He", "his"), "girl": ("She", "her"), "neither": ("It", "its")}[g]
+    stays = {"boy": "He stays clearly the same little boy the whole time.",
+             "girl": "She stays clearly the same little girl the whole time.",
+             "man": "He stays clearly the same kindly grandfatherly man, chibi like the other buddies, the whole time.",
+             "neither": "It stays genderless the whole time: do not add eyelashes, makeup, blush, bows or anything that makes it look like a boy or a girl."}[g]
+    c, hexa = ("green", "#00FF00") if bg == "green" else ("magenta", "#FF00FF")
+    return (f"Animate this exact cute 3D Pixar-style {subject}; keep {his} design, colors and style identical, and do not add any pink{', magenta or purple: nothing on the character turns magenta' if bg == 'magenta' else ''}. {stays} "
+            f"Fixed camera, no camera movement, no zoom. {action} Settles back into exactly the starting pose. Bouncy, smooth, playful character "
+            f"animation for a children's app. The whole body including {keep_in} stays fully inside the frame at all times, never cropped. "
+            f"Background stays solid flat chroma-{c} {hexa} the entire time: no scenery, no ground, no shadows on the background, no text. "
+            f"Keep the bottom-right corner of the frame empty at all times. Matte, even studio lighting on the character: no {c} reflections, "
+            f"no {c} rim light, no motion blur, crisp edges. No sound needed.")
+
+# Flow refuses some words (it blocked "genie" and "lamp"): the subjects describe what is seen, not the celebration.
+# key -> (subject, action, what must stay in frame)
+VIDEO = {
+ "earthmonkey": ("baby monkey in a red festive jacket", "It hops from foot to foot, tosses the peach up and catches it with its curly tail, swings it back into its hands, holds it out toward the camera and gives a big toothy grin.", "its tail and the peach at the top of the toss"),
+ "goat": ("baby goat in a red festive jacket", "It hops up and down twice on its hind legs, holds the red envelope out toward the camera with both hooves, does a happy little head-shake so its ears flop, and gives a big toothy grin.", "its horns at the top of each hop"),
+ "liondancer": ("little boy with a lion-dance lion head", "He pulls the lion head down over himself; the lion head blinks its big eyes twice, shakes its fluffy fur and opens its mouth wide in a happy roar; he lifts it back up onto his head and gives a big toothy grin.", "the whole lion head"),
+ "carnival": ("little carnival girl in a harlequin costume", "She jumps and tosses a handful of confetti up high; the confetti rains down around her and fades away before it reaches the bottom of the frame; she shakes her head so the bells on her jester hat jingle, and gives a big toothy grin.", "her hat and the confetti at its highest point"),
+ "fanous": ("little brass lantern character with a warm glow inside", "It waves hello, its warm glow pulses brighter twice like a happy heartbeat, it holds the tiny golden star up so it twinkles, and it gives a big toothy grin.", "the crescent moon on its roof and the raised star"),
+ "eid": ("little boy in a festive white tunic", "He opens the small gold box, takes out one sweet and pops it in his mouth, his cheeks puff up happily, then he holds the box out toward the camera to share and gives a big toothy grin.", "the box held out"),
+ "irishdancer": ("little Irish dancer girl", "With her arms held still by her sides, she does a quick, bouncy step dance: two kicks, a little hop and a toe tap, her curls bouncing; then she lands neatly and gives a big toothy grin.", "her feet at the top of each kick and hop"),
+ "goldfish": ("little goldfish in a round water bubble", "It swims a happy loop-the-loop inside its bubble, blows three little bubbles that float up and pop, waves a fin and gives a big toothy grin.", "the whole round bubble"),
+ "holi": ("little girl splashed with coloured powder", "She throws the handful of yellow and green powder up into the air; it bursts into a soft cloud that drifts and fades away; she giggles, gives a little squirt of clear water from the squirter, and gives a big toothy grin.", "the powder cloud at its highest point"),
+ "easterbell": ("little flying golden bell with white wings", "It flaps its wings and flies a small figure-eight, swings from side to side like a ringing bell with a happy ding-dong wobble, drops one egg that it catches again in the basket, and gives a big toothy grin.", "its wings and the basket the whole time"),
+ "koinobori": ("little fabric carp streamer fish", "It ripples and swishes in an invisible breeze from head to tail like a windsock, does one happy twirl in the air, waves a fin and gives a big toothy grin.", "its whole flowing tail"),
+ "mooncake": ("little mooncake character holding a lantern", "It swings the lantern gently so it glows, looks up at it with wonder, then holds it up high, does a little happy hop and gives a big toothy grin.", "the lantern held up high"),
+ "diwali": ("little girl in an orange-and-gold festive outfit holding a small clay oil light", "She holds the little light forward; its flame flickers and grows brighter, a few tiny golden sparkles rise from it and fade away; she does a little twirl that swirls her skirt and gives a big toothy grin.", "the sparkles at their highest point"),
+ "pumpkin": ("little friendly jack-o'-lantern pumpkin", "It holds the candy bucket up, shakes it so the sweets rattle, its carved smile glows brighter, it does a little hop and gives a big toothy grin.", "its stem and leaf at the top of the hop"),
+ "lantern": ("little girl with a glowing sun-shaped paper lantern", "She walks on the spot, swinging the lantern gently in time as if singing, the lantern glowing warmly; she lifts it high, gives it a little twirl and gives a big toothy grin.", "the lantern at its highest point"),
+ "turkey": ("little turkey with a big fan of tail feathers", "It fluffs up and spreads its tail fan wide with a proud wiggle, waddles a little side step to each side, waves a wing and gives a big toothy grin.", "the whole spread tail fan"),
+ "sinterklaas": ("kindly old man in a red mitre and cape with a white beard", "He taps his tall staff on the floor once, strokes his long white beard with a twinkle in his eye, holds the gingerbread out toward the camera and gives a big warm toothy smile.", "the top of his mitre and staff"),
+ "dreidel": ("little spinning-top character", "It spins round on its tip twice, wobbles playfully, catches its balance with its arms out wide, and gives a big toothy grin.", "its handle and tip the whole time"),
+ "santa": ("jolly round man in a red suit with a white beard", "He waves, laughs a big belly laugh so his belly jiggles, swings the sack off his shoulder, pulls out one small wrapped present and holds it toward the camera, and gives a big toothy grin.", "his hat's pompom and the sack"),
+ "reindeer": ("little reindeer with a red scarf", "It prances on the spot, kicking its front hooves happily, shakes its head so the little bell jingles and its scarf flaps, and gives a big toothy grin.", "its antlers and raised hooves"),
+ "firework": ("little firework rocket character", "It crouches, jumps up and the sparkle burst around its head blooms bigger and twinkles, a few sparkles drift away and fade; it lands softly and gives a big toothy grin.", "the sparkle burst at its biggest"),
+ "threekings": ("little boy in a golden paper crown holding a paper star on a stick", "He turns the star round on its stick so it twinkles, sings a few happy notes with his mouth open, adjusts his crown that slips a little, and gives a big toothy grin.", "the star at the top of its stick"),
+ "frog": ("little green frog holding a flat cracker", "It does two springy hops on the spot, holding the cracker up like a prize, takes a crunchy bite out of one corner, and gives a big toothy grin.", "its legs at the top of each hop"),
+ "bee": ("little honey bee holding an apple and a honey dipper", "It buzzes in a small happy circle, its wings a soft shimmer, dips the honey dipper and drizzles a golden drop of honey onto the apple slice, and gives a big toothy grin.", "its wings and antennae the whole time"),
+ "muertos": ("little girl with a marigold flower crown and cute face paint", "She twirls round once so her skirt swirls out wide, lifts the marigolds up, sways happily side to side and gives a big toothy grin.", "her swirling skirt and the raised flowers"),
+ "piet": ("little girl in a blue-and-gold page costume with a feathered beret and a few soot smudges", "She dips into the sack and tosses a few round gingerbread cookies up toward the camera, catches one and pops it in her mouth, her feather bobbing, and gives a big toothy grin.", "the feather on her beret and the tossed cookies"),
+}
+
 out = ["""# Seasonal buddies: a 2027 calendar
 
 One buddy (sometimes two to choose from) per celebration, in date order, with
 the Gemini still prompt for each. Same pipeline as every buddy: still in
-Gemini with the two style references, video in Flow, then "Making a new
-buddy" in `video_prompt.md`. Only the still prompts are here; write the
-video prompt once a still is picked.
+Gemini with the two style references, video in Flow (the still as first
+AND last frame), then "Making a new buddy" in `video_prompt.md`. Check
+the video prompt against the still you picked: the props and pose may
+differ a little.
 
 **Ship by** is about two weeks before the day, so the NEW badge (14 days after
-the release that ships a buddy) runs into the celebration. Moon-based dates
+the release that ships a buddy) runs into the celebration. In the app a
+seasonal buddy shows from two weeks before the day to a week after it
+(`seasons.js`). Moon-based dates are in there for 2027 and 2028; its test
+fails 9 months before they run out (CI runs monthly): add the next year's
+dates, and that year's zodiac animal, then. Moon-based dates
 (Ramadan, Eid, Holi) can move by a day: check a week before.
 
 **On purpose, everywhere:** no religious figures praying, no deities, no
@@ -250,8 +307,8 @@ for m,d,occ,who,key,title,g,note,args in B:
     mag = " (magenta)" if args[-1] == "magenta" else ""
     out.append(f"| {d} | {occ.split(' (')[0]} | {title} (`{key}`){mag} | {g} | {ship[key]} |\n")
 out.append("""
-Five more (Three Kings, Passover, Rosh Hashanah, Día de los Muertos, Piet)
-are at the back, under "Also coming".
+Six more (the 2028 Monkey, Three Kings, Passover, Rosh Hashanah, Día de los
+Muertos, Piet) are at the back, under "Also coming".
 
 Left out, and why:
 - **Dragon Boat Festival** (9 Jun) and **Vesak** (about 20 May): a dragon is already in the app; Vesak's lanterns repeat the fanous.
@@ -262,14 +319,14 @@ month = None
 for m,d,occ,who,key,title,g,note,args in B:
     if m != month:
         out.append(f"## {m}\n\n"); month = m
-    out.append(f"### {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```\n\n")
+    out.append(f"### {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```\n\nVideo:\n\n```\n{video(VIDEO[key][0], g, *VIDEO[key][1:], bg=args[-1] if args[-1] == 'magenta' else 'green')}\n```\n\n")
 out.append("## Also coming\n\nAdded later, same rules; dates and windows are in `seasons.js` too.\n\n| Date | Celebration | Buddy | Gender |\n|---|---|---|---|\n")
 for m,d,occ,who,key,title,g,note,args in B2:
     mag = " (magenta)" if args[-1] == "magenta" else ""
     out.append(f"| {d} | {occ.split(' (')[0]} | {title} (`{key}`){mag} | {g} |\n")
 out.append("\n")
 for m,d,occ,who,key,title,g,note,args in B2:
-    out.append(f"### {m}, {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```\n\n")
+    out.append(f"### {m}, {d}: {title} (`{key}`, {g})\n\n**{occ}.** {who}.\n\n{note}\n\nStill:\n\n```\n{prompt(*args)}\n```\n\nVideo:\n\n```\n{video(VIDEO[key][0], g, *VIDEO[key][1:], bg=args[-1] if args[-1] == 'magenta' else 'green')}\n```\n\n")
 text = "".join(out)
 for bad in ("NO pink",):
     pass
