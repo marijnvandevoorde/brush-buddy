@@ -257,7 +257,7 @@ VIDEO = {
  "mooncake": ("little mooncake character holding a lantern", "It swings the lantern gently on its stick so it glows, looks up at it with wonder, does a little happy hop and gives a big toothy grin. The lantern stays on the same side and never moves further out.", "the lantern on its stick"),
  "diwali": ("little girl in an orange-and-gold festive outfit holding a small clay oil light", "She holds the little light forward; its flame flickers and grows brighter, a few tiny golden sparkles rise from it and fade away; she does a little twirl that swirls her skirt and gives a big toothy grin.", "the sparkles at their highest point"),
  "pumpkin": ("little friendly jack-o'-lantern pumpkin", "It holds the candy bucket up, shakes it so the sweets rattle, its carved smile glows brighter, it does a little hop and gives a big toothy grin.", "its stem and leaf at the top of the hop"),
- "lantern": ("little girl with a glowing sun-shaped paper lantern", "She walks on the spot, swinging the lantern gently in time as if singing, the lantern glowing warmly; she lifts it high, gives it a little twirl and gives a big toothy grin.", "the lantern at its highest point"),
+ "lantern": ("little girl with a glowing sun-shaped paper lantern", "She walks on the spot as if singing, holding the lantern stick in her right hand; the lantern bobs gently up and down on the same side of her body, glowing warmly, and never swings across her or further out to the side. She lifts it a little higher and gives a big toothy grin.", "the lantern the whole time (it stays on her right side, well inside the frame)"),
  "turkey": ("little turkey with a big fan of tail feathers", "Its tail fan is already fully spread and stays exactly that size: it gives it a proud little shake, bobs its head, waves a wing and gives a big toothy grin. It stays on the spot, no steps to the sides.", "the whole tail fan, which never gets wider"),
  "sinterklaas": ("kindly old man in a red mitre and cape with a white beard", "He taps his tall staff on the floor once, strokes his long white beard with a twinkle in his eye, holds the gingerbread out toward the camera and gives a big warm toothy smile.", "the top of his mitre and staff"),
  "dreidel": ("little spinning-top character", "It spins round on its tip twice, wobbles playfully, catches its balance with its arms out wide, and gives a big toothy grin.", "its handle and tip the whole time"),
@@ -323,14 +323,12 @@ ship = {"goat":"2 Feb (1.4)","liondancer":"2 Feb (1.4)","carnival":"2 Feb (1.4)"
         "santa":"10 Dec","reindeer":"10 Dec","firework":"17 Dec"}
 # Still and video both made (art/stills and art/videos, which git ignores): left out of the md.
 DONE = ["santa", "reindeer", "firework", "threekings", "goat", "liondancer", "fanous", "eid", "irishdancer",
-        "goldfish", "easterbell", "easterbunny", "dreidel", "carnival", "holi", "frog", "koinobori", "mooncake", "bee"]
+        "goldfish", "easterbell", "easterbunny", "dreidel", "carnival", "holi", "frog", "koinobori", "mooncake", "bee", "diwali", "pumpkin", "muertos", "turkey", "sinterklaas", "piet", "earthmonkey"]
 # Still done, video not yet: these show their video prompt.
 # Still done, video not yet, most urgent first (the next time it comes round after 18 Dec 2026):
 # these get their video prompt in a section at the top.
-STILL_ONLY = [("diwali", "Fri 29 Oct 2027 (window from 15 Oct)"), ("pumpkin", "Sun 31 Oct 2027 (window from 15 Oct)"),
-              ("muertos", "Mon 1 Nov 2027 (window from 18 Oct)"), ("lantern", "Thu 11 Nov 2027 (window from 28 Oct)"),
-              ("turkey", "Thu 25 Nov 2027 (window from 8 Nov)"), ("sinterklaas", "Sun 5 Dec 2027 (window from 8 Nov)"),
-              ("piet", "Sun 5 Dec 2027 (window from 8 Nov)"), ("earthmonkey", "Wed 26 Jan 2028 (window from 12 Jan)")]
+STILL_ONLY = [("lantern", "Thu 11 Nov 2027 (window from 28 Oct). Video redo: the first clip swung the lantern across her body and out of the frame"),
+              ]
 STILL_KEYS = [k for k, _ in STILL_ONLY]
 def still_done(key):
     return f"\n\nStill done: `art/stills/{key}.jpg`; its video prompt is at the top." if key in STILL_KEYS else ""
