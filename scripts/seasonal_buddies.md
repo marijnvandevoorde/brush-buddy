@@ -30,13 +30,14 @@ table. Pink still never appears (the house rule, and it would key out).
 **Gender balance** of this set: 7 girls, 3 boys, 2 men (Santa, Sinterklaas),
 14 neither.
 
-**Done** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): Santa (`santa`), Reindeer (`reindeer`), Firework (`firework`), Three Kings kid (`threekings`), Fire Goat kid (`goat`), Lion dance kid (`liondancer`), Ramadan lantern (`fanous`), Eid kid (`eid`), Irish dancer (`irishdancer`), Nowruz goldfish (`goldfish`), Holi kid (`holi`), Easter bell (`easterbell`), Easter bunny (`easterbunny`), Dreidel (`dreidel`).
+**Done** (still and video in `art/`, prompts kept in `gen_seasonal_buddies.py`): Santa (`santa`), Reindeer (`reindeer`), Firework (`firework`), Three Kings kid (`threekings`), Fire Goat kid (`goat`), Lion dance kid (`liondancer`), Ramadan lantern (`fanous`), Eid kid (`eid`), Irish dancer (`irishdancer`), Nowruz goldfish (`goldfish`), Easter bell (`easterbell`), Easter bunny (`easterbunny`), Dreidel (`dreidel`).
 
 ## Still to make
 
 | Date 2027 | Celebration | Buddy | Gender | Ship by |
 |---|---|---|---|---|
 | Sun 7 to Tue 9 Feb | Carnival | Carnival kid (`carnival`) | girl | 2 Feb (1.4) |
+| Mon 22 / Tue 23 Mar (sources differ by a day) | Holi, festival of colours | Holi kid (`holi`) | girl | 8 Mar |
 | Wed 5 May | Kodomo no Hi, Children's Day | Carp streamer (`koinobori`) | neither | 21 Apr |
 | Wed 15 Sep | Mid-Autumn Festival | Mooncake (`mooncake`) | neither | 1 Sep |
 | Fri 29 Oct | Diwali, festival of lights | Diwali kid (`diwali`) | girl | 15 Oct |
@@ -64,6 +65,20 @@ Still:
 
 ```
 Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little carnival girl in a harlequin costume mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Curly brown hair in two puffs. A harlequin costume of big diamonds in yellow, sky blue, orange and red, a ruffled white collar, a small jester hat with three bells, and a simple sky-blue eye mask pushed up on her forehead so her eyes are fully visible. Little paper confetti dots in yellow, blue and orange float around her. Pose: jumping with joy, one arm flung up tossing a handful of confetti, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY yellow, sky blue, orange, red, white and brown. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
+```
+
+## March
+
+### Mon 22 / Tue 23 Mar (sources differ by a day): Holi kid (`holi`, girl)
+
+**Holi, festival of colours.** Hindu families, India, Nepal and the diaspora.
+
+Redo (Dec 2026): the first one was on magenta, and its see-through powder cloud mixed with the background into a pink haze no key removes. Now on green, with no green powder, and the thrown powder in yellow and orange only (the keyer cleans green out of warm colours, not out of blue).
+
+Still:
+
+```
+Generate an image. Use the two attached characters (a tooth fairy and a boy superhero) ONLY as a style reference: match exactly their 3D Pixar chibi style, rendering, materials, lighting and softness. Do NOT copy their gender, faces, hair, outfits, poses or colours. Create a new, completely original character: a cute little girl celebrating Holi mascot for a children's toothbrushing app (audience 6-9). GENDER: clearly a little girl. No makeup, no blush. Chibi proportions: big round head, big sparkly eyes, a big happy smile with shiny white teeth. Black hair in a long plait. A plain white kurta and trousers playfully splashed with patches of bright yellow, orange, red and sky-blue colour powder. Her hand is dusted yellow. NO green powder anywhere. Pose: laughing, tossing a small handful of yellow and orange powder up into the air with one hand, the powder as a few small, dense, opaque puffs and specks (no big see-through cloud), holding a small brass water squirter in the other, body three-quarter toward the viewer, looking at the camera. Colour palette for the character: ONLY white, yellow, orange, red, sky blue, brass gold and black. Absolutely no pink, magenta, rose, purple or lavender anywhere on the character, and no blush. Ignore the colours of the reference images. No letters, numbers or writing anywhere. Full body visible, centered, with generous empty margin all around, especially above the head and to the sides (the character moves in an animation later). Portrait 9:16. Solid flat chroma-green #00FF00 background, no gradient, no ground shadow, no scenery, no text. Nothing on the character is green, and no green reflections or green rim light on the character. Keep the bottom-right corner empty.
 ```
 
 ## May

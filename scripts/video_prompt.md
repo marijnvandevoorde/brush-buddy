@@ -19,7 +19,7 @@ Balance: 13 girls / 14 boys / 26 neither.
 ## Making a new buddy
 
 1. Still in Gemini. Attach `art/stills/ref-fairy.png` and `art/stills/ref-boy-super.png` as style reference (with the fairy alone everything came out girly). Spell out the gender (or that it has none) and the colours: without "no pink" every mascot gets pink accents. Solid #00FF00 background, nothing green on the character. Save it as `art/stills/<name>.jpg`.
-2. Video in Flow: image-to-video with that still as first AND last frame (without the last frame the clip ends in another pose and jumps when it loops; the rainbow and star were saved by cross-fading the end into the start after keying). The whole body stays in frame the whole time. Save it as `art/videos/<name>.mp4`.
+2. Video in Flow: image-to-video with that still as first AND last frame (without the last frame the clip ends in another pose and jumps when it loops; if it ends in another pose anyway, cross-fade it after keying: `scripts/loop-hero-clip.sh <name>`). The whole body stays in frame the whole time. Save it as `art/videos/<name>.mp4`.
 3. Key and process, from the repo root:
    - `scripts/key-hero-clip.sh art/videos/<name>.mp4 <name> 0 4.0 2.2` (the Flow clips are 4 s and loop back to the first frame, so the whole clip at 2.2x gives the usual 1.8 s; add `all` for a mascot that picks up green reflections) -> `heroes/<name>.webm`
    - `scripts/make-hero-clips.sh heroes/<name>.webm` -> the HEVC copy for WebKit
@@ -28,4 +28,4 @@ Balance: 13 girls / 14 boys / 26 neither.
    - `manifests/<name>.webmanifest` (copy another, change the icon names)
    - add the buddy to HEROES in `app.js` (plus its name in all five languages), `sw.js` and `scripts/sync-web-assets.sh`, and bump `CACHE` in `sw.js`.
    - a seasonal buddy also gets its window in `seasons.js` (otherwise it shows all year); the calendar and prompts are in `scripts/seasonal_buddies.md`.
-4. A buddy that is green itself goes on magenta #FF00FF instead (still and video), keyed with `KEY=magenta scripts/key-hero-clip.sh ...`.
+4. A buddy that is green itself goes on magenta #FF00FF instead (still and video), keyed with `KEY=magenta scripts/key-hero-clip.sh ...`. Nothing see-through on magenta (powder clouds, smoke, mist): it mixes with the background into a pink haze that no key removes.

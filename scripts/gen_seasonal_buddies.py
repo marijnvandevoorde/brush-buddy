@@ -81,11 +81,11 @@ B = [
    "orange, gold, white, sky blue and clear glass")),
  ("March", "Mon 22 / Tue 23 Mar (sources differ by a day)", "Holi, festival of colours", "Hindu families, India, Nepal and the diaspora",
   "holi", "Holi kid", "girl",
-  "Made on magenta so the green powder can stay. Pink stays out (the house rule, and it would key out against magenta).",
+  "Redo (Dec 2026): the first one was on magenta, and its see-through powder cloud mixed with the background into a pink haze no key removes. Now on green, with no green powder, and the thrown powder in yellow and orange only (the keyer cleans green out of warm colours, not out of blue).",
   ("a cute little girl celebrating Holi", "girl",
-   "Black hair in a long plait. A plain white kurta and trousers playfully splashed with patches of bright yellow, orange, green and sky-blue colour powder, little puffs of the same coloured powder floating around her.",
-   "laughing, throwing a handful of yellow and green powder up into the air with one hand, holding a small brass water squirter in the other, body three-quarter toward the viewer, looking at the camera.",
-   "white, yellow, orange, green, sky blue, brass gold and black", "", "magenta")),
+   "Black hair in a long plait. A plain white kurta and trousers playfully splashed with patches of bright yellow, orange, red and sky-blue colour powder. Her hand is dusted yellow.",
+   "laughing, tossing a small handful of yellow and orange powder up into the air with one hand, the powder as a few small, dense, opaque puffs and specks (no big see-through cloud), holding a small brass water squirter in the other, body three-quarter toward the viewer, looking at the camera.",
+   "white, yellow, orange, red, sky blue, brass gold and black", "NO green powder anywhere. ")),
  ("March", "Sun 28 Mar", "Easter (Orthodox Easter Sun 2 May)", "Christian families; in Belgium and France the bells bring the eggs",
   "easterbell", "Easter bell", "neither",
   "Belgian: the church bells fly to Rome and drop the eggs in the garden on the way back. The Easter bunny is the other choice for Easter.",
@@ -249,7 +249,7 @@ VIDEO = {
  "eid": ("little boy in a festive white tunic", "He opens the small gold box, takes out one sweet and pops it in his mouth, his cheeks puff up happily, then he holds the box out toward the camera to share and gives a big toothy grin.", "the box held out"),
  "irishdancer": ("little Irish dancer girl", "With her arms held still by her sides, she does a quick, bouncy step dance: two kicks, a little hop and a toe tap, her curls bouncing; then she lands neatly and gives a big toothy grin.", "her feet at the top of each kick and hop"),
  "goldfish": ("little goldfish in a round water bubble", "It swims a happy loop-the-loop inside its bubble, blows three little bubbles that float up and pop, waves a fin and gives a big toothy grin.", "the whole round bubble"),
- "holi": ("little girl splashed with coloured powder", "She throws the handful of yellow and green powder up into the air; it bursts into a soft cloud that drifts and fades away; she giggles, gives a little squirt of clear water from the squirter, and gives a big toothy grin.", "the powder cloud at its highest point"),
+ "holi": ("little girl splashed with coloured powder", "She tosses the handful of yellow and orange powder up into the air; it pops into a few small, dense, opaque puffs and specks that fall and vanish quickly, with no see-through haze lingering in the air; she giggles, gives a little squirt of clear water from the squirter, and gives a big toothy grin.", "the powder cloud at its highest point"),
  "easterbunny": ("caramel Easter bunny with a basket of painted eggs on its back", "It adds a last dot of paint to the egg with its paintbrush, holds the egg up to admire it, does two bouncy hops so the eggs in its basket bob, and gives a big toothy grin with its two big front teeth.", "its ears at the top of each hop and the basket on its back"),
  "easterbell": ("little flying golden bell with white wings", "It flaps its wings and flies a small figure-eight, swings from side to side like a ringing bell with a happy ding-dong wobble, drops one egg that it catches again in the basket, and gives a big toothy grin.", "its wings and the basket the whole time"),
  "koinobori": ("little fabric carp streamer fish", "It ripples and swishes in an invisible breeze from head to tail like a windsock, does one happy twirl in the air, waves a fin and gives a big toothy grin.", "its whole flowing tail"),
@@ -314,9 +314,9 @@ ship = {"goat":"2 Feb (1.4)","liondancer":"2 Feb (1.4)","carnival":"2 Feb (1.4)"
         "santa":"10 Dec","reindeer":"10 Dec","firework":"17 Dec"}
 # Still and video both made (art/stills and art/videos, which git ignores): left out of the md.
 DONE = ["santa", "reindeer", "firework", "threekings", "goat", "liondancer", "fanous", "eid", "irishdancer",
-        "goldfish", "holi", "easterbell", "easterbunny", "dreidel"]
+        "goldfish", "easterbell", "easterbunny", "dreidel"]
 # Still done, video not yet: these show their video prompt.
-STILL_ONLY = []
+STILL_ONLY = []  # holi: redo both, on green
 def still_done(key):
     if key not in STILL_ONLY: return ""
     g, bg = ALL[key][6], ALL[key][8][-1]
