@@ -71,7 +71,7 @@ const I18N = {
     buddyOf: (n) => "Buddy: " + n,
     change: "Change", isNew: "NEW", pickBuddy: "Pick your buddy", iconHead: "App icon", pickIcon: "Pick the app icon", iconSub: "On your home screen", iconOf: (n) => "App icon: " + n, back: "Back", buddyCount: (n) => `${n} buddies to pick from`, all: "All", groups: { people: "People", animals: "Animals", magic: "Magic" },
     themes: { candy: "Candy", rosewater: "Rosewater", "peach-blossom": "Peach", rocket: "Rocket", dino: "Dino", ocean: "Ocean", sunshine: "Sunshine", "mint-coral": "Mint", bright: "Bright" },
-    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn", astronaut: "Astronaut", pirate: "Pirate", puppy: "Puppy", ninja: "Ninja", princess: "Princess", robot: "Robot", panda: "Panda", dinosaur: "Dinosaur", dolphin: "Dolphin", wizard: "Wizard", knight: "Knight", dragon: "Dragon", kitten: "Kitten", lion: "Lion Cub", mermaid: "Mermaid", soccer: "Soccer Player", skateboarder: "Skater", penguin: "Penguin", planet: "Planet", monkey: "Monkey", capybara: "Capybara", firefighter: "Firefighter", police: "Police Officer", cowboy: "Cowboy", builder: "Builder", chef: "Chef", explorer: "Explorer", axolotl: "Axolotl", ghost: "Ghost", ballerina: "Ballerina", racer: "Racer", nurse: "Nurse", doctor: "Doctor", zookeeper: "Zookeeper", bunny: "Bunny", fox: "Fox", koala: "Koala", sloth: "Sloth", owl: "Owl", bear: "Bear Cub", elephant: "Elephant", giraffe: "Giraffe", yeti: "Yeti", phoenix: "Phoenix", rainbow: "Rainbow Cloud", star: "Star", genie: "Genie" },
+    heroes: { fairy: "Fairy", "girl-dentist": "Girl Dentist", "boy-dentist": "Boy Dentist", "girl-super": "Girl Hero", "boy-super": "Boy Hero", unicorn: "Unicorn", astronaut: "Astronaut", pirate: "Pirate", puppy: "Puppy", ninja: "Ninja", princess: "Princess", robot: "Robot", panda: "Panda", dinosaur: "Dinosaur", dolphin: "Dolphin", wizard: "Wizard", knight: "Knight", dragon: "Dragon", kitten: "Kitten", lion: "Lion Cub", mermaid: "Mermaid", soccer: "Soccer Player", skateboarder: "Skater", penguin: "Penguin", planet: "Planet", monkey: "Monkey", capybara: "Capybara", firefighter: "Firefighter", police: "Police Officer", cowboy: "Cowboy", builder: "Builder", chef: "Chef", explorer: "Explorer", axolotl: "Axolotl", ghost: "Ghost", ballerina: "Ballerina", racer: "Racer", nurse: "Nurse", doctor: "Doctor", zookeeper: "Zookeeper", bunny: "Bunny", fox: "Fox", koala: "Koala", sloth: "Sloth", owl: "Owl", bear: "Bear Cub", elephant: "Elephant", giraffe: "Giraffe", yeti: "Yeti", phoenix: "Phoenix", rainbow: "Rainbow Cloud", star: "Star", genie: "Genie", santa: "Santa", reindeer: "Reindeer", firework: "Firework", threekings: "Three Kings", goat: "Lucky Goat", liondancer: "Lion Dancer", fanous: "Lantern", eid: "Eid", irishdancer: "Irish Dancer", goldfish: "Goldfish", easterbell: "Easter Bell", easterbunny: "Easter Bunny", dreidel: "Dreidel", carnival: "Carnival", holi: "Holi", frog: "Frog", koinobori: "Carp Streamer", mooncake: "Mooncake", bee: "Honey Bee", diwali: "Diwali", pumpkin: "Pumpkin", muertos: "Día de Muertos", turkey: "Turkey", sinterklaas: "Sinterklaas", piet: "Piet", earthmonkey: "Lucky Monkey" },
     // streak pill (used by streaks.js)
     oneDay: "1 day",
     nDays: (n) => `${n} days`,
@@ -123,7 +123,7 @@ const I18N = {
     buddyOf: (n) => "Maatje: " + n,
     change: "Wijzig", isNew: "NIEUW", pickBuddy: "Kies je maatje", iconHead: "App-icoon", pickIcon: "Kies het app-icoon", iconSub: "Op je beginscherm", iconOf: (n) => "App-icoon: " + n, back: "Terug", buddyCount: (n) => `${n} maatjes om uit te kiezen`, all: "Alle", groups: { people: "Mensen", animals: "Dieren", magic: "Magie" },
     themes: { candy: "Snoep", rosewater: "Rozenwater", "peach-blossom": "Perzik", rocket: "Raket", dino: "Dino", ocean: "Oceaan", sunshine: "Zonneschijn", "mint-coral": "Munt", bright: "Helder" },
-    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn", astronaut: "Astronaut", pirate: "Piraat", puppy: "Puppy", ninja: "Ninja", princess: "Prinses", robot: "Robot", panda: "Panda", dinosaur: "Dino", dolphin: "Dolfijn", wizard: "Tovenaar", knight: "Ridder", dragon: "Draak", kitten: "Kitten", lion: "Leeuwtje", mermaid: "Zeemeermin", soccer: "Voetballer", skateboarder: "Skater", penguin: "Pinguïn", planet: "Planeet", monkey: "Aapje", capybara: "Capibara", firefighter: "Brandweerman", police: "Politieagente", cowboy: "Cowboy", builder: "Bouwvakker", chef: "Kok", explorer: "Ontdekkingsreizigster", axolotl: "Axolotl", ghost: "Spookje", ballerina: "Ballerina", racer: "Coureur", nurse: "Verpleger", doctor: "Dokter", zookeeper: "Dierenverzorger", bunny: "Konijntje", fox: "Vosje", koala: "Koala", sloth: "Luiaard", owl: "Uil", bear: "Beertje", elephant: "Olifantje", giraffe: "Giraf", yeti: "Yeti", phoenix: "Feniks", rainbow: "Regenboogwolkje", star: "Sterretje", genie: "Wensgeest" },
+    heroes: { fairy: "Fee", "girl-dentist": "Tandarts (meisje)", "boy-dentist": "Tandarts (jongen)", "girl-super": "Held (meisje)", "boy-super": "Held (jongen)", unicorn: "Eenhoorn", astronaut: "Astronaut", pirate: "Piraat", puppy: "Puppy", ninja: "Ninja", princess: "Prinses", robot: "Robot", panda: "Panda", dinosaur: "Dino", dolphin: "Dolfijn", wizard: "Tovenaar", knight: "Ridder", dragon: "Draak", kitten: "Kitten", lion: "Leeuwtje", mermaid: "Zeemeermin", soccer: "Voetballer", skateboarder: "Skater", penguin: "Pinguïn", planet: "Planeet", monkey: "Aapje", capybara: "Capibara", firefighter: "Brandweerman", police: "Politieagente", cowboy: "Cowboy", builder: "Bouwvakker", chef: "Kok", explorer: "Ontdekkingsreizigster", axolotl: "Axolotl", ghost: "Spookje", ballerina: "Ballerina", racer: "Coureur", nurse: "Verpleger", doctor: "Dokter", zookeeper: "Dierenverzorger", bunny: "Konijntje", fox: "Vosje", koala: "Koala", sloth: "Luiaard", owl: "Uil", bear: "Beertje", elephant: "Olifantje", giraffe: "Giraf", yeti: "Yeti", phoenix: "Feniks", rainbow: "Regenboogwolkje", star: "Sterretje", genie: "Wensgeest", santa: "Kerstman", reindeer: "Rendier", firework: "Vuurpijl", threekings: "Driekoningen", goat: "Geluksgeitje", liondancer: "Leeuwendanser", fanous: "Lantaarn", eid: "Suikerfeest", irishdancer: "Ierse danseres", goldfish: "Goudvisje", easterbell: "Paasklok", easterbunny: "Paashaas", dreidel: "Dreidel", carnival: "Carnaval", holi: "Holi", frog: "Kikker", koinobori: "Karpervlag", mooncake: "Maancake", bee: "Honingbij", diwali: "Diwali", pumpkin: "Pompoen", muertos: "Día de Muertos", turkey: "Kalkoen", sinterklaas: "Sinterklaas", piet: "Piet", earthmonkey: "Geluksaapje" },
     oneDay: "1 dag",
     nDays: (n) => `${n} dagen`,
     todayDone: "✓ vandaag",
@@ -174,7 +174,7 @@ const I18N = {
     buddyOf: (n) => "Copain : " + n,
     change: "Changer", isNew: "NOUVEAU", pickBuddy: "Choisis ton copain", iconHead: "Icône de l'app", pickIcon: "Choisis l'icône de l'app", iconSub: "Sur l'écran d'accueil", iconOf: (n) => "Icône de l'app : " + n, back: "Retour", buddyCount: (n) => `${n} copains au choix`, all: "Tous", groups: { people: "Personnages", animals: "Animaux", magic: "Magie" },
     themes: { candy: "Bonbon", rosewater: "Eau de rose", "peach-blossom": "Pêche", rocket: "Fusée", dino: "Dino", ocean: "Océan", sunshine: "Soleil", "mint-coral": "Menthe", bright: "Éclatant" },
-    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne", astronaut: "Astronaute", pirate: "Pirate", puppy: "Chiot", ninja: "Ninja", princess: "Princesse", robot: "Robot", panda: "Panda", dinosaur: "Dinosaure", dolphin: "Dauphin", wizard: "Magicien", knight: "Chevalier", dragon: "Dragon", kitten: "Chaton", lion: "Lionceau", mermaid: "Sirène", soccer: "Footballeur", skateboarder: "Skateuse", penguin: "Pingouin", planet: "Planète", monkey: "Singe", capybara: "Capybara", firefighter: "Pompier", police: "Policière", cowboy: "Cow-boy", builder: "Constructeur", chef: "Cheffe", explorer: "Exploratrice", axolotl: "Axolotl", ghost: "Fantôme", ballerina: "Ballerine", racer: "Pilote", nurse: "Infirmier", doctor: "Docteure", zookeeper: "Soigneur", bunny: "Lapin", fox: "Renard", koala: "Koala", sloth: "Paresseux", owl: "Hibou", bear: "Ourson", elephant: "Éléphant", giraffe: "Girafe", yeti: "Yéti", phoenix: "Phénix", rainbow: "Nuage arc-en-ciel", star: "Étoile", genie: "Génie" },
+    heroes: { fairy: "Fée", "girl-dentist": "Dentiste (fille)", "boy-dentist": "Dentiste (garçon)", "girl-super": "Héroïne", "boy-super": "Héros", unicorn: "Licorne", astronaut: "Astronaute", pirate: "Pirate", puppy: "Chiot", ninja: "Ninja", princess: "Princesse", robot: "Robot", panda: "Panda", dinosaur: "Dinosaure", dolphin: "Dauphin", wizard: "Magicien", knight: "Chevalier", dragon: "Dragon", kitten: "Chaton", lion: "Lionceau", mermaid: "Sirène", soccer: "Footballeur", skateboarder: "Skateuse", penguin: "Pingouin", planet: "Planète", monkey: "Singe", capybara: "Capybara", firefighter: "Pompier", police: "Policière", cowboy: "Cow-boy", builder: "Constructeur", chef: "Cheffe", explorer: "Exploratrice", axolotl: "Axolotl", ghost: "Fantôme", ballerina: "Ballerine", racer: "Pilote", nurse: "Infirmier", doctor: "Docteure", zookeeper: "Soigneur", bunny: "Lapin", fox: "Renard", koala: "Koala", sloth: "Paresseux", owl: "Hibou", bear: "Ourson", elephant: "Éléphant", giraffe: "Girafe", yeti: "Yéti", phoenix: "Phénix", rainbow: "Nuage arc-en-ciel", star: "Étoile", genie: "Génie", santa: "Père Noël", reindeer: "Renne", firework: "Feu d'artifice", threekings: "Roi mage", goat: "Chevreau", liondancer: "Danseur lion", fanous: "Lanterne", eid: "Aïd", irishdancer: "Danseuse irlandaise", goldfish: "Poisson rouge", easterbell: "Cloche de Pâques", easterbunny: "Lapin de Pâques", dreidel: "Toupie", carnival: "Carnaval", holi: "Holi", frog: "Grenouille", koinobori: "Carpe volante", mooncake: "Gâteau de lune", bee: "Abeille", diwali: "Diwali", pumpkin: "Citrouille", muertos: "Día de Muertos", turkey: "Dindon", sinterklaas: "Saint Nicolas", piet: "Piet", earthmonkey: "Petit singe" },
     oneDay: "1 jour",
     nDays: (n) => `${n} jours`,
     todayDone: "✓ aujourd'hui",
@@ -224,7 +224,7 @@ const I18N = {
     buddyOf: (n) => "Amigo: " + n,
     change: "Cambiar", isNew: "NUEVO", pickBuddy: "Elige tu amigo", iconHead: "Icono de la app", pickIcon: "Elige el icono de la app", iconSub: "En tu pantalla de inicio", iconOf: (n) => "Icono de la app: " + n, back: "Atrás", buddyCount: (n) => `${n} amigos para elegir`, all: "Todos", groups: { people: "Personas", animals: "Animales", magic: "Magia" },
     themes: { candy: "Caramelo", rosewater: "Agua de rosas", "peach-blossom": "Melocotón", rocket: "Cohete", dino: "Dino", ocean: "Océano", sunshine: "Sol", "mint-coral": "Menta", bright: "Brillante" },
-    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio", astronaut: "Astronauta", pirate: "Pirata", puppy: "Perrito", ninja: "Ninja", princess: "Princesa", robot: "Robot", panda: "Panda", dinosaur: "Dinosaurio", dolphin: "Delfín", wizard: "Mago", knight: "Caballero", dragon: "Dragón", kitten: "Gatito", lion: "Leoncito", mermaid: "Sirena", soccer: "Futbolista", skateboarder: "Skater", penguin: "Pingüino", planet: "Planeta", monkey: "Monito", capybara: "Capibara", firefighter: "Bombero", police: "Policía", cowboy: "Vaquero", builder: "Albañil", chef: "Cocinera", explorer: "Exploradora", axolotl: "Ajolote", ghost: "Fantasma", ballerina: "Bailarina", racer: "Piloto", nurse: "Enfermero", doctor: "Doctora", zookeeper: "Cuidador", bunny: "Conejito", fox: "Zorro", koala: "Koala", sloth: "Perezoso", owl: "Búho", bear: "Osito", elephant: "Elefante", giraffe: "Jirafa", yeti: "Yeti", phoenix: "Fénix", rainbow: "Nube arcoíris", star: "Estrella", genie: "Genio" },
+    heroes: { fairy: "Hada", "girl-dentist": "Dentista (niña)", "boy-dentist": "Dentista (niño)", "girl-super": "Heroína", "boy-super": "Héroe", unicorn: "Unicornio", astronaut: "Astronauta", pirate: "Pirata", puppy: "Perrito", ninja: "Ninja", princess: "Princesa", robot: "Robot", panda: "Panda", dinosaur: "Dinosaurio", dolphin: "Delfín", wizard: "Mago", knight: "Caballero", dragon: "Dragón", kitten: "Gatito", lion: "Leoncito", mermaid: "Sirena", soccer: "Futbolista", skateboarder: "Skater", penguin: "Pingüino", planet: "Planeta", monkey: "Monito", capybara: "Capibara", firefighter: "Bombero", police: "Policía", cowboy: "Vaquero", builder: "Albañil", chef: "Cocinera", explorer: "Exploradora", axolotl: "Ajolote", ghost: "Fantasma", ballerina: "Bailarina", racer: "Piloto", nurse: "Enfermero", doctor: "Doctora", zookeeper: "Cuidador", bunny: "Conejito", fox: "Zorro", koala: "Koala", sloth: "Perezoso", owl: "Búho", bear: "Osito", elephant: "Elefante", giraffe: "Jirafa", yeti: "Yeti", phoenix: "Fénix", rainbow: "Nube arcoíris", star: "Estrella", genie: "Genio", santa: "Papá Noel", reindeer: "Reno", firework: "Fuego artificial", threekings: "Rey Mago", goat: "Cabrita", liondancer: "Danza del león", fanous: "Farolillo", eid: "Eid", irishdancer: "Bailarina irlandesa", goldfish: "Pececito", easterbell: "Campana de Pascua", easterbunny: "Conejo de Pascua", dreidel: "Peonza", carnival: "Carnaval", holi: "Holi", frog: "Rana", koinobori: "Carpa voladora", mooncake: "Pastel de luna", bee: "Abejita", diwali: "Diwali", pumpkin: "Calabaza", muertos: "Día de Muertos", turkey: "Pavo", sinterklaas: "San Nicolás", piet: "Piet", earthmonkey: "Monito de la suerte" },
     oneDay: "1 día",
     nDays: (n) => `${n} días`,
     todayDone: "✓ hoy",
@@ -275,7 +275,7 @@ const I18N = {
     buddyOf: (n) => "Freund: " + n,
     change: "Ändern", isNew: "NEU", pickBuddy: "Wähl deinen Freund", iconHead: "App-Symbol", pickIcon: "Wähl das App-Symbol", iconSub: "Auf deinem Startbildschirm", iconOf: (n) => "App-Symbol: " + n, back: "Zurück", buddyCount: (n) => `${n} Freunde zur Auswahl`, all: "Alle", groups: { people: "Menschen", animals: "Tiere", magic: "Zauber" },
     themes: { candy: "Bonbon", rosewater: "Rosenwasser", "peach-blossom": "Pfirsich", rocket: "Rakete", dino: "Dino", ocean: "Ozean", sunshine: "Sonnenschein", "mint-coral": "Minze", bright: "Knallbunt" },
-    heroes: { fairy: "Fee", "girl-dentist": "Zahnärztin", "boy-dentist": "Zahnarzt", "girl-super": "Heldin", "boy-super": "Held", unicorn: "Einhorn", astronaut: "Astronautin", pirate: "Pirat", puppy: "Hündchen", ninja: "Ninja", princess: "Prinzessin", robot: "Roboter", panda: "Panda", dinosaur: "Dinosaurier", dolphin: "Delfin", wizard: "Zauberer", knight: "Ritter", dragon: "Drache", kitten: "Kätzchen", lion: "Löwenbaby", mermaid: "Meerjungfrau", soccer: "Fußballer", skateboarder: "Skaterin", penguin: "Pinguin", planet: "Planet", monkey: "Äffchen", capybara: "Wasserschwein", firefighter: "Feuerwehrmann", police: "Polizistin", cowboy: "Cowboy", builder: "Bauarbeiter", chef: "Köchin", explorer: "Entdeckerin", axolotl: "Axolotl", ghost: "Gespenst", ballerina: "Ballerina", racer: "Rennfahrer", nurse: "Krankenpfleger", doctor: "Ärztin", zookeeper: "Tierpfleger", bunny: "Häschen", fox: "Fuchs", koala: "Koala", sloth: "Faultier", owl: "Eule", bear: "Bärchen", elephant: "Elefant", giraffe: "Giraffe", yeti: "Yeti", phoenix: "Phönix", rainbow: "Regenbogenwolke", star: "Sternchen", genie: "Wunschgeist" },
+    heroes: { fairy: "Fee", "girl-dentist": "Zahnärztin", "boy-dentist": "Zahnarzt", "girl-super": "Heldin", "boy-super": "Held", unicorn: "Einhorn", astronaut: "Astronautin", pirate: "Pirat", puppy: "Hündchen", ninja: "Ninja", princess: "Prinzessin", robot: "Roboter", panda: "Panda", dinosaur: "Dinosaurier", dolphin: "Delfin", wizard: "Zauberer", knight: "Ritter", dragon: "Drache", kitten: "Kätzchen", lion: "Löwenbaby", mermaid: "Meerjungfrau", soccer: "Fußballer", skateboarder: "Skaterin", penguin: "Pinguin", planet: "Planet", monkey: "Äffchen", capybara: "Wasserschwein", firefighter: "Feuerwehrmann", police: "Polizistin", cowboy: "Cowboy", builder: "Bauarbeiter", chef: "Köchin", explorer: "Entdeckerin", axolotl: "Axolotl", ghost: "Gespenst", ballerina: "Ballerina", racer: "Rennfahrer", nurse: "Krankenpfleger", doctor: "Ärztin", zookeeper: "Tierpfleger", bunny: "Häschen", fox: "Fuchs", koala: "Koala", sloth: "Faultier", owl: "Eule", bear: "Bärchen", elephant: "Elefant", giraffe: "Giraffe", yeti: "Yeti", phoenix: "Phönix", rainbow: "Regenbogenwolke", star: "Sternchen", genie: "Wunschgeist", santa: "Weihnachtsmann", reindeer: "Rentier", firework: "Feuerwerk", threekings: "Sternsinger", goat: "Glückszicklein", liondancer: "Löwentänzer", fanous: "Laterne", eid: "Zuckerfest", irishdancer: "Irische Tänzerin", goldfish: "Goldfisch", easterbell: "Osterglocke", easterbunny: "Osterhase", dreidel: "Dreidel", carnival: "Karneval", holi: "Holi", frog: "Frosch", koinobori: "Karpfenfahne", mooncake: "Mondkuchen", bee: "Honigbiene", diwali: "Diwali", pumpkin: "Kürbis", muertos: "Día de Muertos", turkey: "Truthahn", sinterklaas: "Nikolaus", piet: "Piet", earthmonkey: "Glücksäffchen" },
     oneDay: "1 Tag",
     nDays: (n) => `${n} Tage`,
     todayDone: "✓ heute",
@@ -1052,6 +1052,33 @@ const HEROES = [
   { key: "rainbow",      label: "Rainbow Cloud", group: "magic" },
   { key: "star",         label: "Star",         group: "magic" },
   { key: "genie",        label: "Genie",        group: "magic" },
+  // seasonal: shown only around their celebration (seasons.js)
+  { key: "santa", label: "Santa", group: "people" },
+  { key: "reindeer", label: "Reindeer", group: "animals" },
+  { key: "firework", label: "Firework", group: "magic" },
+  { key: "threekings", label: "Three Kings", group: "people" },
+  { key: "goat", label: "Lucky Goat", group: "animals" },
+  { key: "liondancer", label: "Lion Dancer", group: "people" },
+  { key: "fanous", label: "Lantern", group: "magic" },
+  { key: "eid", label: "Eid", group: "people" },
+  { key: "irishdancer", label: "Irish Dancer", group: "people" },
+  { key: "goldfish", label: "Goldfish", group: "animals" },
+  { key: "easterbell", label: "Easter Bell", group: "magic" },
+  { key: "easterbunny", label: "Easter Bunny", group: "animals" },
+  { key: "dreidel", label: "Dreidel", group: "magic" },
+  { key: "carnival", label: "Carnival", group: "people" },
+  { key: "holi", label: "Holi", group: "people" },
+  { key: "frog", label: "Frog", group: "animals" },
+  { key: "koinobori", label: "Carp Streamer", group: "magic" },
+  { key: "mooncake", label: "Mooncake", group: "magic" },
+  { key: "bee", label: "Honey Bee", group: "animals" },
+  { key: "diwali", label: "Diwali", group: "people" },
+  { key: "pumpkin", label: "Pumpkin", group: "magic" },
+  { key: "muertos", label: "Día de Muertos", group: "people" },
+  { key: "turkey", label: "Turkey", group: "animals" },
+  { key: "sinterklaas", label: "Sinterklaas", group: "people" },
+  { key: "piet", label: "Piet", group: "people" },
+  { key: "earthmonkey", label: "Lucky Monkey", group: "animals" },
 ];
 // Buddies added in this release get a NEW badge in the picker, for 14 days from
 // the first launch that ships them (a new list restarts the clock).
@@ -1064,7 +1091,13 @@ const newHeroesShown = (() => {
     return Date.now() - saved.since < NEW_DAYS * 864e5;
   } catch (e) { return true; }
 })();
+// A seasonal buddy is NEW the whole time it is in season: it appears then, and a
+// release-based badge would have run out before its window opens.
+const isNewHero = (key) => (window.BrushSeasons && BrushSeasons.isSeasonal(key) ? BrushSeasons.inSeason(key, new Date()) : newHeroesShown && NEW_HEROES.indexOf(key) >= 0);
 let heroFilter = "all";
+// Seasonal buddies show only around their celebration (seasons.js), by the
+// phone's own date; the child's buddy and the app icon always stay in the list.
+const shownHeroes = () => (window.BrushSeasons ? BrushSeasons.shown(HEROES, new Date(), [currentHero(), currentIcon()]) : HEROES);
 
 function currentTheme() { try { return localStorage.getItem("brushBuddy.theme") || "candy"; } catch (e) { return "candy"; } }
 function currentHero() { try { return localStorage.getItem("brushBuddy.hero") || "fairy"; } catch (e) { return "fairy"; } }
@@ -1142,14 +1175,16 @@ function buildBuddyRow() {
   const row = document.getElementById("buddyRow");
   row.setAttribute("aria-label", `${d.buddyOf(heroName(key))}. ${d.change}`);
   row.innerHTML = `<img src="icons/hero-${key}-192.png" alt="" />` +
-    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.buddyCount(HEROES.length)}</small></span>` +
+    `<span class="buddy-row-text"><b>${heroName(key)}</b><small>${d.buddyCount(shownHeroes().length)}</small></span>` +
     `<span class="buddy-row-go">${d.change}<svg width="9" height="14" viewBox="0 0 10 16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
 }
 
 // The iOS app can change its home-screen icon (a separate choice from the buddy;
 // iOS shows its own "icon changed" alert, so it is only ever done on a tap).
 const nativeIcon = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.icon;
-function currentIcon() { try { return localStorage.getItem("brushBuddy.icon") || "girl-dentist"; } catch (e) { return "girl-dentist"; } }
+// Only these have an iOS icon set: each costs ~1.1 MB of download.
+const APP_ICONS = ["girl-dentist", "boy-dentist", "girl-super", "boy-super", "mermaid", "fairy", "pirate", "knight", "unicorn", "dinosaur", "puppy", "kitten", "panda"];
+function currentIcon() { let k; try { k = localStorage.getItem("brushBuddy.icon"); } catch (e) {} return APP_ICONS.indexOf(k) >= 0 ? k : "girl-dentist"; }
 function buildIconRow() {
   if (!nativeIcon) return;
   const key = currentIcon(), d = t();
@@ -1168,10 +1203,11 @@ function buildPicker() {
   const d = t(), icon = pickerMode === "icon", current = icon ? currentIcon() : currentHero();
   document.getElementById("pickerTitle").textContent = icon ? d.pickIcon : d.pickBuddy;
   document.getElementById("pickerBack").setAttribute("aria-label", d.back);
+  const heroes = icon ? HEROES.filter((h) => APP_ICONS.indexOf(h.key) >= 0) : shownHeroes();
   const chips = document.getElementById("pickerChips");
   chips.innerHTML = "";
   ["all"].concat(HERO_GROUPS).forEach((g) => {
-    const n = g === "all" ? HEROES.length : HEROES.filter((h) => h.group === g).length;
+    const n = g === "all" ? heroes.length : heroes.filter((h) => h.group === g).length;
     const b = document.createElement("button");
     b.className = "chip" + (g === heroFilter ? " sel" : "");
     b.setAttribute("aria-pressed", String(g === heroFilter));
@@ -1186,7 +1222,7 @@ function buildPicker() {
     h3.textContent = d.groups[g];
     const grid = document.createElement("div");
     grid.className = "hero-grid";
-    HEROES.filter((h) => h.group === g).forEach((h) => {
+    heroes.filter((h) => h.group === g).forEach((h) => {
       const name = heroName(h.key);
       const b = document.createElement("button");
       b.className = "hero-pick" + (h.key === current ? " sel" : "");
@@ -1195,7 +1231,7 @@ function buildPicker() {
       b.setAttribute("aria-pressed", String(h.key === current));
       b.innerHTML = icon ? `<img class="app-icon" src="icons/app-${h.key}-180.png" alt="" /><span>${name}</span>`
         : `<img src="icons/hero-${h.key}-192.png" alt="" /><span>${name}</span>` +
-        (newHeroesShown && NEW_HEROES.indexOf(h.key) >= 0 ? `<i class="badge-new">${d.isNew}</i>` : "");
+        (isNewHero(h.key) ? `<i class="badge-new">${d.isNew}</i>` : "");
       b.addEventListener("click", () => {
         if (icon) {
           try { localStorage.setItem("brushBuddy.icon", h.key); } catch (e) {}

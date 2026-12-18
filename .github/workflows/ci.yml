@@ -10,6 +10,9 @@ on:
       - '**/*.md'
       - 'docs/**'
   workflow_dispatch:
+  # Monthly, so seasons.test.js can warn in time that the moon-dated buddies run out of dates.
+  schedule:
+    - cron: '0 7 1 * *'
 
 permissions:
   contents: read
@@ -32,6 +35,7 @@ jobs:
       - name: Test web app
         run: |
           node streak-logic.test.js
+          node seasons.test.js
           for f in *.js; do node --check "$f"; done
 
       - uses: actions/setup-java@v6

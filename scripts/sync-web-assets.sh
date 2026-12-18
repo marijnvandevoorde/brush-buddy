@@ -22,9 +22,9 @@ SRC=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 # sw.js is deliberately excluded: the wrappers serve every file from inside the
 # bundle already, so a service worker would only add a second, staler cache.
 # privacy.html is web-only — the stores link to the policy on small-victories.co.
-FILES="index.html styles.css fonts.css app.js streak-logic.js streaks.js manifest.webmanifest"
+FILES="index.html styles.css fonts.css app.js streak-logic.js seasons.js streaks.js manifest.webmanifest"
 DIRS="fonts icons"
-HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin planet monkey capybara firefighter police cowboy builder chef explorer axolotl ghost ballerina racer nurse doctor zookeeper bunny fox koala sloth owl bear elephant giraffe yeti phoenix rainbow star genie"
+HEROES="fairy girl-dentist boy-dentist girl-super boy-super unicorn astronaut pirate puppy ninja princess panda dinosaur dolphin robot wizard knight dragon kitten lion mermaid soccer skateboarder penguin planet monkey capybara firefighter police cowboy builder chef explorer axolotl ghost ballerina racer nurse doctor zookeeper bunny fox koala sloth owl bear elephant giraffe yeti phoenix rainbow star genie santa reindeer firework threekings goat liondancer fanous eid irishdancer goldfish easterbell easterbunny dreidel carnival holi frog koinobori mooncake bee diwali pumpkin muertos turkey sinterklaas piet earthmonkey"
 
 [ -f "$SRC/index.html" ] || { echo "error: no index.html at $SRC" >&2; exit 1; }
 
