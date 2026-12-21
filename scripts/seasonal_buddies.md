@@ -38,7 +38,7 @@ table. Pink still never appears (the house rule, and it would key out).
 **Gender balance** of this set: 7 girls, 3 boys, 2 men (Santa, Sinterklaas),
 14 neither.
 
-## Still done: make the video, most urgent first
+## Still to do: make the video, most urgent first
 
 Ordered by the next time the celebration comes round. The still is `art/stills/<key>.jpg`; in Flow, image-to-video with that still as first AND last frame, then "Making a new buddy" in `video_prompt.md` (and `scripts/loop-hero-clip.sh` if it ends in another pose).
 
