@@ -101,6 +101,16 @@ The iOS app has its own **App icon** picker in Settings: every buddy has an
 `AppIcon-<buddy>` set in `ios/BrushBuddy/Assets.xcassets`, switched with
 `setAlternateIconName` (iOS then shows its own "icon changed" alert).
 
+## Open work
+
+Only open items; delete a line when it's done.
+
+- Picker search: with 79 buddies the picker needs one.
+- St Martin's lantern kid (`lantern`): redo the video before 2027-10-28 (prompt and reason in
+  `scripts/seasonal_buddies.md`, "Still to do").
+- Store listings (`store/appstore`, `store/play`, every language) still lead with "Brushing Timer" and
+  "two minutes". The site page now leads with every tooth getting clean.
+
 ## License
 
 MIT

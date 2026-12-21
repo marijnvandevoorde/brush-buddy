@@ -1,10 +1,6 @@
 # Buddy art: prompts
 
-## Todo
-
-All buddies from the list are in. New ones: write a prompt here and follow "Making a new buddy".
-
-- [ ] Picker search: with this many buddies the picker needs one.
+New buddies: write a prompt here and follow "Making a new buddy". Open work is in the README.
 
 ## Status
 
