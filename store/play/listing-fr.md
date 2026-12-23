@@ -16,7 +16,7 @@ Brush Buddy : brossage guidé
 ## Short description  (max 80 characters)
 
 ```
-Chaque dent, chaque face : un guide de brossage rigolo pour enfants. Sans pub.
+Chaque dent, chaque face : guide et minuteur de brossage pour enfants. Sans pub.
 ```
 
 ## Full description  (max 4000 characters)

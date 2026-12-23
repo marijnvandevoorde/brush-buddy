@@ -108,9 +108,9 @@ Only open items; delete a line when it's done.
 - Picker search: with 79 buddies the picker needs one.
 - St Martin's lantern kid (`lantern`): redo the video before 2027-10-28 (prompt and reason in
   `scripts/seasonal_buddies.md`, "Still to do").
-- Store listings: new text that leads with every tooth on every side is drafted in `store/` (PR
-  "Store listings lead with the whole mouth"). Paste it into Play Console (any time) and App Store
-  Connect (name and subtitle need the next app version). Not live yet.
+- App Store listing for the next iOS version: name, subtitle, description and keywords in
+  `store/appstore` (whole mouth, not timer) go in with the next version. The promotional text is
+  live since 2026-12-23, and the Play listing (every language) went to review the same day.
 
 ## License
 

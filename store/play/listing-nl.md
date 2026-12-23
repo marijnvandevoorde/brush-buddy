@@ -17,7 +17,7 @@ Brush Buddy: Poetsgids
 ## Korte beschrijving  (max 80 tekens)
 
 ```
-Elke tand, elke kant: een vrolijke poetsgids voor kinderen. Geen reclame.
+Elke tand, elke kant: een poetsgids en timer voor kinderen. Geen reclame.
 ```
 
 ## Volledige beschrijving  (max 4000 tekens)

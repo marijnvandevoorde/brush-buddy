@@ -16,7 +16,7 @@ Brush Buddy: cepillado guiado
 ## Short description  (max 80 characters)
 
 ```
-Cada diente, cada cara: una guía de cepillado para niños. Sin anuncios.
+Cada diente, cada cara: guía y temporizador de cepillado infantil. Sin anuncios.
 ```
 
 ## Full description  (max 4000 characters)

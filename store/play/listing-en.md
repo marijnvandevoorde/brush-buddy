@@ -14,7 +14,7 @@ Brush Buddy: Brushing Guide
 ## Short description  (max 80 characters)
 
 ```
-Every tooth, every side: a friendly brushing guide for kids. No ads, offline.
+Every tooth, every side: a brushing guide and timer for kids. No ads, offline.
 ```
 
 ## Full description  (max 4000 characters)

@@ -17,7 +17,7 @@ Brush Buddy: Zähneputzen
 ## Short description  (max 80 characters)
 
 ```
-Jeder Zahn, jede Seite: fröhliche Putzanleitung für Kinder. Ohne Werbung.
+Jeder Zahn, jede Seite: Putzanleitung mit Timer für Kinder. Ohne Werbung.
 ```
 
 ## Full description  (max 4000 characters)
