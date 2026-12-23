@@ -105,6 +105,8 @@ The iOS app has its own **App icon** picker in Settings: every buddy has an
 
 Only open items; delete a line when it's done.
 
+- Play: 1.4.0 (versionCode 16) sent for production review on 2026-12-23, full rollout, notes in 8
+  languages. Managed publishing is off, so it goes live on approval. Delete this line then.
 - Picker search: with 79 buddies the picker needs one.
 - St Martin's lantern kid (`lantern`): redo the video before 2027-10-28 (prompt and reason in
   `scripts/seasonal_buddies.md`, "Still to do").
