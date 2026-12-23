@@ -13,73 +13,75 @@ Wording follows the app's own `de` strings in `app.js`: *Freund*, *putzen*,
 ## Name  (max 30 characters)
 
 ```
-Brush Buddy: Zahnputz-Timer
+Brush Buddy: Zähneputzen
 ```
 
 ## Subtitle  (max 30 characters)
 
 ```
-Zwei Minuten, gut aufgeteilt
+Jeder Zahn, jede Seite
 ```
 
 ## Promotional text  (max 170 characters — editable later without a new review)
 
 ```
-Ein fröhlicher Zahn führt Ihr Kind durch zwei Minuten Zähneputzen, Stück für Stück. Dabei verschwinden die Bazillen. Ohne Werbung, ohne Internet.
+Ein fröhlicher Zahn führt Ihr Kind rund um den ganzen Mund, jeden Zahn auf jeder Seite, und zeigt, wie alles sauber wird. Ohne Werbung, ohne Internet.
 ```
 
 ## Description  (max 4000 characters)
 
 ```
-Brush Buddy macht aus dem täglichen Kampf ums Zähneputzen etwas, das ein Kind wirklich zu Ende bringen will. Ein fröhlicher Comic-Zahn voller kleiner Bazillen steht mitten auf dem Bildschirm und wird sichtbar sauberer und glücklicher, während Ihr Kind putzt. Keine Werbung, kein Konto, kein Internet nötig.
+Brush Buddy führt Ihr Kind beim Zähneputzen einmal rund um den ganzen Mund: jeden Zahn, auf jeder Seite. Viele Kinder putzen nur die Vorderzähne, die sie im Spiegel sehen, und der Rest kommt zu kurz. Ein fröhlicher Comic-Zahn und ein Bild des Mundes zeigen, wo es weitergeht. Keine Werbung, kein Konto, kein Internet nötig.
 
-ZWEI MINUTEN, RICHTIG AUFGETEILT
+RUND UM DEN GANZEN MUND
 
-Zahnärzte empfehlen zwei Minuten, aber auch, dass die Zeit gleichmäßig verteilt wird, und genau daran scheitern fast alle. Brush Buddy geht in sechs Schritten durch den Mund und bleibt bei jedem so lange, wie er es verdient:
+Sechs Abschnitte, immer in derselben Reihenfolge: zuerst alle oberen Zähne, dann die unteren, und zum Schluss die Innenseite der unteren Vorderzähne, eine Stelle, die leicht vergessen wird. Ein Bild des Mundes mit oberen und unteren Zähnen, Gaumen und Zunge zeigt leuchtend, wo gerade geputzt wird.
 
-• Oben rechts, oben links, unten links, unten rechts: je 25 Sekunden, denn hinten bei den Backenzähnen wird meistens zu schnell geputzt.
-• Oben vorne und unten vorne: je 10 Sekunden. Sie sind leicht zu erreichen und brauchen keine volle Runde.
+JEDE SEITE JEDES ZAHNS
 
-Das sind genau 120 Sekunden. Ein Bild des Mundes, obere und untere Zähne mit Gaumen und Zunge, zeigt leuchtend, wo gerade geputzt wird, eine Karte darunter zeigt, welche Seite, und ein Ring um den Freund füllt sich, während die Sekunden ablaufen.
+Bei den hinteren Zähnen die Außenseiten, Kauflächen und Innenseiten. Bei den Vorderzähnen die Außen- und Innenseiten, von oben nach unten. Eine Karte unter dem Bild nennt die Seite und wie man putzt: mit kleinen sanften Kreisen oder sanft hin und her.
 
-AUCH AN DIE ZAHNFLÄCHEN GEDACHT
+BAZILLEN ZEIGEN, WO
 
-In jedem Abschnitt geht die App die Flächen durch, die die meisten Kinder vergessen: Außenseiten, Kauflächen und Innenseiten, jeweils mit einem kurzen Hinweis und einem sanften Tick beim Wechsel. Bei den Vorderzähnen sind es Außen- und Innenseiten, bei den hinteren Zähnen kommen die Kauflächen dazu.
+Jeder Zahn im aktuellen Abschnitt bekommt einen Bazillus auf der Seite, die jetzt dran ist. Sie platzen einer nach dem anderen. So sieht Ihr Kind, wo es putzen muss und was noch fehlt. Geputzte Zähne werden weiß mit einem mintgrünen Rand, und der Zahn in der Mitte wird mit jedem Abschnitt sauberer und glücklicher. Am Ende erscheinen Sterne auf den Zähnen, und die Karte sagt, dass jeder Zahn glänzt.
 
-DIE BAZILLEN VERSCHWINDEN
+ZWEI MINUTEN, GERECHT VERTEILT
 
-Jeder Abschnitt beginnt mit Bazillen, die über den Zahn des Freundes verstreut sind. Sie platzen und verschwinden, sobald dieser Teil des Mundes seine Zeit bekommt. So sieht ein Kind seinen Fortschritt, statt nur davon zu hören. Und das Gesicht des Freundes strahlt immer mehr, je sauberer der Mund wird.
+25 Sekunden für jede hintere Ecke, wo meistens zu schnell geputzt wird, und je 10 Sekunden für vorne oben und vorne unten. Zusammen zwei Minuten. Ein Ring um den Comic-Zahn zählt jeden Abschnitt herunter, und ein leiser Piepton sagt, wann es weitergeht.
 
 EINE BELOHNUNG, FÜR DIE SICH DAS DURCHHALTEN LOHNT
 
-Am Ende springt die ausgewählte Figur auf den Bildschirm und feiert mit. Es gibt mehr als 20 zur Auswahl: eine Zahnfee, eine Zahnärztin und einen Zahnarzt, Superhelden, einen Piraten, einen Ritter, einen Zauberer, eine Astronautin, einen Fußballer, eine Skaterin, einen Drachen, ein Einhorn, eine Meerjungfrau, einen Planeten, der mit seinem eigenen Ring Hula-Hoop macht, und einen ganzen Zoo voller Tiere. Ihr Kind sucht aus, und genau deshalb kommt es morgen wieder. Auf iPhone und iPad kann auch das App-Symbol jeder Freund sein.
+Am Ende springt der gewählte Freund auf den Bildschirm. Es gibt mehr als 20 zur Auswahl: eine Zahnfee, Zahnärzte, Superhelden, einen Piraten, einen Ritter, einen Zauberer, eine Astronautin, einen Drachen, ein Einhorn, eine Meerjungfrau, einen Planeten, der mit seinem eigenen Ring Hula-Hoop macht, und einen ganzen Zoo voller Tiere. Ihr Kind wählt selbst, und oft ist genau das der Grund, morgen wiederzukommen.
 
-EINE SERIE, DIE ZUR GEWOHNHEIT WIRD
+EINE SERIE OHNE DRUCK
 
-Eine kleine Anzeige oben zählt die Tage in Folge, an denen geputzt wurde, und die Sterne, die dabei gesammelt werden. Das ist leise Ermutigung, kein Druck: Nichts geht je verloren oder wird weggenommen.
+Tage am Stück und Sterne, als Ermutigung. Es wird nie etwas weggenommen.
 
 PASSEND FÜR IHR KIND
 
-• Neun Farbthemen, von Bonbonrosa bis zu ruhigem Türkis.
-• Mehr als 20 Freunde zur Auswahl.
-• Ein Ruhemodus mit sanfteren Farben und Tönen und ruhigeren Animationen, für Kinder, denen das zu viel ist.
-• Ton an oder aus, mit sanften Signalen statt Jingles.
-• Fünf Sprachen: Englisch, Niederländisch, Französisch, Spanisch und Deutsch.
+• Neun Farbschemata.
+• Mehr als 20 Freunde.
+• Ein Ruhemodus ohne das Summen und die lebhafteren Animationen.
+• Ton an oder aus.
+• Fünf Sprachen: Deutsch, Englisch, Niederländisch, Französisch und Spanisch.
+• Auf iPhone und iPad kann das App-Symbol jeder Freund sein.
 
 FÜR ELTERN
 
-• Keine Werbung, niemals.
-• Keine In-App-Käufe. Sie zahlen einmal, und das war's.
-• Kein Konto, keine Anmeldung, keine E-Mail-Adresse.
-• Kein Tracking und keine Statistiken. Die App sammelt überhaupt nichts.
-• Keine Internetverbindung nötig. Die ganze App steckt im Download, sie funktioniert also auch im Bad ohne Empfang oder auf einem iPad, das noch nie online war.
-• Keine externen Links, keine sozialen Netzwerke, kein Chat.
+Brush Buddy macht das Putzen Ihres Kindes besser, aber nicht perfekt. Kurz nachputzen hilft weiterhin.
 
-Serie, Sterne und Ihre Einstellungen werden auf dem Gerät gespeichert und nirgendwo sonst. Der Bildschirm bleibt die ganzen zwei Minuten an, damit niemand mitten im Putzen ein nasses Handy anfassen muss.
+• Niemals Werbung.
+• Keine In-App-Käufe.
+• Kein Konto, keine Anmeldung, keine E-Mail-Adresse.
+• Kein Tracking und keine Analysen. Die App sammelt nichts.
+• Kein Internet nötig. Die ganze App steckt im Download, sie funktioniert also auch im Bad ohne Empfang oder auf einem iPad, das nie online war.
+• Keine Links nach außen, keine sozialen Netzwerke, kein Chat.
+
+Serie, Sterne und Einstellungen bleiben auf dem Gerät. Der Bildschirm bleibt beim Putzen an, damit niemand mit nassen Händen das Handy anfassen muss.
 
 FÜR IPHONE UND IPAD
 
-Das Layout passt sich dem Bildschirm an. So bleibt der Zahnring groß genug, dass man ihn auch auf einem iPad im Badregal noch aus Armlänge gut erkennt.
+Der größere Bildschirm bekommt ein eigenes Layout, für ein iPad am Waschbecken.
 ```
 
 ## Keywords  (max 100 characters, comma separated, no spaces)
