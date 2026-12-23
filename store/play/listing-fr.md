@@ -10,63 +10,64 @@ shows line breaks literally.
 ## App name  (max 30 characters)
 
 ```
-Brush Buddy – Minuteur dents
+Brush Buddy : brossage guidé
 ```
 
 ## Short description  (max 80 characters)
 
 ```
-Une dent rigolote guide les enfants pendant 2 minutes de brossage. Sans pub.
+Chaque dent, chaque face : guide et minuteur de brossage pour enfants. Sans pub.
 ```
 
 ## Full description  (max 4000 characters)
 
 ```
-Brush Buddy transforme la bataille quotidienne du brossage de dents en quelque chose qu'un enfant a vraiment envie de terminer. Une dent de dessin animé toute joyeuse, couverte de petits microbes, se tient au milieu de l'écran et devient visiblement plus propre et plus heureuse à mesure que votre enfant se brosse les dents. Pas de pub, pas de compte, pas besoin d'internet.
+Brush Buddy emmène votre enfant tout autour de la bouche pendant le brossage : chaque dent, sur chaque face. Livrés à eux-mêmes, beaucoup d'enfants brossent les dents de devant qu'ils voient dans le miroir, et le reste passe à la trappe. Une dent de dessin animé toute joyeuse et un dessin de la bouche leur montrent où aller. Pas de pub, pas de compte, pas besoin d'internet.
+
+TOUT AUTOUR DE LA BOUCHE
+
+Six zones, toujours dans le même ordre : d'abord toutes les dents du haut, puis celles du bas, pour finir par l'intérieur des dents de devant du bas, un endroit facile à oublier. Un dessin de la bouche, avec les dents du haut et du bas, le palais et la langue, éclaire la zone à brosser maintenant.
+
+CHAQUE FACE DE CHAQUE DENT
+
+Les dents du fond : l'extérieur, le dessus et l'intérieur. Les dents de devant : l'extérieur et l'intérieur, de haut en bas. Une carte sous le dessin indique la face et la façon de brosser, par petits cercles doux ou doucement d'avant en arrière.
+
+DES MICROBES QUI MONTRENT OÙ
+
+Chaque dent de la zone en cours reçoit un microbe sur la face à brosser. Ils éclatent un par un, et votre enfant voit où brosser et ce qui reste. Les dents brossées deviennent blanches avec un contour menthe, et la dent du milieu devient plus propre et plus heureuse à chaque zone. À la fin, des étoiles apparaissent sur les dents et la carte annonce que chaque dent brille.
 
 DEUX MINUTES, BIEN RÉPARTIES
 
-Les dentistes demandent deux minutes, mais aussi que ce temps soit réparti équitablement, et c'est là que presque tout le monde se trompe. Brush Buddy parcourt la bouche en six étapes et consacre à chacune le temps qu'elle mérite :
-
-• Haut droite, haut gauche, bas gauche, bas droite : 25 secondes chacune, car c'est sur les molaires du fond que le brossage est le plus souvent bâclé.
-• Haut devant et bas devant : 10 secondes chacune. Elles sont faciles à atteindre et n'ont pas besoin d'un tour complet.
-
-Cela fait exactement 120 secondes. Un dessin de la bouche, dents du haut et du bas avec le palais et la langue, éclaire la zone à brosser maintenant, une carte en dessous montre quelle face, et un anneau autour du copain se remplit au fil des secondes.
-
-IL PENSE AUSSI AUX FACES DES DENTS
-
-Dans chaque zone, l'appli passe par les faces que la plupart des enfants oublient : l'extérieur, le dessus des dents et l'intérieur, avec une courte indication écrite et un petit tic à chaque changement. Les dents de devant ont l'extérieur et l'intérieur ; celles du fond ont aussi les surfaces de mastication.
-
-LES MICROBES S'EN VONT
-
-Chaque zone commence avec des microbes éparpillés sur la dent du copain. Ils éclatent et disparaissent à mesure que cette partie de la bouche reçoit son temps : l'enfant voit ses progrès au lieu qu'on les lui raconte. Le visage du copain s'illumine à mesure que la bouche devient propre.
+25 secondes pour chaque coin du fond, là où le brossage est souvent bâclé, et 10 secondes pour le devant en haut et en bas. Deux minutes en tout. Un anneau autour de la dent décompte chaque zone, et un petit bip doux indique quand passer à la suivante.
 
 UNE RÉCOMPENSE QUI DONNE ENVIE D'ALLER AU BOUT
 
-À la fin, le personnage choisi surgit à l'écran pour fêter ça. Il y en a plus de 20 au choix : une fée des dents, des dentistes, des super-héros, un pirate, un chevalier, un magicien, une astronaute, un footballeur, une skateuse, un dragon, une licorne, une sirène, une planète qui fait du hula-hoop avec son propre anneau, et tout un zoo d'animaux. C'est votre enfant qui choisit, et c'est vraiment pour ça qu'il reviendra demain.
+À la fin, le copain choisi surgit à l'écran. Il y en a plus de 20 au choix : une fée des dents, des dentistes, des super-héros, un pirate, un chevalier, un magicien, une astronaute, un dragon, une licorne, une sirène, une planète qui fait du hula-hoop avec son propre anneau, et tout un zoo d'animaux. C'est votre enfant qui choisit, et c'est souvent pour ça qu'il revient le lendemain.
 
-UNE SÉRIE QUI CRÉE L'HABITUDE
+UNE SÉRIE SANS PRESSION
 
-Une petite pastille en haut compte les jours de brossage consécutifs et les étoiles gagnées en chemin. C'est un encouragement discret, pas une pression : rien n'est jamais perdu ni retiré.
+Des jours d'affilée et des étoiles, pour encourager. Rien n'est jamais retiré.
 
 ADAPTÉ À VOTRE ENFANT
 
-• Neuf palettes de couleurs, du rose bonbon au turquoise apaisant.
-• Plus de 20 copains au choix.
-• Un mode calme aux couleurs et aux sons plus doux, et aux animations plus calmes, pour les enfants qui trouvent ça trop.
-• Son activé ou coupé, avec des signaux doux plutôt que des jingles.
-• Cinq langues : anglais, néerlandais, français, espagnol et allemand.
+• Neuf palettes de couleurs.
+• Plus de 20 copains.
+• Un mode calme, sans le bourdonnement ni les animations plus vives.
+• Son activé ou coupé.
+• Cinq langues : français, anglais, néerlandais, espagnol et allemand.
 
 POUR LES PARENTS
 
+Brush Buddy améliore le brossage de votre enfant, sans le rendre parfait. Un petit brossage de finition par vos soins reste utile.
+
 • Aucune publicité, jamais.
-• Aucun achat intégré. Vous payez une fois, et c'est tout.
+• Aucun achat intégré.
 • Pas de compte, pas de connexion, pas d'adresse e-mail.
-• Aucun suivi et aucune statistique. L'appli ne collecte absolument rien.
-• Aucune connexion internet nécessaire : l'appli ne demande même pas l'autorisation d'accéder à internet. Elle fonctionne donc dans une salle de bain sans réseau, ou sur une tablette qui n'a jamais été en ligne.
+• Aucun suivi et aucune statistique. L'appli ne collecte rien.
+• Pas besoin d'internet : l'appli ne demande même pas l'accès à internet, elle fonctionne donc dans une salle de bain sans réseau.
 • Aucun lien externe, aucun réseau social, aucune messagerie.
 
-La série, les étoiles et vos réglages sont enregistrés sur l'appareil et nulle part ailleurs. L'écran reste allumé pendant les deux minutes, pour que personne n'ait à toucher un téléphone mouillé en plein brossage.
+La série, les étoiles et vos réglages restent sur l'appareil. L'écran reste allumé pendant le brossage, pour que personne n'ait à toucher un téléphone avec les mains mouillées.
 ```
 
 ## Release notes for 1.2.0

@@ -10,63 +10,64 @@ Play shows line breaks literally.
 ## App name  (max 30 characters)
 
 ```
-Brush Buddy – Temporizador
+Brush Buddy: cepillado guiado
 ```
 
 ## Short description  (max 80 characters)
 
 ```
-Un diente simpático guía a los niños en dos minutos de cepillado. Sin anuncios.
+Cada diente, cada cara: guía y temporizador de cepillado infantil. Sin anuncios.
 ```
 
 ## Full description  (max 4000 characters)
 
 ```
-Brush Buddy convierte la batalla diaria del cepillado de dientes en algo que un niño de verdad quiere terminar. Un alegre diente de dibujos animados, cubierto de pequeños gérmenes, está en el centro de la pantalla y se ve cada vez más limpio y feliz a medida que tu hijo se cepilla. Sin anuncios, sin cuenta, sin necesidad de internet.
+Brush Buddy lleva a tu hijo por toda la boca mientras se cepilla: cada diente, por cada cara. Solos, muchos niños se cepillan los dientes de delante que ven en el espejo y dan el resto por hecho. Un alegre diente de dibujos animados y un dibujo de la boca les muestran por dónde seguir. Sin anuncios, sin cuenta, sin necesidad de internet.
+
+POR TODA LA BOCA
+
+Seis zonas, siempre en el mismo orden: primero todos los dientes de arriba, luego los de abajo, y al final la cara interior de los dientes de delante de abajo, un sitio fácil de olvidar. Un dibujo de la boca, con los dientes de arriba y de abajo, el paladar y la lengua, ilumina la zona que toca cepillar ahora.
+
+CADA CARA DE CADA DIENTE
+
+Los dientes del fondo: por fuera, la parte de masticar y por dentro. Los de delante: por fuera y por dentro, de arriba abajo. Una tarjeta bajo el dibujo indica la cara y cómo cepillarla, con pequeños círculos suaves o suavemente adelante y atrás.
+
+GÉRMENES QUE MARCAN DÓNDE
+
+Cada diente de la zona actual recibe un germen en la cara que toca ahora. Explotan uno a uno, así tu hijo ve dónde cepillar y qué falta. Los dientes cepillados se vuelven blancos con un borde menta, y el diente del centro queda más limpio y feliz con cada zona. Al final aparecen estrellas en los dientes y la tarjeta dice que todos brillan.
 
 DOS MINUTOS, BIEN REPARTIDOS
 
-Los dentistas piden dos minutos, pero también que ese tiempo se reparta por igual, y ahí es donde casi todo el mundo falla. Brush Buddy recorre la boca en seis pasos y dedica a cada uno el tiempo que merece:
-
-• Arriba derecha, arriba izquierda, abajo izquierda, abajo derecha: 25 segundos cada uno, porque las muelas del fondo son donde el cepillado suele hacerse con prisas.
-• Arriba delante y abajo delante: 10 segundos cada uno. Son fáciles de alcanzar y no necesitan un turno completo.
-
-Son exactamente 120 segundos. Un dibujo de la boca, con los dientes de arriba y de abajo, el paladar y la lengua, ilumina la parte que toca cepillar ahora, una tarjeta debajo muestra qué cara, y un anillo alrededor del amigo se llena mientras pasan los segundos.
-
-TAMBIÉN RECUERDA LAS CARAS DE LOS DIENTES
-
-En cada zona, la app pasa por las caras que la mayoría de los niños olvidan: por fuera, la parte de masticar y por dentro, con una breve indicación escrita y un suave tic cada vez que cambia. Los dientes de delante tienen cara exterior e interior; los del fondo también la de masticar.
-
-LOS GÉRMENES DESAPARECEN
-
-Cada zona empieza con gérmenes repartidos por el diente del amigo. Explotan y desaparecen a medida que esa parte de la boca recibe su tiempo, así que el niño ve su progreso en lugar de que se lo cuenten. La cara del amigo se ilumina a medida que la boca queda más limpia.
+25 segundos para cada esquina del fondo, donde se suele cepillar con prisas, y 10 segundos para delante arriba y delante abajo. Dos minutos en total. Un anillo alrededor del diente cuenta atrás cada zona, y un pitido suave avisa cuándo pasar a la siguiente.
 
 UNA RECOMPENSA QUE MERECE LA PENA
 
-Al terminar, el personaje elegido aparece en la pantalla para celebrarlo. Hay más de 20 para elegir: un hada de los dientes, dentistas, superhéroes, un pirata, un caballero, un mago, una astronauta, un futbolista, una skater, un dragón, un unicornio, una sirena, un planeta que hace hula-hoop con su propio anillo y todo un zoo de animales. Tu hijo elige cuál, y es de verdad el motivo por el que querrá volver mañana.
+Al terminar, el amigo elegido aparece en la pantalla. Hay más de 20 para elegir: un hada de los dientes, dentistas, superhéroes, un pirata, un caballero, un mago, una astronauta, un dragón, un unicornio, una sirena, un planeta que hace hula-hoop con su propio anillo y todo un zoo de animales. Tu hijo elige, y a menudo es el motivo por el que vuelve al día siguiente.
 
-UNA RACHA QUE CREA EL HÁBITO
+UNA RACHA SIN PRESIÓN
 
-Una pequeña etiqueta arriba cuenta los días seguidos de cepillado y las estrellas ganadas por el camino. Es un ánimo discreto, no una presión: nunca se pierde ni se quita nada.
+Días seguidos y estrellas, como ánimo. Nunca se quita nada.
 
 PENSADO PARA TU HIJO
 
-• Nueve combinaciones de colores, del rosa caramelo al turquesa tranquilo.
-• Más de 20 amigos para elegir.
-• Un modo tranquilo con colores y sonidos más suaves y animaciones más tranquilas, para los niños a los que les resulta demasiado.
-• Sonido activado o desactivado, con avisos suaves en lugar de melodías.
-• Cinco idiomas: inglés, neerlandés, francés, español y alemán.
+• Nueve combinaciones de colores.
+• Más de 20 amigos.
+• Un modo tranquilo sin el zumbido ni las animaciones más movidas.
+• Sonido activado o desactivado.
+• Cinco idiomas: español, inglés, neerlandés, francés y alemán.
 
 PARA PADRES Y MADRES
 
+Brush Buddy mejora el cepillado de tu hijo, pero no lo hace perfecto. Repasar un poco después sigue ayudando.
+
 • Sin publicidad, nunca.
-• Sin compras dentro de la app. Pagas una vez y ya está.
+• Sin compras dentro de la app.
 • Sin cuenta, sin inicio de sesión, sin dirección de correo.
-• Sin seguimiento ni estadísticas. La app no recoge absolutamente nada.
-• No necesita conexión a internet: la app ni siquiera pide permiso para usar internet, así que funciona en un baño sin cobertura o en una tableta que nunca ha estado conectada.
+• Sin seguimiento ni estadísticas. La app no recoge nada.
+• No necesita internet: la app ni siquiera pide permiso para usarlo, así que funciona en un baño sin cobertura.
 • Sin enlaces externos, sin redes sociales, sin chat.
 
-La racha, las estrellas y tus ajustes se guardan en el dispositivo y en ningún otro sitio. La pantalla se mantiene encendida durante los dos minutos para que nadie tenga que tocar un móvil mojado a mitad del cepillado.
+La racha, las estrellas y tus ajustes se quedan en el dispositivo. La pantalla sigue encendida durante el cepillado, para que nadie tenga que tocar un móvil con las manos mojadas.
 ```
 
 ## Release notes for 1.2.0
